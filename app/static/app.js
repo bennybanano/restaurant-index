@@ -11,11 +11,11 @@ const SIGCOL = s => s.startsWith('ta_') ? 'color-mix(in srgb,var(--t) 55%,var(--
 const TYPES = [['all','All'],['restaurant','Restaurants'],['fast_food','Fast food'],['cafe','Cafés'],['bar','Bars'],['bakery','Bakeries'],['dessert','Dessert']];
 const TYPE1 = {restaurant:'place',fast_food:'fast-food place',cafe:'café',bar:'bar',bakery:'bakery',dessert:'dessert place'};
 const LENSES = [
-  {id:'overall',label:'Best overall',say:'top-rated'}, {id:'food',label:'Best food',say:'best-rated for food',mix:{food:1}},
-  {id:'value',label:'Best value',say:'best value',mix:{value:1}}, {id:'gems',label:'Hidden gems',say:'top hidden gem'},
-  {id:'consistent',label:'Most consistent',say:'most consistent'}, {id:'fine',label:'Fine dining',say:'top fine-dining'},
-  {id:'casual',label:'Casual',say:'top casual'}, {id:'reliable',label:'Most reliable',say:'safest bet'},
-  {id:'improved',label:'Most improved',say:'most improved'}];
+  {id:'overall',label:'Best overall',say:'top-rated {t}'}, {id:'food',label:'Best food',say:'top {t} for food',mix:{food:1}},
+  {id:'value',label:'Best value',say:'best-value {t}',mix:{value:1}}, {id:'gems',label:'Hidden gems',say:'top hidden gem'},
+  {id:'consistent',label:'Most consistent',say:'most consistent {t}'}, {id:'fine',label:'Fine dining',say:'top fine-dining {t}'},
+  {id:'casual',label:'Casual',say:'top casual {t}'}, {id:'reliable',label:'Most reliable',say:'safest bet'},
+  {id:'improved',label:'Most improved',say:'most improved {t}'}];
 const CONF = [[0,'Bold','Ranks by the best estimate. Promising places with little evidence can rank high.'],
   [0.5,'Balanced','Subtracts half the uncertainty: a little caution with thin evidence.'],
   [1,'Cautious','Ranks by a cautious estimate: places need solid evidence to lead.'],
@@ -147,8 +147,8 @@ function renderList() {
   const top = current[0], typeWord = S.type === 'all' ? 'place' : TYPE1[S.type];
   const nrev = current.reduce((a, r) => a + r.v.reviews, 0);
   const np = nearPt(), where = np ? ` within ${S.walk} min walk of ${np.name}` : '';
-  $('#finding').innerHTML = top ? (np ? `<b>${esc(top.v._name)} is the ${esc(lens.say)} ${esc(typeWord)}${esc(where)}</b>`
-      : `<b>${esc(top.v._name)} is ${esc(B.city.name)}'s ${esc(lens.say)} ${esc(typeWord)}</b>`) +
+  $('#finding').innerHTML = top ? (np ? `<b>${esc(top.v._name)} is the ${esc(lens.say.replace('{t}', typeWord))}${esc(where)}</b>`
+      : `<b>${esc(top.v._name)} is ${esc(B.city.name)}'s ${esc(lens.say.replace('{t}', typeWord))}</b>`) +
     `${current.length} places ranked from ${fmt(nrev)} reviews on ${Object.keys(B.sources).filter(s => s !== 'osm').length} platforms`
     : `<b>Nothing matches${esc(where)}</b>Loosen a filter, walk further or lower the minimum reviews.`;
   if (S.lens === 'improved' && !current.length) $('#finding').innerHTML = `<b>Trends need a second snapshot</b>Most improved compares reviews added between two monthly refreshes. The first comparison is possible about a month after the first refresh.`;
