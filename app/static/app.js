@@ -56,17 +56,26 @@ function multFor() {
   return mult;
 }
 function post(v, mult) {
-  let prec = 1, num = 0; const parts = [];
+  /* mirrors ri/model.py _terms(): Wolt and foodora share a lean, so they are combined by
+     generalised least squares with correlation B.params._delivery_rho */
+  const rho = B.params._delivery_rho || 0, parts = [], block = [];
   for (const [p, [y, e]] of Object.entries(v.sig)) {
-    const P = B.params[p]; if (!P) continue;
+    const P = B.params[p]; if (!P || p[0] === '_') continue;
     const u = (mult[p] || 0) * (S.robust && typeof v.robust[p] === 'number' ? v.robust[p] : 1);
     if (u <= 0) continue;
-    const w = u / (e + P.delta2); prec += P.b * P.b * w; num += P.b * w * (y - P.a);
-    parts.push({p, w: P.b * P.b * w, implied: (y - P.a) / P.b, y});
+    const t = {p, y, implied: (y - P.a) / P.b, noise: e / (P.b * P.b) / u, lean: P.delta2 / (P.b * P.b) / u};
+    if (rho > 0 && (p === 'wolt' || p === 'foodora')) block.push(t); else { t.w = 1 / (t.noise + t.lean); parts.push(t); }
   }
-  const ev = prec - 1;
+  if (block.length === 1) { const t = block[0]; t.w = 1 / (t.noise + t.lean); parts.push(t); }
+  else if (block.length === 2) {
+    const [a, b] = block, v1 = a.noise + a.lean, v2 = b.noise + b.lean, c = rho * Math.sqrt(a.lean * b.lean);
+    const w1 = Math.max(0, Math.min(1, (v2 - c) / (v1 + v2 - 2 * c))), w2 = 1 - w1;
+    const vr = w1 * w1 * v1 + w2 * w2 * v2 + 2 * w1 * w2 * c;
+    a.w = w1 / vr; b.w = w2 / vr; parts.push(a, b);
+  }
+  const ev = parts.reduce((s, x) => s + x.w, 0), num = parts.reduce((s, x) => s + x.w * x.implied, 0);
   parts.forEach(x => x.share = ev > 0 ? x.w / ev : 0);
-  return {m: num / prec, sd: Math.sqrt(1 / prec), parts, ok: OVERALL.some(p => (mult[p] || 0) > 0 && v.sig[p])};
+  return {m: num / (1 + ev), sd: Math.sqrt(1 / (1 + ev)), parts, ok: OVERALL.some(p => (mult[p] || 0) > 0 && v.sig[p])};
 }
 
 /* ---------- helpers ---------- */

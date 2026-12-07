@@ -54,6 +54,12 @@ towards 60 rather than ranked on a lucky handful of 5-star reviews.
   (leave-one-out residual beyond 2.5 standard errors), it is down-weighted (Huber weight).
 - **Copied ratings.** foodora shows Google's rating for some restaurants (same score, same
   review count: 8 of 86 matched places in Trondheim). Those are counted once, as Google.
+- **Delivery apps lean together.** Wolt and foodora both rate the delivered meal, so they agree
+  with each other far more than with Google (Trondheim: r = 0.64 between them, 0.36 for Google
+  and Wolt). Their leans are modelled as correlated (estimated from places also rated on
+  Google or Tripadvisor; capped at 0.9) and combined by generalised least squares, so two
+  delivery ratings count as somewhat more than one, not as two independent witnesses. Without
+  this, places rated only on Wolt and foodora took the top spots.
 - **Duplicates.** Two listings of the same place on one platform (≤150 m, same name) are merged.
 
 All of these are shown as flags on the place; nothing is hidden.

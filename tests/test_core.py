@@ -71,3 +71,11 @@ def test_model_recovers_quality_order():
     both = rank_corr(list(fitted["theta"]), q)
     google_only = rank_corr([v["obs"]["google"]["rating"] for v in venues], q)
     assert both > google_only
+
+
+def test_correlated_delivery_ratings_count_less_than_independent_ones():
+    params = {"wolt": {"a": 8.6, "b": 0.25, "delta2": 0.08}, "foodora": {"a": 4.2, "b": 0.2, "delta2": 0.04}}
+    sig = {"wolt": [9.4, 0.002, 250], "foodora": [4.9, 0.002, 110]}
+    _, var_indep = model._posterior(sig, params)
+    _, var_shared = model._posterior(sig, {**params, "_delivery_rho": 0.9})
+    assert var_shared > var_indep  # less certainty when the two leans are shared

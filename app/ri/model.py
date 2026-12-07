@@ -123,9 +123,19 @@ def pooled_within_var(venues: list[dict], platform: str) -> dict:
     return {"s2": float(s2), "tau2_mom": float(max(tau2, 0)), "method": "moments"}
 
 
-def _posterior(sig: dict, params: dict, mult: dict | None = None, robust: dict | None = None,
-               skip: str | None = None):
-    prec, num = 1.0, 0.0
+DELIVERY = ("wolt", "foodora")
+
+
+def _terms(sig: dict, params: dict, mult: dict | None = None, robust: dict | None = None,
+           skip: str | None = None) -> list:
+    """Evidence per signal as (platform, implied theta, precision).
+
+    Wolt and foodora share a lean of their own (both rate delivered food: in Trondheim they
+    agree with each other at r = 0.64 but with Google only at 0.36), so their errors are
+    correlated (params["_delivery_rho"]). They are combined by generalised least squares:
+    two delivery ratings count for less than two independent witnesses."""
+    out, block = [], []
+    rho = params.get("_delivery_rho") or 0.0
     for p, (y, e, _n) in sig.items():
         if p == skip or p not in params or p.startswith("_"):
             continue
@@ -133,10 +143,59 @@ def _posterior(sig: dict, params: dict, mult: dict | None = None, robust: dict |
         u = (mult.get(p, 0.0) if mult is not None else 1.0) * (robust or {}).get(p, 1.0)
         if u <= 0:
             continue
-        w = u / (e + d2)
-        prec += b * b * w
-        num += b * w * (y - a)
+        z, noise, lean = (y - a) / b, e / (b * b) / u, d2 / (b * b) / u
+        if rho > 0 and p in DELIVERY:
+            block.append((p, z, noise, lean))
+        else:
+            out.append((p, z, 1.0 / (noise + lean)))
+    if len(block) == 1:
+        p, z, noise, lean = block[0]
+        out.append((p, z, 1.0 / (noise + lean)))
+    elif len(block) == 2:
+        (p1, z1, n1, l1), (p2, z2, n2, l2) = block
+        v1, v2, c = n1 + l1, n2 + l2, rho * math.sqrt(l1 * l2)
+        w1 = max(0.0, min(1.0, (v2 - c) / (v1 + v2 - 2 * c)))
+        w2 = 1.0 - w1
+        var = w1 * w1 * v1 + w2 * w2 * v2 + 2 * w1 * w2 * c
+        out += [(p1, z1, w1 / var), (p2, z2, w2 / var)]
+    return out
+
+
+def _posterior(sig: dict, params: dict, mult: dict | None = None, robust: dict | None = None,
+               skip: str | None = None):
+    prec, num = 1.0, 0.0
+    for _p, z, pi in _terms(sig, params, mult, robust, skip):
+        prec += pi
+        num += pi * z
     return num / prec, 1.0 / prec
+
+
+def delivery_rho(sigs: list, params: dict) -> float:
+    """Correlation of the Wolt and foodora leans, from places also rated on Google/Tripadvisor.
+
+    With t = the estimate from the other platforms, cov(z_wolt - t, z_foodora - t) equals the
+    shared lean plus var(t); subtract var(t) and scale by the two lean SDs."""
+    if not all(p in params for p in DELIVERY):
+        return 0.0
+    lw = params["wolt"]["delta2"] / params["wolt"]["b"] ** 2
+    lf = params["foodora"]["delta2"] / params["foodora"]["b"] ** 2
+    prods, vts = [], []
+    for s in sigs:
+        if not all(p in s for p in DELIVERY):
+            continue
+        other = [t for t in _terms({k: v for k, v in s.items() if k in ("google", "tripadvisor")}, params)]
+        prec = sum(pi for _p, _z, pi in other)
+        if prec < 4:           # needs a well-measured reference (sd under 0.5)
+            continue
+        t = sum(pi * z for _p, z, pi in other) / prec
+        zw = (s["wolt"][0] - params["wolt"]["a"]) / params["wolt"]["b"]
+        zf = (s["foodora"][0] - params["foodora"]["a"]) / params["foodora"]["b"]
+        prods.append((zw - t) * (zf - t))
+        vts.append(1.0 / prec)
+    if len(prods) < 20:
+        return 0.0
+    rho = (float(np.mean(prods)) - float(np.mean(vts))) / math.sqrt(lw * lf)
+    return float(min(0.9, max(0.0, rho)))
 
 
 def fit(venues: list[dict], iters: int = 3000, log=print) -> dict:
@@ -152,18 +211,27 @@ def fit(venues: list[dict], iters: int = 3000, log=print) -> dict:
     core = [p for p in OVERALL if p in params]
     m = np.zeros(len(venues))
     V = np.ones(len(venues))
-    for it in range(iters):
-        # E-step on core signals
-        for i, s in enumerate(sigs):
-            m[i], V[i] = _posterior({k: s[k] for k in core if k in s}, params)
-        # M-step per core signal
-        old = {p: dict(params[p]) for p in core}
-        for p in core:
-            _mstep(p, sigs, m, V, params)
-        delta = max(abs(params[p]["a"] - old[p]["a"]) + abs(params[p]["b"] - old[p]["b"]) for p in core)
-        if delta < 1e-6:
-            break
-    log(f"  model: EM converged after {it + 1} iterations")
+
+    def em():
+        for it in range(iters):
+            # E-step on core signals
+            for i, s in enumerate(sigs):
+                m[i], V[i] = _posterior({k: s[k] for k in core if k in s}, params)
+            # M-step per core signal
+            old = {p: dict(params[p]) for p in core}
+            for p in core:
+                _mstep(p, sigs, m, V, params)
+            delta = max(abs(params[p]["a"] - old[p]["a"]) + abs(params[p]["b"] - old[p]["b"]) for p in core)
+            if delta < 1e-6:
+                break
+        return it + 1
+
+    n1 = em()
+    # second pass with the Wolt/foodora shared lean, estimated from the first fit
+    rho = delivery_rho(sigs, params)
+    params["_delivery_rho"] = round(rho, 4)
+    n2 = em() if rho > 0 else 0
+    log(f"  model: EM converged after {n1}+{n2} iterations (Wolt/foodora lean correlation {rho:.2f})")
     # aspect signals: calibrate against the fitted consensus (theta held fixed)
     for p in ASPECTS:
         if p in params:
@@ -193,7 +261,7 @@ def fit(venues: list[dict], iters: int = 3000, log=print) -> dict:
                     rw[p] = round(min(rw.get(p, 1.0), HUBER_C / abs(z)), 3)
                     rw["_z_" + p] = round(z, 2)
         robust.append(rw)
-    for p in list(params):
+    for p in [k for k in params if not k.startswith("_")]:
         params[p] = {k: (round(v, 6) if isinstance(v, float) else v) for k, v in params[p].items()}
         if p in pools:
             params[p].update({"s2": round(pools[p]["s2"], 5), "s2_method": pools[p]["method"]})
@@ -230,17 +298,11 @@ def _mstep(p, sigs, m, V, params):
 
 def posterior(sig: dict, params: dict, mult: dict | None = None, robust: dict | None = None):
     """Posterior mean and SD of theta plus each signal's share of the evidence."""
-    mean, var = _posterior(sig, params, mult, robust)
-    contrib = {}
-    total = (1.0 / var) - 1.0
-    for p, (y, e, n) in sig.items():
-        if p not in params:
-            continue
-        a, b, d2 = params[p]["a"], params[p]["b"], params[p]["delta2"]
-        u = (mult.get(p, 0.0) if mult is not None else 1.0) * (robust or {}).get(p, 1.0)
-        w = u * b * b / (e + d2)
-        contrib[p] = {"implied": (y - a) / b, "share": (w / total) if total > 0 else 0.0}
-    return mean, math.sqrt(var), contrib
+    terms = _terms(sig, params, mult, robust)
+    ev = sum(pi for _p, _z, pi in terms)
+    mean = sum(pi * z for _p, z, pi in terms) / (1.0 + ev)
+    contrib = {p: {"implied": z, "share": (pi / ev) if ev > 0 else 0.0} for p, z, pi in terms}
+    return mean, math.sqrt(1.0 / (1.0 + ev)), contrib
 
 
 def lens_mult(lens_mix: dict, platform_weights: dict) -> dict:

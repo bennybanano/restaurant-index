@@ -1,0 +1,5133 @@
+{
+"source": "wolt",
+"collected": "2026-12-07T15:49:15Z",
+"cost_usd": 0.0,
+"obs": [
+{
+"source": "wolt",
+"source_id": "5aa0fad557d91e000b756075",
+"name": "Amber Restaurant",
+"lat": 63.43065098,
+"lon": 10.38896263,
+"address": "Kongens gate 42",
+"rating": 8.6,
+"scale": 10,
+"count": 159,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/amber-restaurant",
+"categories": [
+"sushi",
+"seafood",
+"asian"
+],
+"price": 4,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "amber-restaurant",
+"online": true,
+"short_description": "Asian fusion og sushi!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5aa260baaa7dc4000bacaec4",
+"name": "Sushime",
+"lat": 63.43458891,
+"lon": 10.41422904,
+"address": "Beddingen 1",
+"rating": 9.0,
+"scale": 10,
+"count": 756,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sushi-me",
+"categories": [
+"sushi",
+"japanese",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sushi-me",
+"online": true,
+"short_description": "Ordinær sushi på ekstraordinært vis.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5aa2c753ee78d9000b05f499",
+"name": "Mong Sushi Take Away",
+"lat": 63.4338388,
+"lon": 10.4019234,
+"address": "Brattørgata 3A",
+"rating": 9.4,
+"scale": 10,
+"count": 223,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mong-sushi-take-away",
+"categories": [
+"asian",
+"sushi",
+"tempura"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mong-sushi-take-away",
+"online": true,
+"short_description": "Fersk. Håndlaget. Godt.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5aa65c72c1caae000b3f4a3a",
+"name": "Sushi Bar Ravnkloa",
+"lat": 63.4337826,
+"lon": 10.3937985,
+"address": "Munkegata 41",
+"rating": 9.0,
+"scale": 10,
+"count": 169,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sushi-bar-ravnkloa",
+"categories": [
+"sushi",
+"seafood",
+"wok"
+],
+"price": 4,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sushi-bar-ravnkloa",
+"online": true,
+"short_description": "Håndlaget sushi.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5aa6bd148bacfd000bfd5678",
+"name": "Una Solsiden",
+"lat": 63.4351856,
+"lon": 10.41042315,
+"address": "Beddingen 14",
+"rating": 8.2,
+"scale": 10,
+"count": 277,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/una-pizzaria-e-bar",
+"categories": [
+"italian",
+"pizza",
+"pasta"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "una-pizzaria-e-bar",
+"online": true,
+"short_description": "En Italiensk pizzeria",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5aa6c02f754b95000b0182ef",
+"name": "Frati",
+"lat": 63.430844,
+"lon": 10.393755,
+"address": "Kongensgate 20",
+"rating": 8.8,
+"scale": 10,
+"count": 289,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/frati",
+"categories": [
+"italian",
+"pasta",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "frati",
+"online": true,
+"short_description": "Frati - Smaken av Italia!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5aa7df6fdae9f4000b5f2976",
+"name": "La Border",
+"lat": 63.43279866,
+"lon": 10.39837056,
+"address": "Thomas Angells gate 14",
+"rating": 8.6,
+"scale": 10,
+"count": 351,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/la-border",
+"categories": [
+"burrito",
+"mexican",
+"tex-mex"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "la-border",
+"online": true,
+"short_description": "En ekte meksikansk burrito-bar!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5ab2541651bcee000bfc2209",
+"name": "Graffi Grill Solsiden",
+"lat": 63.43441548,
+"lon": 10.41255712,
+"address": "TMV kaia 5-7",
+"rating": 9.0,
+"scale": 10,
+"count": 109,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/graffi-grill-solsiden",
+"categories": [
+"burger",
+"bbq",
+"milkshake"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "graffi-grill-solsiden",
+"online": true,
+"short_description": "Skikkelig digg grillmat, rett å slett!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5ace838aec91c9000bf47923",
+"name": "Mir Kebab Dronningens gate",
+"lat": 63.43208608,
+"lon": 10.39270171,
+"address": "Dronningens gate 40",
+"rating": 8.6,
+"scale": 10,
+"count": 166,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mir-kebab",
+"categories": [
+"falafel",
+"hamburger",
+"kebab"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mir-kebab",
+"online": true,
+"short_description": "En kebabveteran!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5acfd1e9e0a96e000c4d3e14",
+"name": "Ladejarlen Gastropub",
+"lat": 63.436045,
+"lon": 10.420476,
+"address": "Innherredsveien 50-52",
+"rating": 9.0,
+"scale": 10,
+"count": 40,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ladejarlen-gastropub",
+"categories": [
+"pizza",
+"salad",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ladejarlen-gastropub",
+"online": true,
+"short_description": "Ladejarlen -en lokal perle.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5ad472444c5b56000d28e5fe",
+"name": "Graffi Grill Midtbyen",
+"lat": 63.43368583,
+"lon": 10.39721595,
+"address": "Olav Tryggvassons gate 24",
+"rating": 8.4,
+"scale": 10,
+"count": 109,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/graffi-grill-midtbyen",
+"categories": [
+"grill",
+"hamburger",
+"bbq"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "graffi-grill-midtbyen",
+"online": true,
+"short_description": "Skikkelig digg grillmat, rett å slett!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5ad701ab9b8af6000b157089",
+"name": "Bakgården",
+"lat": 63.43272442,
+"lon": 10.40315696,
+"address": "Kjøpmannsgata 40",
+"rating": 6.8,
+"scale": 10,
+"count": 12,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/bakgarden",
+"categories": [
+"spanish",
+"drinks",
+"seafood"
+],
+"price": 4,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "bakgarden",
+"online": true,
+"short_description": "Inspirasjon fra det spanske kjøkkenet.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5b1ece17d0247a000ed7b361",
+"name": "Peking House",
+"lat": 63.43432209,
+"lon": 10.39614298,
+"address": "Fjordgata 35",
+"rating": 9.0,
+"scale": 10,
+"count": 700,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/peking-house",
+"categories": [
+"asian",
+"chinese",
+"fried rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "peking-house",
+"online": true,
+"short_description": "En smak av østen.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5b293cd9ab2bca000b33e37b",
+"name": "SuperHero Burger Olav Tryggvasons gt.",
+"lat": 63.43308533,
+"lon": 10.40307381,
+"address": "Olav Tryggvason gate 1",
+"rating": 8.4,
+"scale": 10,
+"count": 264,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/superhero-burger",
+"categories": [
+"burger",
+"drinks",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "superhero-burger",
+"online": true,
+"short_description": "Superheroiske burgere!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5b293dc4389f26000eddb282",
+"name": "SuperHero Burger Torget",
+"lat": 63.42929062,
+"lon": 10.39277815,
+"address": "Prinsens Gate 9",
+"rating": 8.4,
+"scale": 10,
+"count": 188,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/superhero-burger-1",
+"categories": [
+"burger",
+"drinks",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "superhero-burger-1",
+"online": true,
+"short_description": "Superheroiske burgere",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5b2d08ba178c4a000be9c36c",
+"name": "Ilsvika Restaurant",
+"lat": 63.43132546,
+"lon": 10.3602215,
+"address": "Mellomila 64",
+"rating": 7.8,
+"scale": 10,
+"count": 43,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ilsvika-restaurant-1",
+"categories": [
+"turkish",
+"pizza",
+"burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ilsvika-restaurant-1",
+"online": true,
+"short_description": "Turkish cuisine!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5b98f630cbe6ab000d85adf0",
+"name": "Oska Pizzeria",
+"lat": 63.43185105,
+"lon": 10.40851065,
+"address": "Bakkegata 2",
+"rating": 8.2,
+"scale": 10,
+"count": 274,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/oska-pizzeria-as",
+"categories": [
+"pizza",
+"kebab",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "oska-pizzeria-as",
+"online": true,
+"short_description": "Kåret til byens beste kebab og pizza!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5ba0c1cea44464000b7c4cce",
+"name": "Røft Rôtisseri Trondheim",
+"lat": 63.43648732,
+"lon": 10.39945551,
+"address": "Sjøgangen 6",
+"rating": 8.8,
+"scale": 10,
+"count": 76,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/rft-rotisseri",
+"categories": [
+"american",
+"bbq",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "rft-rotisseri",
+"online": true,
+"short_description": "Røft. Rått. Ekte.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5bc5ed7e52bc2e000c88f6e1",
+"name": "Star Kebab",
+"lat": 63.43338997,
+"lon": 10.39816544,
+"address": "Olav Tryggvasons gate 22",
+"rating": 8.4,
+"scale": 10,
+"count": 448,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/star-kebab",
+"categories": [
+"kebab",
+"pizza",
+"hamburger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "star-kebab",
+"online": true,
+"short_description": "Kebab, hamburger, pizza og annet digg!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5bc630c5f4c93d000b43a8d8",
+"name": "Krem Mat & Kaffehus",
+"lat": 63.43627174,
+"lon": 10.45559406,
+"address": "Falkenborgveien 1",
+"rating": 8.4,
+"scale": 10,
+"count": 10,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/krem-mat-og-kaffehus",
+"categories": [
+"pizza",
+"salad",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "krem-mat-og-kaffehus",
+"online": true,
+"short_description": "Lunsj, middag og kaker!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5bfbe00dda5a01000a7d06a0",
+"name": "Kompis Lade",
+"lat": 63.447069,
+"lon": 10.44417,
+"address": "Østmarkveien 2",
+"rating": 8.6,
+"scale": 10,
+"count": 132,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/kompis-lade",
+"categories": [
+"hamburger",
+"burger",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kompis-lade",
+"online": true,
+"short_description": "Din besteKompis!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c0a754a0ba732000b24c291",
+"name": "Kompis Byåsen",
+"lat": 63.406161,
+"lon": 10.35837,
+"address": "Byåsveien 162",
+"rating": 8.6,
+"scale": 10,
+"count": 207,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/kompis-byasen",
+"categories": [
+"hamburger",
+"pizza",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kompis-byasen",
+"online": true,
+"short_description": "Din besteKompis!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c19250842a451000a9a0d76",
+"name": "Lan Na Restaurant",
+"lat": 63.43298936,
+"lon": 10.40048414,
+"address": "Søndre gate 17",
+"rating": 9.0,
+"scale": 10,
+"count": 179,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/lan-na-restaurant",
+"categories": [
+"thai",
+"asian",
+"noodles"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "lan-na-restaurant",
+"online": true,
+"short_description": "Lan Na er en thairestaurant som fokuserer på eksotisk thaimat med autentiske smaker, tilpasset den vestlige gane for å gi deg den ultimate smaksopplevelsen.\n\nHelt fra starten har vi hatt et fokus på kvalitet, og er opptatt av å bruke gode råvarer. For å få den autentiske smaken bruker vi spesialimporterte asiatiske råvarer.\n​",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c4738e0481eb7000be9331f",
+"name": "Egon Søndre",
+"lat": 63.43278876,
+"lon": 10.40052831,
+"address": "Thomas Angells gate 8",
+"rating": 7.6,
+"scale": 10,
+"count": 31,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/egon",
+"categories": [
+"pizza",
+"burger",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon",
+"online": true,
+"short_description": "Helmaks, Egon!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c519ae61dea75000b18d631",
+"name": "Egon City Syd",
+"lat": 63.361803,
+"lon": 10.378187,
+"address": "Østre Rosten 28",
+"rating": 8.6,
+"scale": 10,
+"count": 90,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/egon-city-syd-1",
+"categories": [
+"burger",
+"grill",
+"milkshake"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon-city-syd-1",
+"online": false,
+"short_description": "Her vil de fleste finne noe de liker.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c519de40d0e3e000bf35d61",
+"name": "Kompis Heimdal",
+"lat": 63.3510537,
+"lon": 10.35594874,
+"address": "Ringvålvegen 2",
+"rating": 8.6,
+"scale": 10,
+"count": 194,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/kompis-heimdal",
+"categories": [
+"burger",
+"pizza",
+"milkshake"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kompis-heimdal",
+"online": true,
+"short_description": "Din besteKompis",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c51a21c3e7836000a89f3c6",
+"name": "Fellini",
+"lat": 63.35013805,
+"lon": 10.3548021,
+"address": "Heimdalsvegen 5",
+"rating": 8.4,
+"scale": 10,
+"count": 116,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/fellini",
+"categories": [
+"pasta",
+"burger",
+"pizza"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fellini",
+"online": true,
+"short_description": "Ekte italiensk pizza stekt i vedfyrt ovn.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c5cbb8a9d7566000c9906c0",
+"name": "SuperHero Pizza",
+"lat": 63.43311532,
+"lon": 10.39596864,
+"address": "Olav Tryggvason gate 33",
+"rating": 8.6,
+"scale": 10,
+"count": 226,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/superhero-pizza",
+"categories": [
+"pizza",
+"burger",
+"ribs"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "superhero-pizza",
+"online": true,
+"short_description": "SuperHeroiske pizzaer!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5c850e9a8634bd000c5a66df",
+"name": "Grano Midtbyen",
+"lat": 63.43418508,
+"lon": 10.4004398,
+"address": "Søndre Gate 25",
+"rating": 8.8,
+"scale": 10,
+"count": 513,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/grano",
+"categories": [
+"pizza",
+"italian",
+"panini"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "grano",
+"online": true,
+"short_description": "Ekte italiensk pizza.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5cb9f9e20be047000def7911",
+"name": "Baan Progressive Thai Cusine",
+"lat": 63.372295,
+"lon": 10.34275174,
+"address": "Øvre flatåsvei 4 d",
+"rating": 9.2,
+"scale": 10,
+"count": 105,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/baan-progressive-thai-cusine",
+"categories": [
+"thai",
+"noodles",
+"rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "baan-progressive-thai-cusine",
+"online": false,
+"short_description": "God og sunn Thaimat!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5cd167a13001d9e6f743904a",
+"name": "Bangkok Cafe",
+"lat": 63.43183626,
+"lon": 10.39076775,
+"address": "Dronningens gate 23",
+"rating": 9.2,
+"scale": 10,
+"count": 320,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/bangkok-cafe",
+"categories": [
+"asian",
+"thai",
+"noodles"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "bangkok-cafe",
+"online": true,
+"short_description": "\"Fast food\" med ferske råvarer og thaismaker!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5d1b66e15b0ffe8b584f1155",
+"name": "San Sebastian Torget ",
+"lat": 63.43092451,
+"lon": 10.39567888,
+"address": "Kongens gate 16",
+"rating": 7.0,
+"scale": 10,
+"count": 22,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/san-sebastian-torget",
+"categories": [
+"spanish",
+"tapas",
+"drinks"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "san-sebastian-torget",
+"online": true,
+"short_description": "Utforsk det spanske kjøkkenet!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5d4a9924f8e57fca2b0ac4e2",
+"name": "Fresh Fast Food",
+"lat": 63.434216,
+"lon": 10.4132863,
+"address": "Tmv-kaia 1",
+"rating": 8.2,
+"scale": 10,
+"count": 149,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/fresh-fast-food",
+"categories": [
+"pizza",
+"burger",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fresh-fast-food",
+"online": true,
+"short_description": "Enkel og fersk hurtigmat! 🍔",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5dac679d538e16f6c50ff7af",
+"name": "Viva Italia",
+"lat": 63.41013116,
+"lon": 10.44514954,
+"address": "Vegamot 12 ",
+"rating": 8.6,
+"scale": 10,
+"count": 51,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/viva-italia",
+"categories": [
+"pizza",
+"kebab",
+"hamburger"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "viva-italia",
+"online": true,
+"short_description": "Velkommen til Viva Italia!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5dc1bca6d82334c14f8c7d40",
+"name": "Bella Italia",
+"lat": 63.35053359,
+"lon": 10.35637915,
+"address": "Heimdalsvegen 2",
+"rating": 8.8,
+"scale": 10,
+"count": 241,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/bella-italia-2",
+"categories": [
+"pasta",
+"kebab",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "bella-italia-2",
+"online": true,
+"short_description": "Pizza, pasta, burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5dd53611da8fd1dbe0cc513a",
+"name": "Burger King Tiller",
+"lat": 63.35806705,
+"lon": 10.37469149,
+"address": "Ivar Lykkes vei 3",
+"rating": 8.0,
+"scale": 10,
+"count": 358,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/burger-king-tiller",
+"categories": [
+"burger",
+"vegetarian",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-tiller",
+"online": false,
+"short_description": "Flamed Grilled Burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5dd538baec58f1a549d32f93",
+"name": "Burger King City Syd",
+"lat": 63.361997,
+"lon": 10.377191,
+"address": "Østre Rosten",
+"rating": 7.8,
+"scale": 10,
+"count": 133,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/burger-king-city-syd",
+"categories": [
+"burger",
+"drinks",
+"fried chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-city-syd",
+"online": true,
+"short_description": "Helt konge!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5dde4124abc9a045f840900a",
+"name": "McDonald's Kongens gate",
+"lat": 63.430328,
+"lon": 10.394206,
+"address": "Kongens gate 9",
+"rating": 7.6,
+"scale": 10,
+"count": 805,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mcdonalds-kongens-gate",
+"categories": [
+"burger",
+"milkshake",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mcdonalds-kongens-gate",
+"online": true,
+"short_description": "i’m lovin it",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5dde41fc3dbc4cecfa93c907",
+"name": "McDonald's Tiller",
+"lat": 63.35940616,
+"lon": 10.37807556,
+"address": "Ivar Lykkesvei 2",
+"rating": 8.0,
+"scale": 10,
+"count": 1245,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mcdonalds-tiller-1",
+"categories": [
+"burger",
+"milkshake",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mcdonalds-tiller-1",
+"online": true,
+"short_description": "i’m lovin it",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5e1834d2a8fb53080cc495e9",
+"name": "Burger King Munkegata",
+"lat": 63.431139,
+"lon": 10.394337,
+"address": "Munkegata 30",
+"rating": 7.6,
+"scale": 10,
+"count": 471,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/burger-king-munkegata",
+"categories": [
+"burger",
+"drinks",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-munkegata",
+"online": true,
+"short_description": "Kongelige Burgere!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5e1835345909c158861c5c38",
+"name": "Burger King Lade",
+"lat": 63.44057,
+"lon": 10.460264,
+"address": "Haakon VII's gt 8-10",
+"rating": 8.4,
+"scale": 10,
+"count": 346,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/burger-king-lade",
+"categories": [
+"burger",
+"drinks",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-lade",
+"online": true,
+"short_description": "Flamedgrilled hamburgers",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5e7f4839a0cb5cc2c3a2e6af",
+"name": "Istanbul Döner Chef",
+"lat": 63.43322313,
+"lon": 10.40149181,
+"address": "Olav Tryggvasons gate 5",
+"rating": 8.2,
+"scale": 10,
+"count": 280,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/istanbul-doner-chef",
+"categories": [
+"turkish",
+"vegetarian",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "istanbul-doner-chef",
+"online": true,
+"short_description": "Kåret til beste kebab av Adressa!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5e80daf7c012ec44be9451af",
+"name": "Verona Pizzeria",
+"lat": 63.3506332,
+"lon": 10.3385679,
+"address": "Kongsvegen 49",
+"rating": 9.0,
+"scale": 10,
+"count": 99,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/verona-pizzeria",
+"categories": [
+"hamburger",
+"pizza",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "verona-pizzeria",
+"online": true,
+"short_description": "Pizza, kebab og burger!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5e831617c991511a91ef706b",
+"name": "Blåkiosken Lade",
+"lat": 63.4502909,
+"lon": 10.4425217,
+"address": "Sjømannsveien 14",
+"rating": 8.6,
+"scale": 10,
+"count": 248,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/blkiosken-lade",
+"categories": [
+"pizza",
+"kebab",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "blkiosken-lade",
+"online": true,
+"short_description": "Pizza & Grill!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5f68bcc94fbe47b0a34a3e2b",
+"name": "Hevd Bakeri & Pizzeria Torget",
+"lat": 63.4309787,
+"lon": 10.3951689,
+"address": "Kongens gate 18",
+"rating": 9.0,
+"scale": 10,
+"count": 85,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/hevd-hndverksbakeri",
+"categories": [
+"bakery",
+"sweets",
+"sandwich"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "hevd-hndverksbakeri",
+"online": true,
+"short_description": "En autentisk italiensk smaksopplevelse. Nybakt håndverksbrød og italiensk pizzeria!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5fa8f60e0ba4a97cf618c399",
+"name": "Sweet Gate",
+"lat": 63.4324069,
+"lon": 10.395315,
+"address": "Jomfrugata 6",
+"rating": 9.2,
+"scale": 10,
+"count": 48,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sweet-gate",
+"categories": [
+"bakery",
+"breakfast",
+"cake"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sweet-gate",
+"online": true,
+"short_description": "En familiebedrift med unike håndlagde biter sjokolade, konfekt, cupcakes og mye mer 🍓🍰",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5fb78e51fa084802570db8d2",
+"name": "Hagen Midtbyen",
+"lat": 63.4327824,
+"lon": 10.3995913,
+"address": "Thomas Angells gate 10",
+"rating": 9.4,
+"scale": 10,
+"count": 150,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/hagen-midtbyen",
+"categories": [
+"salad",
+"vegan",
+"vegetable"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "hagen-midtbyen",
+"online": true,
+"short_description": "Sesongbetont og kjapp plantebasert mat 🌱",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5fbe34c7c7761b6c89d6b9ed",
+"name": "Jennees Thaimat Take-Away",
+"lat": 63.3514786,
+"lon": 10.3524806,
+"address": "Ringvålvegen 14",
+"rating": 9.4,
+"scale": 10,
+"count": 53,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/jennees-thaimat-take-away",
+"categories": [
+"thai",
+"wok",
+"noodles"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jennees-thaimat-take-away",
+"online": false,
+"short_description": "Husk ny pick-up adresse! \nGod og sunn Thaimat laget med ferske råvarer og spennende krydder 🍛",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "5ff702aea56b0cc8eb31d93e",
+"name": "Héctor Food & Fiesta",
+"lat": 63.4349567,
+"lon": 10.4109886,
+"address": "Tmv-kaia 25 ",
+"rating": 8.8,
+"scale": 10,
+"count": 306,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/hctor-food-fiesta",
+"categories": [
+"mexican",
+"burrito",
+"taco"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "hctor-food-fiesta",
+"online": true,
+"short_description": "🌮 Mexico rett til deg",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "601038c9b6d715f21906f8e5",
+"name": "Fly Chicken Trondheim",
+"lat": 63.4330597,
+"lon": 10.3965499,
+"address": "Olav Tryggvasonsgate 31",
+"rating": 8.0,
+"scale": 10,
+"count": 653,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/fly-chicken-trondheim",
+"categories": [
+"chicken",
+"fried chicken",
+"wings"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fly-chicken-trondheim",
+"online": true,
+"short_description": "Real fried chicken - Juicy and crispy as cluck! 🍗",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "601a56d75aa7ac8447a96af3",
+"name": "Olivia Solsiden",
+"lat": 63.435524,
+"lon": 10.40912,
+"address": "Beddingen 16",
+"rating": 8.0,
+"scale": 10,
+"count": 214,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/olivia-solsiden",
+"categories": [
+"pizza",
+"pasta",
+"salad"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "olivia-solsiden",
+"online": true,
+"short_description": "Nærmere Italia kommer du ikke",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6048b72fa4e8b0c55a580b51",
+"name": "Fyr på Lade",
+"lat": 63.44025548,
+"lon": 10.46284108,
+"address": "Haakon VII`s gt 12 ",
+"rating": 8.8,
+"scale": 10,
+"count": 280,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/fyr-p-lade",
+"categories": [
+"burger",
+"hamburger",
+"grill"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fyr-p-lade",
+"online": true,
+"short_description": "En smaksopplevelse du sent vil glemme 🍔",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "60589295d06a35e96a570fcd",
+"name": "Espresso House Nordregate Trondheim",
+"lat": 63.4311004,
+"lon": 10.3978472,
+"address": "Nordre gate 1-3",
+"rating": 8.8,
+"scale": 10,
+"count": 144,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/espresso-house-nordregate-trondheim",
+"categories": [
+"café",
+"coffee",
+"bakery"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "espresso-house-nordregate-trondheim",
+"online": true,
+"short_description": "Kvalitet i alle ledd - fra kaffebønnene, bakeriet og til våre ansatte.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "60c085051f451d9d9dcb55b8",
+"name": "Sushime Ravnkloa",
+"lat": 63.4339538,
+"lon": 10.3944824,
+"address": "Fjordgata 45",
+"rating": 8.8,
+"scale": 10,
+"count": 146,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sushime-ravnkloa",
+"categories": [
+"sushi",
+"japanese",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sushime-ravnkloa",
+"online": false,
+"short_description": "Ordinær sushi på ekstraordinært vis",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "60c1e4549e3f8ee82619ee71",
+"name": "Benja Siam Syd",
+"lat": 63.361137,
+"lon": 10.378638,
+"address": "Østre Rosten 34",
+"rating": 9.0,
+"scale": 10,
+"count": 401,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/benja-siam",
+"categories": [
+"thai",
+"asian",
+"wok"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "benja-siam",
+"online": true,
+"short_description": "Smakfull thaimat slik den blir servert i Thailand",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "60eef30a5366fb020ded1f13",
+"name": "Thai Thai Trondheim Torg",
+"lat": 63.430055,
+"lon": 10.392919,
+"address": "Kongensgata 9",
+"rating": 8.0,
+"scale": 10,
+"count": 31,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/thai-thai-trondheim-torg",
+"categories": [
+"thai",
+"chicken",
+"wok"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "thai-thai-trondheim-torg",
+"online": true,
+"short_description": "En opplevelse i autentisk og smakfull Thaimat.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6111039637d451a2a16b52e1",
+"name": "TeaOlogy Trondheim",
+"lat": 63.429553,
+"lon": 10.392905,
+"address": "Dette er en virtuell restaurant",
+"rating": 9.0,
+"scale": 10,
+"count": 66,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/teaology-trondheim",
+"categories": [
+"bubble tea",
+"asian",
+"drinks"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "teaology-trondheim",
+"online": true,
+"short_description": "Premium classic and herbal teas. Real tea - real taste.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "611234e2cb1093a52a4d6283",
+"name": "Sams Pizza og Grill",
+"lat": 63.41946497,
+"lon": 10.39495651,
+"address": "Elgeseter Gate 18",
+"rating": 7.4,
+"scale": 10,
+"count": 50,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sams-pizza-grill",
+"categories": [
+"pizza",
+"kebab",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sams-pizza-grill",
+"online": true,
+"short_description": "Fersk pizza, smakfull kebab, saftig burger!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48031daa3339050ddb1bd",
+"name": "Sabrura City Lade",
+"lat": 63.443647,
+"lon": 10.446891,
+"address": "Haakon VIIs gate 9",
+"rating": 8.8,
+"scale": 10,
+"count": 24,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-city-lade",
+"categories": [
+"asian",
+"bowl",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-city-lade",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48158d45ff72e61398845",
+"name": "Sabrura Solsiden",
+"lat": 63.435605,
+"lon": 10.415452,
+"address": "Bassengbakken 2",
+"rating": 8.6,
+"scale": 10,
+"count": 137,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-sticks-sushi-solsiden",
+"categories": [
+"asian",
+"bowl",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-sticks-sushi-solsiden",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c4824c7ef90d9c493984c7",
+"name": "Sabrura City Syd",
+"lat": 63.3617077,
+"lon": 10.3773177,
+"address": "Østre Rosten 30",
+"rating": 8.6,
+"scale": 10,
+"count": 107,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-sticks-sushi-city-syd",
+"categories": [
+"asian",
+"bowl",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-sticks-sushi-city-syd",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c482fbbba76c007e751eeb",
+"name": "Big Bite Trondheim Torg",
+"lat": 63.430099,
+"lon": 10.393372,
+"address": "Kongens gt 11",
+"rating": 8.8,
+"scale": 10,
+"count": 111,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-trondheim-torg",
+"categories": [
+"bowl",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-trondheim-torg",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48641c15ce0b4e8e63a37",
+"name": "SOT Solsiden",
+"lat": 63.4342388,
+"lon": 10.4129912,
+"address": "Tmv-Kaia 3",
+"rating": 7.6,
+"scale": 10,
+"count": 35,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sot-solsiden",
+"categories": [
+"burger",
+"chicken",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sot-solsiden",
+"online": true,
+"short_description": "Hos Sot finner du dedikerte kokker med et brennende ønske om å servere deg byens diggeste burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c4879b2a2e57e478753202",
+"name": "SOT & Sabrura Torvet",
+"lat": 63.4298768,
+"lon": 10.3961694,
+"address": "Munkegata 19",
+"rating": 8.2,
+"scale": 10,
+"count": 123,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sot-torget",
+"categories": [
+"asian",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sot-torget",
+"online": true,
+"short_description": "Digge Burgere, Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48993c4df312229a56adc",
+"name": "Sabrura Bakklandet",
+"lat": 63.42789129,
+"lon": 10.40279164,
+"address": "Øvre Bakklandet",
+"rating": 8.8,
+"scale": 10,
+"count": 120,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-sticks-sushi-bakklandet",
+"categories": [
+"asian",
+"fish",
+"japanese"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-sticks-sushi-bakklandet",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48b6f7ef90d9c4939acd3",
+"name": "Big Bite City Lade",
+"lat": 63.443837,
+"lon": 10.446897,
+"address": "Haakon VII gt 9",
+"rating": 8.6,
+"scale": 10,
+"count": 71,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-city-lade",
+"categories": [
+"bowl",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-city-lade",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48e5b2a2e57e478754d33",
+"name": "Big Bite City Syd",
+"lat": 63.361786,
+"lon": 10.377666,
+"address": "Østre Rosten 28/30",
+"rating": 8.4,
+"scale": 10,
+"count": 100,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-city-syd",
+"categories": [
+"bowl",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-city-syd",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c48efe7d30bf19e7e65ab6",
+"name": "Big Bite Nordre",
+"lat": 63.4324911,
+"lon": 10.3977714,
+"address": "Nordre gt 11",
+"rating": 8.8,
+"scale": 10,
+"count": 101,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-nordre",
+"categories": [
+"bowl",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-nordre",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c490cd2a2e57e478755af4",
+"name": "Big Bite Sirkus",
+"lat": 63.436033,
+"lon": 10.456013,
+"address": "Falkenborgveien 1",
+"rating": 8.8,
+"scale": 10,
+"count": 93,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-sirkus",
+"categories": [
+"bowl",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-sirkus",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61c491db1ba9de8d9b88b9c8",
+"name": "Big Bite Tiller",
+"lat": 63.358307,
+"lon": 10.374419,
+"address": "Ivar Lykkes veg 3",
+"rating": 8.8,
+"scale": 10,
+"count": 118,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-tiller",
+"categories": [
+"bowl",
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-tiller",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61caf68baba5ae1db1a2f220",
+"name": "Kompis Sorgenfri",
+"lat": 63.405126,
+"lon": 10.400159,
+"address": "Sorgenfriveien 18",
+"rating": 8.4,
+"scale": 10,
+"count": 83,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/kompis-sorgenfri",
+"categories": [
+"bbq",
+"burger",
+"milkshake"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kompis-sorgenfri",
+"online": true,
+"short_description": "Din besteKompis",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61cb237ad87a216c8d06a39a",
+"name": "Sabrura Sirkus",
+"lat": 63.4357634,
+"lon": 10.4571473,
+"address": "Falkenborgvegen 1",
+"rating": 8.8,
+"scale": 10,
+"count": 55,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-sirkus",
+"categories": [
+"asian",
+"bowl",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-sirkus",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61e69f09a8cbe8d768e3dc99",
+"name": "Sesam",
+"lat": 63.4225311,
+"lon": 10.3949292,
+"address": "Elgeseter Gate 1",
+"rating": 8.2,
+"scale": 10,
+"count": 556,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sesam-burger",
+"categories": [
+"burger",
+"chicken",
+"falafel"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sesam-burger",
+"online": true,
+"short_description": "Burger, kebab og pizza. Sesam er stedet for god mat!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61e6a13efe6ac47c9e75cf2c",
+"name": "Pizza Roma Trondheim",
+"lat": 63.4298891,
+"lon": 10.3671001,
+"address": "Abelsborg gate 10",
+"rating": 8.8,
+"scale": 10,
+"count": 366,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizza-roma-trondheim",
+"categories": [
+"burger",
+"chicken",
+"falafel"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizza-roma-trondheim",
+"online": true,
+"short_description": "Uforglemmelige smaker",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61f3da70b7dc0c52a8cb3023",
+"name": "Egon Solsiden",
+"lat": 63.434701,
+"lon": 10.411719,
+"address": "TMV-Kaia 21",
+"rating": 8.4,
+"scale": 10,
+"count": 95,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/egon-solsiden",
+"categories": [
+"burger",
+"drinks",
+"european"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon-solsiden",
+"online": true,
+"short_description": "Her vil de fleste finne noe de liker.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "61f926d12691977e36745a29",
+"name": "Ace Asiamat",
+"lat": 63.4292983,
+"lon": 10.3647896,
+"address": "Hanskemakerbakken 7",
+"rating": 8.6,
+"scale": 10,
+"count": 132,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ace-asiamat-strindheim",
+"categories": [
+"asian",
+"noodles",
+"wok"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ace-asiamat-strindheim",
+"online": true,
+"short_description": "Autentisk, asiatisk mat.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "620519caa4e4460a0f23bfe5",
+"name": "Egon Lade",
+"lat": 63.442888,
+"lon": 10.447138,
+"address": "Haakon VIIs gate 9",
+"rating": 8.8,
+"scale": 10,
+"count": 106,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/egon-lade",
+"categories": [
+"american",
+"burger",
+"grill"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon-lade",
+"online": true,
+"short_description": "Her vil de fleste finne noe de liker.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "620b73617770a7570db86992",
+"name": "Vyda Restaurant",
+"lat": 63.4215353,
+"lon": 10.4471614,
+"address": "Magnus Berrføtts veg 4A",
+"rating": 9.0,
+"scale": 10,
+"count": 245,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/vyda-restaurant",
+"categories": [
+"asian",
+"fried rice",
+"noodles"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "vyda-restaurant",
+"online": false,
+"short_description": "Vietnamesisk restaurant",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "620d54fd84d96c650dfdf76e",
+"name": "Jordbærpikene Tiller",
+"lat": 63.361764,
+"lon": 10.378109,
+"address": "Østre Rosten 28-30",
+"rating": 8.2,
+"scale": 10,
+"count": 52,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/jordbrpikene-tiller",
+"categories": [
+"cake",
+"dessert",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jordbrpikene-tiller",
+"online": true,
+"short_description": "Lune Salater, digge Burgere og saftig Club Sandwich, laget på eget kjøkken med sesongens friske råvarer",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6218927509982d80b29d741e",
+"name": "Espresso House Trondheim Torg",
+"lat": 63.4303851,
+"lon": 10.393291,
+"address": "Kongens gate 11",
+"rating": 9.0,
+"scale": 10,
+"count": 104,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/espresso-house-trondheim-torg",
+"categories": [
+"bagel",
+"bakery",
+"breakfast"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "espresso-house-trondheim-torg",
+"online": true,
+"short_description": "Kvalitet i alle ledd – fra kaffebønnene, bakeriet og til våre ansatte.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "621893c08ed64f0f6a488e71",
+"name": "Espresso House City Lade",
+"lat": 63.4435411,
+"lon": 10.4478207,
+"address": "City Lade, Haakon VIIs gate 9",
+"rating": 9.0,
+"scale": 10,
+"count": 30,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/espresso-house-city-lade",
+"categories": [
+"bagel",
+"bakery",
+"breakfast"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "espresso-house-city-lade",
+"online": true,
+"short_description": "Kvalitet i alle ledd – fra kaffebønnene, bakeriet og til våre ansatte.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6221f4a8ebcd664c5e1649f4",
+"name": "Jordbærpikene Leangen",
+"lat": 63.4357292,
+"lon": 10.4572117,
+"address": "Falkenborgvegen 9",
+"rating": 8.0,
+"scale": 10,
+"count": 27,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/jordbrpikene-leangen",
+"categories": [
+"burger",
+"café",
+"cake"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jordbrpikene-leangen",
+"online": true,
+"short_description": "Lune Salater, digge Burgere og saftig Club Sandwich, laget på eget kjøkken med sesongens friske råvarer",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "62383894d7c7116944a0c704",
+"name": "Stjernegrillen",
+"lat": 63.3531662,
+"lon": 10.3555242,
+"address": "Søbstadvegen 12",
+"rating": 9.0,
+"scale": 10,
+"count": 405,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/stjernegrillen",
+"categories": [
+"burger",
+"chicken",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "stjernegrillen",
+"online": true,
+"short_description": "Pizza, grillretter, burgere og mer!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6241bef0b6ce785b3e79af28",
+"name": "Hevd Bakeri & Pizzeria Adressahuset",
+"lat": 63.432677,
+"lon": 10.407785,
+"address": "Ferjemannsveien 10",
+"rating": 9.8,
+"scale": 10,
+"count": 19,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/hevd-adressa",
+"categories": [
+"pizza",
+"salad",
+"sandwich"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "hevd-adressa",
+"online": false,
+"short_description": "Noe godt til lunsj, pizza og andre italienske fristelser 🥨",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6241c1b63f9d03cabe1f2192",
+"name": "Pasta Lab Olavstorget",
+"lat": 63.4339267,
+"lon": 10.4040513,
+"address": "Kjøpmannsgata 48",
+"rating": 9.0,
+"scale": 10,
+"count": 62,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pasta-lab-olavstorget",
+"categories": [
+"pasta",
+"italian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pasta-lab-olavstorget",
+"online": true,
+"short_description": "Når du bestiller mat fra Pasta Lab blir det som å bestille direkte fra Italia. Ingen carbonara med fløte, eller kylling i pastaen. I Italia bruker de ikke kylling i pasta. Altså, aldri.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "625024af1e22335eed6c05ba",
+"name": "Maki",
+"lat": 63.4314867,
+"lon": 10.4074286,
+"address": "Nedre Bakklandet 75",
+"rating": 9.2,
+"scale": 10,
+"count": 116,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/maki",
+"categories": [
+"asian",
+"fish",
+"japanese"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "maki",
+"online": true,
+"short_description": "Hos oss står gode råvarer i fokus, og maten lages av erfarne kokker med bakgrunn fra både det nordiske og japanske kjøkken.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "62949552955691bf48f76cea",
+"name": "Barbecuez - Solsiden",
+"lat": 63.4333464,
+"lon": 10.4109657,
+"address": "Innherredsveien 14",
+"rating": 8.6,
+"scale": 10,
+"count": 306,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/barbecuez",
+"categories": [
+"burger",
+"chicken",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "barbecuez",
+"online": true,
+"short_description": "Deilig og koselig!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "629497e905a89043be5241a9",
+"name": "Ekspress Pizza & Grill - Leveres av restauranten",
+"lat": 63.3947873,
+"lon": 10.3362814,
+"address": "Odd Husbys veg 24",
+"rating": 9.4,
+"scale": 10,
+"count": 54,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ekspress-pizza-grill",
+"categories": [
+"burger",
+"chicken",
+"falafel"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ekspress-pizza-grill",
+"online": false,
+"short_description": "🚙 Denne restauranten leverer selv. Alle henvendelser må derfor rettes direkte til restaurantens kontaktnummer: +4790958948",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "62a9b3b37e98ff8b4583fabe",
+"name": "Il Fornaio",
+"lat": 63.43037007,
+"lon": 10.45245065,
+"address": "Kong Øysteins veg 3",
+"rating": 9.4,
+"scale": 10,
+"count": 233,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/il-fornaio",
+"categories": [
+"drinks",
+"italian",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "il-fornaio",
+"online": true,
+"short_description": "Saftig italiensk pizza!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "62f3bee03603aa41a1f5b383",
+"name": "Nardo Pizza & Grill",
+"lat": 63.4108369,
+"lon": 10.4171134,
+"address": "Torbjørn Bratts veg 11",
+"rating": 8.6,
+"scale": 10,
+"count": 138,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/nardo-pizza-grill",
+"categories": [
+"burger",
+"chicken",
+"grill"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "nardo-pizza-grill",
+"online": true,
+"short_description": "Italiensk basert restaurant",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "633c07d07d58fd3bd9428c82",
+"name": "Jordbærpikene Byhaven",
+"lat": 63.433427,
+"lon": 10.396952,
+"address": "Olav Tryggv.gt. 28",
+"rating": 9.4,
+"scale": 10,
+"count": 71,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/jordbrpikene-byhaven",
+"categories": [
+"burger",
+"café",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jordbrpikene-byhaven",
+"online": true,
+"short_description": "Lune Salater, digge Burgere og saftig Club Sandwich, laget på eget kjøkken med sesongens friske råvarer",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "635271a4e801a3122c34074b",
+"name": "Trønderburger",
+"lat": 63.4334233,
+"lon": 10.3980588,
+"address": "Olav Tryggvasons gate 22",
+"rating": 8.8,
+"scale": 10,
+"count": 599,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/trnderburger",
+"categories": [
+"burger",
+"american",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "trnderburger",
+"online": true,
+"short_description": "Saftige smashburgers og håndkuttede fries!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "638f23942e914fc8314ea26a",
+"name": "PaoPao Bao & Ramen",
+"lat": 63.429461,
+"lon": 10.3927972,
+"address": "Prinsens gate 13",
+"rating": 9.0,
+"scale": 10,
+"count": 160,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/paopao-bao-ramen",
+"categories": [
+"ramen",
+"noodles",
+"soup"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "paopao-bao-ramen",
+"online": true,
+"short_description": "En original Asiatisk matopplevelse",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6396fdf58ef05480679bc9f1",
+"name": "Thuy Asia",
+"lat": 63.4364322,
+"lon": 10.4280841,
+"address": "Innherredsveien 65A",
+"rating": 9.0,
+"scale": 10,
+"count": 246,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/thuy-asia",
+"categories": [
+"asian",
+"vietnamese",
+"chinese"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "thuy-asia",
+"online": false,
+"short_description": "En liten asiatisk familiedrevet restaurant som befinner seg i nærheten av sentrum i Trondheim.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "63c11c02320e985cf89435b6",
+"name": "Burger.no",
+"lat": 63.4314904,
+"lon": 10.4074522,
+"address": "Nedre Bakklandet 75",
+"rating": 9.2,
+"scale": 10,
+"count": 90,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/bakklandet-burger",
+"categories": [
+"burger",
+"vegetarian",
+"beyondmeat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "bakklandet-burger",
+"online": true,
+"short_description": "En liten sjappe med et stort hjerte for burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "63c11cb0cd15e64b908342d4",
+"name": "Baba Byhaven",
+"lat": 63.4336421,
+"lon": 10.3960301,
+"address": "Olav Tryggvasons Gate 28",
+"rating": 8.8,
+"scale": 10,
+"count": 241,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/baba-byhaven",
+"categories": [
+"sandwich",
+"juice",
+"smoothie"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "baba-byhaven",
+"online": true,
+"short_description": "Digge sandwiches, juice, smoothies og shakes 🥪",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "640096e5b567f56ed8a31f31",
+"name": "Boba Joy Bubble Tea & More",
+"lat": 63.4330183,
+"lon": 10.4032403,
+"address": "Olav Tryggvasons Gate 1",
+"rating": 9.4,
+"scale": 10,
+"count": 111,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/boba-joy-bubble-tea-more",
+"categories": [
+"bubble tea",
+"coffee",
+"drinks"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "boba-joy-bubble-tea-more",
+"online": true,
+"short_description": "Delicious bubble tea, fresh iced tea and slushies",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6409e4f25bcb0ff784f60188",
+"name": "Bistro Byåsen",
+"lat": 63.4020948,
+"lon": 10.3571638,
+"address": "Munkvollvegen 76",
+"rating": 8.8,
+"scale": 10,
+"count": 88,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/bistro-bysen",
+"categories": [
+"pizza",
+"salad",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "bistro-bysen",
+"online": true,
+"short_description": "Kjent for våre gyldne pizza, saftige burgere og kulinariske kebaber.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6422ec1c32ba7b81d03e6ad2",
+"name": "Domino's Pizza Lerkendal",
+"lat": 63.4118469,
+"lon": 10.4046178,
+"address": "Klæbuveien 125",
+"rating": 8.2,
+"scale": 10,
+"count": 130,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/domimos-pizza-lerkendal",
+"categories": [
+"pizza",
+"american",
+"vegetarian"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "domimos-pizza-lerkendal",
+"online": true,
+"short_description": "🚙 Denne restauranten leverer selv. Alle henvendelser må derfor rettes direkte til restaurantens kontaktnummer: +4794099347",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6422ec7b8728242021a1a4c5",
+"name": "Domino's Pizza Moholt",
+"lat": 63.4105202,
+"lon": 10.4363999,
+"address": "Jonsvannsveien 142",
+"rating": 7.8,
+"scale": 10,
+"count": 116,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/dominos-pizza-moholt",
+"categories": [
+"pizza",
+"american",
+"vegetarian"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "dominos-pizza-moholt",
+"online": true,
+"short_description": "🚙 Denne restauranten leverer selv. Alle henvendelser må derfor rettes direkte til restaurantens kontaktnummer: +4794099348",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6426a8f3fd26261247e0bddb",
+"name": "Egon Prinsen",
+"lat": 63.43085697,
+"lon": 10.3917491,
+"address": "Kongens gate 30",
+"rating": 8.8,
+"scale": 10,
+"count": 170,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/egon-prinsen",
+"categories": [
+"burger",
+"grill",
+"hamburger"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon-prinsen",
+"online": true,
+"short_description": "Her vil de fleste finne noe de liker.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64412894ba56cbf326912894",
+"name": "Sumo Torget",
+"lat": 63.4308311,
+"lon": 10.3927951,
+"address": "Kongens gate 22",
+"rating": 8.4,
+"scale": 10,
+"count": 161,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sumo-torget",
+"categories": [
+"asian",
+"sushi",
+"duck"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sumo-torget",
+"online": true,
+"short_description": "Playful Asian Fusion",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6447a61b1dd69573e9e4585e",
+"name": "Namaste Norge Trondheim",
+"lat": 63.4338275,
+"lon": 10.4011249,
+"address": "Brattørgata 5",
+"rating": 9.2,
+"scale": 10,
+"count": 332,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/namaste-norge",
+"categories": [
+"indian",
+"chicken",
+"vegetable"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "namaste-norge",
+"online": true,
+"short_description": "Et panoramisk utvalg av autentisk indisk og asiatisk fusjonsmat.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6448df9fa11cb2bdb1445342",
+"name": "Mama Mia",
+"lat": 63.387319,
+"lon": 10.329919,
+"address": "Enromvegen 2",
+"rating": 8.8,
+"scale": 10,
+"count": 94,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mama-mia-trondheim",
+"categories": [
+"grill",
+"kebab",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mama-mia-trondheim",
+"online": true,
+"short_description": "Kebab, pizza, burger og mer!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "644bb8acaaa7c47124bc10d2",
+"name": "Naboen Pizza & Grill",
+"lat": 63.361868,
+"lon": 10.389665,
+"address": "Torvmyra 2",
+"rating": 9.2,
+"scale": 10,
+"count": 94,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/naboen-pizzagrill",
+"categories": [
+"pizza",
+"italian",
+"grill"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "naboen-pizzagrill",
+"online": true,
+"short_description": "Vi tilbyr et stort utvalg av retter",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6454f0931c7dfb1b6b70f51d",
+"name": "S&S Kiosk & Mat",
+"lat": 63.4358594,
+"lon": 10.420059,
+"address": "Kirkegata 69",
+"rating": 7.4,
+"scale": 10,
+"count": 46,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ss-kiosk-mat",
+"categories": [
+"burger",
+"kebab",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ss-kiosk-mat",
+"online": true,
+"short_description": "Smakfull kebab, burger og pizza!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64805c081178987248cb1a6e",
+"name": "Ruccola",
+"lat": 63.4130869,
+"lon": 10.3766477,
+"address": "Gamle Åsvei 64",
+"rating": 8.4,
+"scale": 10,
+"count": 76,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ruccola-trondheim",
+"categories": [
+"burger",
+"grill",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ruccola-trondheim",
+"online": true,
+"short_description": "Pizza og grill",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64a4080bed345b5a891e8dc6",
+"name": "Wood City Syd",
+"lat": 63.361988,
+"lon": 10.376949,
+"address": "Østre Rosten 28",
+"rating": 8.2,
+"scale": 10,
+"count": 62,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/wood-city-syd",
+"categories": [
+"pizza",
+"italian",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "wood-city-syd",
+"online": true,
+"short_description": "Vedfyrt. Håndtverk. Pizza.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64d4f8012f48951d30d2f8fd",
+"name": "Fyr på Valentinlyst",
+"lat": 63.42402,
+"lon": 10.441049,
+"address": "Anders Estenstads veg 2",
+"rating": 8.4,
+"scale": 10,
+"count": 308,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/fyr-p-valentinlyst",
+"categories": [
+"american",
+"bbq",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fyr-p-valentinlyst",
+"online": true,
+"short_description": "En smaksopplevelse du sent vil glemme 🍔",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64f98f71653ce15fe43120cf",
+"name": "Leos Pizza",
+"lat": 63.4336257,
+"lon": 10.3938727,
+"address": "Munkegata 39",
+"rating": 8.6,
+"scale": 10,
+"count": 106,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/leos-trondheim",
+"categories": [
+"italian",
+"pizza",
+"local"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "leos-trondheim",
+"online": false,
+"short_description": "Vi har NY Meny!!! Sjekk våre mange nye varer!!! Du kan nå også velge alle våre pizzaer i to størrelser; liten pizza 30 cm og vår klassiske Leo's style 35 cm !!!!!!! \nAutentiske, italienske retter og varer! Laget av ekte italienere fra hjertet av Italia",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6513efed79cbdb32e35fac1a",
+"name": "Robata Asian Fusion",
+"lat": 63.4337826,
+"lon": 10.3937985,
+"address": "Munkegata 41",
+"rating": 8.6,
+"scale": 10,
+"count": 91,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/robata-asian-fusion",
+"categories": [
+"sushi",
+"asian",
+"bowl"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "robata-asian-fusion",
+"online": true,
+"short_description": "Robata er en ny restaurant som fokuserer på asian fusion med spennende asiatiske varmretter og sushi.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65533fbad6239951485ef287",
+"name": "Romolslia Pizza & Grill",
+"lat": 63.3781946,
+"lon": 10.3645751,
+"address": "Innbrektsflata 1",
+"rating": 8.4,
+"scale": 10,
+"count": 86,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/romolslia-pizza-grill",
+"categories": [
+"pizza",
+"kebab",
+"burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "romolslia-pizza-grill",
+"online": true,
+"short_description": "Digg pizza, kebab og mer",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "659d42eebb7511403ed4ad99",
+"name": "Burger King Tunga",
+"lat": 63.421118,
+"lon": 10.4607075,
+"address": "Tungasletta 14",
+"rating": 8.2,
+"scale": 10,
+"count": 905,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/burger-king-tungsletta",
+"categories": [
+"burger",
+"dessert",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-tungsletta",
+"online": true,
+"short_description": "Flamed Grilled Burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "659ea133978ec963a9e2dd61",
+"name": "Digg Pizza Nordre Gate",
+"lat": 63.4330019,
+"lon": 10.39758551,
+"address": "Nordre gate 15",
+"rating": 8.2,
+"scale": 10,
+"count": 503,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/digg-pizza-nordre-gate",
+"categories": [
+"pizza",
+"vegetarian",
+"american"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "digg-pizza-nordre-gate",
+"online": true,
+"short_description": "Digg pizza til digg pris",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65a114a78dd03532faa83329",
+"name": "Smile Pizza & Grill",
+"lat": 63.43272082,
+"lon": 10.4248898,
+"address": "Stadsing Dahls gate 34",
+"rating": 9.2,
+"scale": 10,
+"count": 115,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/smile-pizza-grill",
+"categories": [
+"burger",
+"falafel",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "smile-pizza-grill",
+"online": true,
+"short_description": "Gjør dagen din annerledes med smilepizza!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65aa38f791e57e59f1d90ad1",
+"name": "Los Tacos Trondheim",
+"lat": 63.4334652,
+"lon": 10.4014055,
+"address": "Olav Tryggvasons gate 8",
+"rating": 8.2,
+"scale": 10,
+"count": 630,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/los-tacos-trondheim",
+"categories": [
+"taco",
+"burrito",
+"mexican"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "los-tacos-trondheim",
+"online": true,
+"short_description": "American-Mexican Fast Casual Restaurant 🌯 🌮",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65afbc9ab126cf3653b81473",
+"name": "Sabi Sushi Valentinlyst",
+"lat": 63.42467,
+"lon": 10.441372,
+"address": "Anders Estenstads veg 2",
+"rating": 8.8,
+"scale": 10,
+"count": 144,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabi-sushi-valentinlyst",
+"categories": [
+"asian",
+"bento",
+"dumplings"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabi-sushi-valentinlyst",
+"online": true,
+"short_description": "Oppplev sushi på sitt beste",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65afc3b0b8652b541f527dcc",
+"name": "Sabi Sushi Moholt",
+"lat": 63.409601,
+"lon": 10.444171,
+"address": "Vegamot 8",
+"rating": 8.6,
+"scale": 10,
+"count": 141,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabi-sushi-moholt",
+"categories": [
+"asian",
+"bento",
+"dumplings"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabi-sushi-moholt",
+"online": true,
+"short_description": "Oppplev sushi på sitt beste",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65b257d7d1d0b61a47058204",
+"name": "Churros Tequeños & Mer DIDAU",
+"lat": 63.4322289,
+"lon": 10.3924374,
+"address": "Prinsens gate 51",
+"rating": 8.6,
+"scale": 10,
+"count": 82,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/churros-tequeos-og-mer-didau",
+"categories": [
+"mexican",
+"american",
+"dessert"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "churros-tequeos-og-mer-didau",
+"online": true,
+"short_description": "Deilige churros, tequeños og mer!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65cc9bb7d24a2b7a5ec07efa",
+"name": "Uncles - Smashburgers",
+"lat": 63.43048348056834,
+"lon": 10.396846570510462,
+"address": "Kongens gate 14, 7011 Trondheim, Norway",
+"rating": 9.2,
+"scale": 10,
+"count": 133,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/uncles-trondheim",
+"categories": [
+"burger",
+"hamburger",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "uncles-trondheim",
+"online": false,
+"short_description": "We make true one and only maillard smashburgers.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65cddb1a0e716f00ee8f2d9b",
+"name": "Burger King Olav Tryggvasonsgt.",
+"lat": 63.433258,
+"lon": 10.400602,
+"address": "Olav Tryggvasons gate 14",
+"rating": 7.6,
+"scale": 10,
+"count": 402,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/burger-king-olav-tryggvasonsgt",
+"categories": [
+"burger",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-olav-tryggvasonsgt",
+"online": true,
+"short_description": "Flamed Grilled Burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65dc8a9337c48d07911c9e60",
+"name": "PizzaPizza Jakobsli",
+"lat": 63.4284718,
+"lon": 10.4955301,
+"address": "Jakobslivegen 1",
+"rating": 8.8,
+"scale": 10,
+"count": 146,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzapizzatrondheim",
+"categories": [
+"pizza",
+"italian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzapizzatrondheim",
+"online": true,
+"short_description": "Italiensk kvalitetspizza der du bor",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65dde671a7b0c8116ce4deb3",
+"name": "Mr Chuong",
+"lat": 63.43071922350558,
+"lon": 10.414412426012177,
+"address": " Nonnegata 24",
+"rating": 8.8,
+"scale": 10,
+"count": 143,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mr-chuong",
+"categories": [
+"asian",
+"fried rice",
+"rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mr-chuong",
+"online": true,
+"short_description": "Velkommen til Mr.Chuong!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65e0561786d46c4db4c80261",
+"name": "Sabrura Skovgård",
+"lat": 63.4284718,
+"lon": 10.4955301,
+"address": "Jakobslivegen 1B",
+"rating": 8.8,
+"scale": 10,
+"count": 118,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-skovgrd",
+"categories": [
+"asian",
+"japanese",
+"poke"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-skovgrd",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65f4571411be115c5ff4a9d2",
+"name": "Patron Burrito",
+"lat": 63.4344759,
+"lon": 10.4137274,
+"address": "Dette er en virtuell restaurant",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/patron-burrito",
+"categories": [
+"burrito",
+"mexican",
+"american"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "patron-burrito",
+"online": false,
+"short_description": "Saftig burrito og fries!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65f9a42d9876a16182acc7e1",
+"name": "Sabrura Byåsen",
+"lat": 63.398468,
+"lon": 10.358441,
+"address": "Bøckmans veg 113",
+"rating": 8.8,
+"scale": 10,
+"count": 204,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabrura-bysen",
+"categories": [
+"asian",
+"bowl",
+"japanese"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-bysen",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6613a8baa15ef866e577c53d",
+"name": "Juicy Burger Midtbyen",
+"lat": 63.4330383,
+"lon": 10.3970494,
+"address": "Nordre gate 20",
+"rating": 8.4,
+"scale": 10,
+"count": 157,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/juicy-burger-trondheim",
+"categories": [
+"hamburger",
+"burger",
+"local"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "juicy-burger-trondheim",
+"online": false,
+"short_description": "Burgere med lokalt preg og uimotståelig smak!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "661fbd33ff1b1568e5361619",
+"name": "Baan Take-Away",
+"lat": 63.4411587,
+"lon": 10.4659694,
+"address": "Lade alle 84, Trondheim, Norway",
+"rating": 9.4,
+"scale": 10,
+"count": 106,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/baan-take-away",
+"categories": [
+"thai",
+"asian",
+"tempura"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "baan-take-away",
+"online": true,
+"short_description": "Tradisjonell og innovativ thaimat",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "664c7a612273de480c2513d1",
+"name": "Juicy Burger Byåsen",
+"lat": 63.3836405,
+"lon": 10.3640574,
+"address": "Forsøkslia 9E",
+"rating": 8.8,
+"scale": 10,
+"count": 37,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/hammerhead-brewing-company",
+"categories": [
+"bbq",
+"burger",
+"mexican"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "hammerhead-brewing-company",
+"online": false,
+"short_description": "Uimotståelige burgere! 🤤🍔",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "664d9dc52b117f45247ad485",
+"name": "NaaN-Stop Tikka",
+"lat": 63.4336888,
+"lon": 10.4036497,
+"address": "Kjøpmannsgata 46",
+"rating": 8.6,
+"scale": 10,
+"count": 22,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/naan-stop-tikka",
+"categories": [
+"burger",
+"curry",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "naan-stop-tikka",
+"online": true,
+"short_description": "Pakistanske og indiske gleder",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "665eebab0221fe255e38c634",
+"name": "Osteria Moderna",
+"lat": 63.434004,
+"lon": 10.3987123,
+"address": "Carl Johans gate 6",
+"rating": 9.2,
+"scale": 10,
+"count": 25,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/osteria-moderna-trondheim",
+"categories": [
+"italian",
+"mediterranean",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "osteria-moderna-trondheim",
+"online": false,
+"short_description": "Osteria Moderna er kjent for sitt autentiske kjøkken sentrert rundt populære italienske retter med et moderne preg",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66bb81b8b1e2fa3bc263c210",
+"name": "Bubbly Tea Trondheim",
+"lat": 63.360557,
+"lon": 10.378861,
+"address": "Østre Rosten 34",
+"rating": 9.4,
+"scale": 10,
+"count": 101,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/bubbly-tea-trondheim",
+"categories": [
+"bubble tea",
+"tapioca",
+"fruit"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "bubbly-tea-trondheim",
+"online": true,
+"short_description": "Vi er stolte av å tilby en variert meny med et utvalg av boblete, fruktte og lette snacks, alt laget av de ferskeste og beste ingrediensene.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66d04fbdbc7ebb716d0f542a",
+"name": "McDonald's Solsiden",
+"lat": 63.4348053,
+"lon": 10.4143267,
+"address": "Beddingen 1-3",
+"rating": 7.6,
+"scale": 10,
+"count": 1346,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mcdonalds-solsiden",
+"categories": [
+"burger",
+"hamburger",
+"La Goffre"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mcdonalds-solsiden",
+"online": true,
+"short_description": "i’m lovin it",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66d58cc7640e2803dc7def08",
+"name": "Sabi Sushi Byåsen",
+"lat": 63.39547,
+"lon": 10.338379,
+"address": "Anders Wigens Veg 2",
+"rating": 9.0,
+"scale": 10,
+"count": 137,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sabi-sushi-bysen",
+"categories": [
+"asian",
+"bento",
+"dumplings"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabi-sushi-bysen",
+"online": true,
+"short_description": "Oppplev sushi på sitt beste",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66d6b9cc21b4081fd5ba8cdf",
+"name": "Starbucks Kongensgate",
+"lat": 63.430562,
+"lon": 10.397069,
+"address": "Kongens gate 14B",
+"rating": 8.4,
+"scale": 10,
+"count": 149,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/starbucks-kongensgate",
+"categories": [
+"breakfast",
+"coffee",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "starbucks-kongensgate",
+"online": true,
+"short_description": "Kaffe vil alltid være fokus og i våre hjerter, som gjør at vi alltid vil levere den aller beste Starbucks opplevelsen til deg.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66f67ee7baf30165758b79b9",
+"name": "Chill Charlie",
+"lat": 63.447204,
+"lon": 10.444838,
+"address": "Østmarveien 2",
+"rating": 9.0,
+"scale": 10,
+"count": 200,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/chill-charlie",
+"categories": [
+"coffee",
+"café",
+"smoothie"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "chill-charlie",
+"online": false,
+"short_description": "Friske og smakfulle sandwicher, smoothier og mye mer!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "670f7c9cc44a4f15e0dcb9b9",
+"name": "Boba Cha City Lade",
+"lat": 63.443878,
+"lon": 10.448778,
+"address": "Haakon VIIs gt. 9",
+"rating": 9.4,
+"scale": 10,
+"count": 48,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/boba-cha-city-lade",
+"categories": [
+"asian",
+"bubble tea",
+"juice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "boba-cha-city-lade",
+"online": true,
+"short_description": "When the taste matters! Best tasting bubble tea in Norway",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6718fe14e5743670e5fa21fa",
+"name": "Khawgeng Thai Tiller",
+"lat": 63.355928,
+"lon": 10.374578,
+"address": "Ivar Lykkes veg 5",
+"rating": 9.0,
+"scale": 10,
+"count": 87,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/khawgeng-thai-tiller",
+"categories": [
+"thai",
+"Central Asian",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "khawgeng-thai-tiller",
+"online": false,
+"short_description": "Original, fersk og saftig thaimat!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6720cc373490b25af7a9b82c",
+"name": "KōH i NōR",
+"lat": 63.4296874,
+"lon": 10.3984223,
+"address": "Vår Frue Strete 3",
+"rating": 8.6,
+"scale": 10,
+"count": 52,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/koh-i-nor-trondheim",
+"categories": [
+"asian",
+"Central Asian",
+"thai"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "koh-i-nor-trondheim",
+"online": false,
+"short_description": "Stedet hvor vestlige og østlige mattradisjoner møtes",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "672e24153445317f1f6d088c",
+"name": "PizzaPizza Lade",
+"lat": 63.4418231,
+"lon": 10.4545779,
+"address": "Star wash lade, haakon vll gt. 17A",
+"rating": 8.2,
+"scale": 10,
+"count": 46,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzapizza-heimdal",
+"categories": [
+"pizza",
+"italian",
+"vegan"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzapizza-heimdal",
+"online": false,
+"short_description": "Italiensk kvalitetspizza der du bor",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "677bb38b43d54365e91af6d2",
+"name": "Grano Tiller",
+"lat": 63.35917,
+"lon": 10.376951,
+"address": " Ivar lykkes Veg 2",
+"rating": 8.6,
+"scale": 10,
+"count": 123,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/grano-tiller",
+"categories": [
+"pizza",
+"italian",
+"vegan"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "grano-tiller",
+"online": true,
+"short_description": "Ekte italiensk pizza.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6790aa92a456de5e83771641",
+"name": "Maki & Burger Byhaven",
+"lat": 63.433462,
+"lon": 10.396795,
+"address": "Olav Tryggvasonsgt 28",
+"rating": 8.4,
+"scale": 10,
+"count": 33,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/maki-burger-byhaven",
+"categories": [
+"hamburger",
+"chicken",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "maki-burger-byhaven",
+"online": true,
+"short_description": "Hos oss står gode råvarer i fokus, og maten lages av erfarne kokker med bakgrunn fra både det nordiske og japanske kjøkken.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "67ab883c1a2e41355611b634",
+"name": "PHD Eat Restaurant & Bar",
+"lat": 63.433245,
+"lon": 10.394716,
+"address": "Olav Trygvasons gate 34",
+"rating": 8.6,
+"scale": 10,
+"count": 189,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/phd-eats",
+"categories": [
+"nepalese",
+"chicken",
+"vegetable"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "phd-eats",
+"online": true,
+"short_description": "Autentiske indiske, nepalske og asiatiske retter i hjertet av Trondheim.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "67c6f22963624c1bf7a456fc",
+"name": "Get Baked Trondheim",
+"lat": 63.397683,
+"lon": 10.396942,
+"address": "Sluppenvegen 11",
+"rating": 9.2,
+"scale": 10,
+"count": 202,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/get-baked",
+"categories": [
+"vegetable",
+"vegetarian",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "get-baked",
+"online": false,
+"short_description": "Poteter Med Attitude!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "67d18b255da8ec7f037f3538",
+"name": "Wood Pizza City Lade",
+"lat": 63.4441764,
+"lon": 10.4489264,
+"address": "Haakon VII gate 9",
+"rating": 8.0,
+"scale": 10,
+"count": 31,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/wood-pizza-city-lade",
+"categories": [
+"pizza",
+"italian",
+"La Goffre"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "wood-pizza-city-lade",
+"online": true,
+"short_description": "Pizza stekt med ekte kjærlighet i vedfyrt ovn.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "67e54412408cd78107e4b93e",
+"name": "Crispy Fried Chicken Trondheim Øst",
+"lat": 63.4281518,
+"lon": 10.4969563,
+"address": "Jakobslivegen 2",
+"rating": 8.4,
+"scale": 10,
+"count": 113,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/crispy-fried-chicken-trondheim-st",
+"categories": [
+"burger",
+"chicken",
+"fried chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "crispy-fried-chicken-trondheim-st",
+"online": true,
+"short_description": "Crispy & Delicious!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6821ea7f935ac2ae977d9342",
+"name": "Himalayan Oven",
+"lat": 63.4334766,
+"lon": 10.3983906,
+"address": "Olav Tryggvasons gate 20",
+"rating": 9.0,
+"scale": 10,
+"count": 167,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/himalayan-oven",
+"categories": [
+"dumplings",
+"indian",
+"nepalese"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "himalayan-oven",
+"online": false,
+"short_description": "Fra Kathmandu til Trondheim – én munnfull om gangen!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68346663472c8142b85a30bc",
+"name": "Jordbærpikene Lade",
+"lat": 63.4431335,
+"lon": 10.4443452,
+"address": "Haakon VIIs gt. 9",
+"rating": 9.0,
+"scale": 10,
+"count": 20,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/jordbrpikene-lade",
+"categories": [
+"bowl",
+"burger",
+"café"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jordbrpikene-lade",
+"online": true,
+"short_description": "Lune Salater, digge Burgere og saftig Club Sandwich, laget på eget kjøkken med sesongens friske råvarer",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68346665472c8142b85a30bd",
+"name": "Jordbærpikene Torget",
+"lat": 63.42915443,
+"lon": 10.39289693,
+"address": "Erling Skakkes gate 22",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/jordbrpikene-torget",
+"categories": [
+"bowl",
+"burger",
+"café"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jordbrpikene-torget",
+"online": false,
+"short_description": "Lune Salater, digge Burgere og saftig Club Sandwich, laget på eget kjøkken med sesongens friske råvarer.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68347d0c2835b2821ee2fa9d",
+"name": "Pizzabakeren Ranheim",
+"lat": 63.4341327,
+"lon": 10.5034445,
+"address": "Skonnertvegen 8",
+"rating": 8.4,
+"scale": 10,
+"count": 63,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-ranheim",
+"categories": [
+"pizza",
+"chicken",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-ranheim",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68347ea12835b2821ee2faaa",
+"name": "Pizzabakeren Nedre Singsaker",
+"lat": 63.4221358,
+"lon": 10.3995802,
+"address": "Singsakerbakken 2D",
+"rating": 8.4,
+"scale": 10,
+"count": 84,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-nedre-singsaker",
+"categories": [
+"pizza",
+"chicken",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-nedre-singsaker",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6834802c472c8142b85a311f",
+"name": "Pizzabakeren Moholt",
+"lat": 63.4127265,
+"lon": 10.4306131,
+"address": "Bregnevegen 65",
+"rating": 8.8,
+"scale": 10,
+"count": 65,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-moholt",
+"categories": [
+"pizza",
+"chicken",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-moholt",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68348cb22835b2821ee2face",
+"name": "Pizzabakeren Byåsen",
+"lat": 63.3976683,
+"lon": 10.35982,
+"address": "Selsbakkvegen 2C, Monkvoll Togstasjon",
+"rating": 9.2,
+"scale": 10,
+"count": 102,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-bysen",
+"categories": [
+"pizza",
+"chicken",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-bysen",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68357e0795d1902950409667",
+"name": "Pizzabakeren Heimdal",
+"lat": 63.3508312,
+"lon": 10.3545292,
+"address": "Heimdal Atrium Anne Ekrens Veg 13",
+"rating": 8.8,
+"scale": 10,
+"count": 82,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-heimdal",
+"categories": [
+"chicken",
+"dessert",
+"ice cream"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-heimdal",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68358357472c8142b85a3227",
+"name": "Pizzabakeren Lade",
+"lat": 63.441572,
+"lon": 10.428732,
+"address": "Strandveien 71",
+"rating": 8.8,
+"scale": 10,
+"count": 143,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-lade",
+"categories": [
+"pizza",
+"chicken",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-lade",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68359277472c8142b85a3251",
+"name": "Pizzabakeren Tiller",
+"lat": 63.350158,
+"lon": 10.374745,
+"address": "Østre Rosten 90",
+"rating": 8.6,
+"scale": 10,
+"count": 44,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-tiller",
+"categories": [
+"chicken",
+"dessert",
+"ice cream"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-tiller",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6848499ddad61324030a6deb",
+"name": "Pizzabakeren Sluppen",
+"lat": 63.399538,
+"lon": 10.403095,
+"address": "Bratsbergvegen 17",
+"rating": 8.6,
+"scale": 10,
+"count": 58,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzabakeren-sluppen",
+"categories": [
+"pizza",
+"chicken",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-sluppen",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68500a9adec5aa218de9d7d3",
+"name": "Ruccula Pottet",
+"lat": 63.4130939,
+"lon": 10.3766779,
+"address": "Gamle Åsvei 64",
+"rating": 5.4,
+"scale": 10,
+"count": 10,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/red-flag-burger-trondheim",
+"categories": [
+"chicken",
+"La Goffre"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "red-flag-burger-trondheim",
+"online": true,
+"short_description": "🚩 Red Flag Burger – Smaken som setter standarden! 🍔",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68777b01d78e67645647ca85",
+"name": "Pearl Of India",
+"lat": 63.3580968,
+"lon": 10.376658,
+"address": "Ivar Lykkes Veg 4",
+"rating": 9.6,
+"scale": 10,
+"count": 239,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pearl-of-india",
+"categories": [
+"indian",
+"curry",
+"chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pearl-of-india",
+"online": true,
+"short_description": "Der krydder møter kreativitet!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "687defc694a36091a468ec69",
+"name": "Peppes Pizza - Leangen",
+"lat": 63.4352764,
+"lon": 10.4596385,
+"address": "Falkenborgveien 35, 7044, Trondheim, Norway",
+"rating": 8.6,
+"scale": 10,
+"count": 168,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/peppes-pizza-leangen",
+"categories": [
+"american",
+"pizza",
+"pinsa"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "peppes-pizza-leangen",
+"online": false,
+"short_description": "Likt og delt siden 1970!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "687defed218cb4512c6c3b22",
+"name": "Peppes Pizza - Kjøpmannsgata",
+"lat": 63.4299986,
+"lon": 10.4021598,
+"address": "Kjøpmannsgata 25",
+"rating": 8.8,
+"scale": 10,
+"count": 295,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/peppes-pizza-kjopmannsgata",
+"categories": [
+"american",
+"pizza",
+"pinsa"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "peppes-pizza-kjopmannsgata",
+"online": true,
+"short_description": "Likt og delt siden 1970!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "688b48cdfbdb220209382e81",
+"name": "Sushime Tiller",
+"lat": 63.3593715,
+"lon": 10.3775481,
+"address": "ivar lykkes vei 2",
+"rating": 9.2,
+"scale": 10,
+"count": 287,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sushime-tiller",
+"categories": [
+"sushi",
+"japanese",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sushime-tiller",
+"online": false,
+"short_description": "Ordinær sushi på ekstraordinært vis!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68b04b9731b90839d051c4f7",
+"name": "Peppes Pizza - Heimdal",
+"lat": 63.35035312,
+"lon": 10.35615368,
+"address": "Heimdalsvegen 4, 7080, Trondheim, Norway",
+"rating": 8.8,
+"scale": 10,
+"count": 150,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/peppes-pizza-heimdal",
+"categories": [
+"american",
+"italian",
+"mexican"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "peppes-pizza-heimdal",
+"online": true,
+"short_description": "Likt og delt siden 1970!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68d254a0f8348100626ba2c9",
+"name": "Digg Pizza Sirkus",
+"lat": 63.436152451924414,
+"lon": 10.457028231115288,
+"address": "Falkenborgvegen 1, Trondheim, Norway",
+"rating": 8.4,
+"scale": 10,
+"count": 406,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/digg-pizza-sirkus",
+"categories": [
+"pizza",
+"vegetarian",
+"american"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "digg-pizza-sirkus",
+"online": true,
+"short_description": "Digg pizza til digg pris",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68d51c576cbfe9fa1ed18353",
+"name": "La Border Lager 11",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": "Sluppenvegen 11, 7037 Trondheim",
+"rating": 8.6,
+"scale": 10,
+"count": 140,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/la-border-lager-11",
+"categories": [
+"burrito",
+"mexican",
+"american"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "la-border-lager-11",
+"online": false,
+"short_description": "En ekte meksikansk burrito-bar!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68da444158d77bde8ba8e8d8",
+"name": "Gurman Grill og Gryte",
+"lat": 63.4310816,
+"lon": 10.387291,
+"address": "Dronningens gate 37",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/gurman-grill-og-gryte",
+"categories": [
+"balkan",
+"european",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "gurman-grill-og-gryte",
+"online": false,
+"short_description": "Det kroatiske kjøkkenet er en feiring av tradisjon og fellesskap. En blanding av rustikke familieoppskrifter og livlige regionale ingredienser. Hos Gurman bringer vi deg autentiske kroatiske retter, laget med lokale råvarer fra Trøndelag, med et snev av moderne preg!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68e697a67eceda2c32a9b0e5",
+"name": "Restaurant Frida",
+"lat": 63.4345965,
+"lon": 10.4008098,
+"address": "Fjordgata 15",
+"rating": 9.0,
+"scale": 10,
+"count": 56,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/restaurant-frida",
+"categories": [
+"chicken",
+"mexican",
+"rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "restaurant-frida",
+"online": false,
+"short_description": "Hos Frida får du en ekte smak av Mexico, midt i Trondheim. Vi lager all mat fra bunnen av med originale oppskrifter og råvarer importert direkte fra Mexico.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68f0b83a546b754b53a39ccd",
+"name": "Barbecuez - Midtbyen",
+"lat": 63.4340425,
+"lon": 10.3983192,
+"address": "Carl Johans gate 8",
+"rating": 9.0,
+"scale": 10,
+"count": 167,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/barbecuez-midtbyen",
+"categories": [
+"burger",
+"chicken",
+"bbq"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "barbecuez-midtbyen",
+"online": true,
+"short_description": "Deilig og koselig!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69133fff344c9e4cd7e8fc6f",
+"name": "McDonald’s Klett",
+"lat": 63.32088271,
+"lon": 10.3029885,
+"address": "Heimdalsvegen 224, Leinstrand, Norway",
+"rating": 8.2,
+"scale": 10,
+"count": 434,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mcdonalds-klett",
+"categories": [
+"burger",
+"hamburger",
+"milkshake"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mcdonalds-klett",
+"online": true,
+"short_description": "i’m lovin it",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6928492d24c049d6bf9f23b4",
+"name": "Big Bite Solsiden",
+"lat": 63.43475536,
+"lon": 10.41241345,
+"address": "Beddingen 10",
+"rating": 8.8,
+"scale": 10,
+"count": 27,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/big-bite-solsiden",
+"categories": [
+"bowl",
+"breakfast",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-solsiden",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6932ab99a7bffd2a8670d694",
+"name": "Curry In A Hurry",
+"lat": 63.39754181,
+"lon": 10.3970413,
+"address": "Sluppenvegen 11",
+"rating": 9.0,
+"scale": 10,
+"count": 22,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/curry-in-a-hurry",
+"categories": [
+"indian",
+"chicken",
+"rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "curry-in-a-hurry",
+"online": false,
+"short_description": "Smakfull indisk street food",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "694131a56b6f9e1bfe4af2a7",
+"name": "Pizzaro",
+"lat": 63.4353926,
+"lon": 10.4175816,
+"address": "Gamle Kongevei 2",
+"rating": 8.2,
+"scale": 10,
+"count": 54,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/pizzaro-trondheim",
+"categories": [
+"grill",
+"pizza",
+"La Goffre"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzaro-trondheim",
+"online": true,
+"short_description": "Pizza og grill laget på gode og ferske råvarer. Garanterer en god smaksopplevelse.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6981e1de5a199b63060af887",
+"name": "Daglig Deig",
+"lat": 63.4316757,
+"lon": 10.4069171,
+"address": "Nedre Bakklandet 58",
+"rating": 9.2,
+"scale": 10,
+"count": 36,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/daglig-deig",
+"categories": [
+"pasta",
+"panini",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "daglig-deig",
+"online": false,
+"short_description": "Fersk pasta, bakst og kjærlighet. ✨🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69820c29ae7b768aa2dd7d4f",
+"name": "Filo Café & Restaurant",
+"lat": 63.4111864,
+"lon": 10.4326436,
+"address": "Moholt Allmenning 1",
+"rating": 9.4,
+"scale": 10,
+"count": 248,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/filo-cafe-restaurant",
+"categories": [
+"mediterranean",
+"greek",
+"local"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "filo-cafe-restaurant",
+"online": false,
+"short_description": "Mer enn bare en café",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69a03936f74d6d5a4cbde3b7",
+"name": "Everest Sushi & Fushion",
+"lat": 63.4310388,
+"lon": 10.3971093,
+"address": " Nordre gate 4",
+"rating": 8.0,
+"scale": 10,
+"count": 153,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/everest-sushi-fushion",
+"categories": [
+"sushi",
+"Sashimi",
+"soup"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "everest-sushi-fushion",
+"online": false,
+"short_description": "Premium sushi fra Everest 🍣✨",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69ca4dbd938ff1bdcbaeb36c",
+"name": "Estera Saupstad",
+"lat": 63.3664266,
+"lon": 10.349398,
+"address": "Reier Saupstadveg 18",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/estera-saupstad",
+"categories": [
+"american",
+"italian",
+"mediterranean"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "estera-saupstad",
+"online": false,
+"short_description": "Et sted for god mat!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69ca59f7938ff1bdcbaeb658",
+"name": "Crispy Fried Chicken Solsiden",
+"lat": 63.434216,
+"lon": 10.4132863,
+"address": "Tmv-kaia 1, Trondheim, Norway",
+"rating": 8.4,
+"scale": 10,
+"count": 118,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/crispy-fried-chicken-solsiden",
+"categories": [
+"burger",
+"chicken",
+"fried chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "crispy-fried-chicken-solsiden",
+"online": true,
+"short_description": "Crispy & Delicious!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69e22b252cd85f5ec54600b2",
+"name": "Kilimanjaro",
+"lat": 63.433581,
+"lon": 10.3925836,
+"address": "Munkegata 64 B",
+"rating": 8.8,
+"scale": 10,
+"count": 34,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/kilimanjaro-restaurant-bar",
+"categories": [
+"vegetarian",
+"chicken",
+"drinks"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kilimanjaro-restaurant-bar",
+"online": true,
+"short_description": "Smaken av Øst-Afrika! 🥘",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69e22c2a2cd85f5ec54600b5",
+"name": "Thai Thai City Lade",
+"lat": 63.442917,
+"lon": 10.4473151,
+"address": "Håkon VII gate 9",
+"rating": 8.4,
+"scale": 10,
+"count": 23,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/thai-thai-city-lade",
+"categories": [
+"thai",
+"chicken",
+"wok"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "thai-thai-city-lade",
+"online": true,
+"short_description": "Autentisk og smakfull Thaimat.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69fc6c2b5826c2ecee806b91",
+"name": "Lille Szechuan Take-Away Byåsen",
+"lat": 63.3982798,
+"lon": 10.35825077,
+"address": "Bøckmans veg 113",
+"rating": 8.0,
+"scale": 10,
+"count": 68,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/lille-szechuan-take-away-byasen",
+"categories": [
+"thai",
+"chicken",
+"fried rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "lille-szechuan-take-away-byasen",
+"online": false,
+"short_description": "Ekte kinesiske smaker på Byåsen 🥢",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a0da71c84beb3bdcadceab4",
+"name": "Mat fra Midtøsten",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": "Sluppenvegen 11",
+"rating": 8.6,
+"scale": 10,
+"count": 10,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/mat-fra-midtosten",
+"categories": [
+"middle eastern",
+"shawarma",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "mat-fra-midtosten",
+"online": false,
+"short_description": "Smak fra Midtøsten på 1-2-3! 🌯",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a0db5c8d90bc50099a2bcb5",
+"name": "Kina Kjøkken",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": " Sluppenvegen 11",
+"rating": 8.4,
+"scale": 10,
+"count": 50,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/kina-kjokken",
+"categories": [
+"chinese",
+"dumplings",
+"wok"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kina-kjokken",
+"online": false,
+"short_description": "Autentisk kinesisk street food 🇨🇳",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a16fac8d7bbafd7d9b81313",
+"name": "Don Manzo",
+"lat": 63.4338031,
+"lon": 10.4038506,
+"address": "Kjøpmannsgata 48",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/don-manzo",
+"categories": [
+"asian",
+"fish",
+"drinks"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "don-manzo",
+"online": true,
+"short_description": "Saftig biff & sprø focaccia! 🥩",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a2a9e963b2243804468126a",
+"name": "Smile Pizza & Grill (Nattåpent)",
+"lat": 63.4326636,
+"lon": 10.4248201,
+"address": "Stadsing Dahls gate 34 ",
+"rating": 8.8,
+"scale": 10,
+"count": 26,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/smile-pizza-grill-nattaapent",
+"categories": [
+"drinks",
+"grill",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "smile-pizza-grill-nattaapent",
+"online": false,
+"short_description": "Smilende nattmat levert🚗💨",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a7ddf59a141b3c72e136649",
+"name": "Trønderburger Lager 11",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": "Sluppenvegen 11",
+"rating": 8.8,
+"scale": 10,
+"count": 99,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/tronderburger-lager-11",
+"categories": [
+"bbq",
+"chicken",
+"milkshake"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "tronderburger-lager-11",
+"online": false,
+"short_description": "Ekte smashburger-glede i byen 🍔",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a958e1ce3974d4e71f35e03",
+"name": "Sultan Grill Heimdal",
+"lat": 63.3513533,
+"lon": 10.3538657,
+"address": "Ringvålvegen 8",
+"rating": 9.4,
+"scale": 10,
+"count": 46,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/sultan-grill-heimdal",
+"categories": [
+"grill",
+"middle eastern",
+"falafel"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sultan-grill-heimdal",
+"online": true,
+"short_description": "Ekte tyrkisk grillglede! 🥩",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a9a8611dd2ca3c4cbd39b60",
+"name": "Puffi",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": "Sluppenvegen 11",
+"rating": 9.2,
+"scale": 10,
+"count": 20,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/lager11-street-food-scene",
+"categories": [
+"pancakes",
+"dessert",
+"sweets"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "lager11-street-food-scene",
+"online": false,
+"short_description": "Nystekte minipannekaker! 🥞",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6ab38eb63c076fe86500dc05",
+"name": "Øx Solsiden",
+"lat": 63.4337165,
+"lon": 10.4119357,
+"address": "Dokkparken 1",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/ox-solsiden",
+"categories": [
+"pizza",
+"chicken",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "ox-solsiden",
+"online": true,
+"short_description": "Gode venner, god stemning og god pizza!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6abcd11a2f9cf71155865e0e",
+"name": "Lilleby Pub og Restaurant",
+"lat": 63.4423108,
+"lon": 10.4359225,
+"address": "Ladeveien 9",
+"rating": 9.4,
+"scale": 10,
+"count": 19,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/lilleby-pub-og-restaurant",
+"categories": [
+"thai",
+"asian",
+"rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "lilleby-pub-og-restaurant",
+"online": false,
+"short_description": "Smaken av Thailand hjem! 🌴",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6abf88ec6c1367afd70e249f",
+"name": "Tandoori Flame AS",
+"lat": 63.4337877,
+"lon": 10.3996767,
+"address": "Søndre gate 22 A ",
+"rating": 8.8,
+"scale": 10,
+"count": 44,
+"hist": null,
+"url": "https://wolt.com/nb/nor/trondheim/restaurant/tandoori-flame-as",
+"categories": [
+"indian",
+"curry",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "tandoori-flame-as",
+"online": true,
+"short_description": "Indisk Karri & Asiatisk Fusion",
+"image": null
+}
+}
+]
+}
