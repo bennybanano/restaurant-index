@@ -5,19 +5,45 @@ Note: overpass-api.de refuses Claude's cloud sandbox; it works from a home serve
 """
 from __future__ import annotations
 
-from .. import http
+import time
 
-URL = "https://overpass-api.de/api/interpreter"
+import requests
+
+# Overpass asks clients to identify themselves; a borrowed browser identity got HTTP 406.
+ENDPOINTS = ["https://overpass-api.de/api/interpreter",
+             "https://overpass.kumi.systems/api/interpreter"]
+HEADERS = {"User-Agent": "RestaurantIndex/0.1 (self-hosted personal restaurant guide)",
+           "Accept": "application/json, */*;q=0.5"}
 AMENITIES = "restaurant|cafe|bar|pub|fast_food|ice_cream|food_court|biergarten"
+
+
+def _query(q: str, log=print) -> dict:
+    errors = []
+    for url in ENDPOINTS:
+        host = url.split("/")[2]
+        for attempt in range(3):
+            try:
+                r = requests.post(url, data={"data": q}, headers=HEADERS, timeout=180)
+            except requests.RequestException as e:
+                errors.append(f"{host}: {type(e).__name__}")
+                break
+            if r.status_code in (429, 503, 504):     # busy: Overpass asks clients to wait
+                log(f"  osm: {host} busy (HTTP {r.status_code}), waiting")
+                time.sleep(30 * (attempt + 1))
+                continue
+            if r.ok:
+                return r.json()
+            errors.append(f"{host}: HTTP {r.status_code}")
+            break
+    raise RuntimeError("OpenStreetMap (Overpass) refused the query: " + "; ".join(errors))
 
 
 def collect(city: dict, settings: dict, log=print) -> tuple[list, float]:
     s, w, n, e = city["bbox"]
     q = (f'[out:json][timeout:90];nwr["amenity"~"^({AMENITIES})$"]({s},{w},{n},{e});out center tags;')
-    r = http.get(URL, params={"data": q}, timeout=120, log=log)
-    r.raise_for_status()
+    data = _query(q, log)
     out = []
-    for el in r.json().get("elements", []):
+    for el in data.get("elements", []):
         t = el.get("tags", {})
         if not t.get("name"):
             continue

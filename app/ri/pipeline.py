@@ -87,7 +87,8 @@ def collect(city_id: str, sources: list[str], log=print, force: bool = False,
         except Exception as e:  # keep going with the other sources
             db.fail_run(c, run_id, f"{type(e).__name__}: {e}")
             db.add_log(c, f"{city_id}/{src}: FAILED {e}")
-            log(traceback.format_exc())
+            # expected refusals (RuntimeError from a collector) get one line, not a traceback
+            log(f"{src}: failed: {e}" if isinstance(e, RuntimeError) else traceback.format_exc())
     rebuild(city_id, log=log)
     return results
 

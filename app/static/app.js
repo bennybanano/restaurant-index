@@ -342,8 +342,8 @@ async function renderSources() {
   $('#sources').innerHTML = `<h1>Sources and refresh</h1>
     <p class="lead">Wolt, foodora and OpenStreetMap refresh free every week. Google and Tripadvisor come through Apify about once a month, when Apify's free monthly credit has renewed (refreshing known places costs about $1–2 per city; a full Google search for new places runs about every three months).</p>
     <div class="grid2"><div class="card"><h3>Refresh now</h3><p class="hint">${st.job.running ? 'Running: ' + esc(st.job.what) : 'Idle.'} ${st.credit ? `Apify credit: $${st.credit.left.toFixed(2)} of $${st.credit.limit.toFixed(2)} left, renews ${esc((st.credit.cycle_end || '').slice(0, 10))}.` : `Spent this month: $${st.month_cost_usd.toFixed(2)} of $${(+s.apify_monthly_budget_usd).toFixed(2)}.`}</p>
-      <div class="field"><button class="btn" data-refresh="wolt,foodora,osm" ${st.job.running ? 'disabled' : ''}>Free sources</button>
-      <button class="btn alt" data-refresh="google,tripadvisor" ${st.job.running || !s.apify_token_set ? 'disabled' : ''}>Google + Tripadvisor (≈$1–2)</button></div>
+      <div class="field"><button class="btn" data-refresh="wolt,foodora,osm" ${st.job.running ? 'disabled' : ''}>Free sources: ${esc(B.city.name)}</button>
+      <button class="btn alt" data-refresh="google,tripadvisor" ${st.job.running || !s.apify_token_set ? 'disabled' : ''}>Google + Tripadvisor: ${esc(B.city.name)} (≈$1–2)</button></div>
       <div class="log" id="joblog">${esc((st.job.log || []).join('\n') || 'No job output yet.')}</div></div>
     <div class="card"><h3>Apify token</h3><p class="hint">${s.apify_token_set ? 'Saved (ends …' + esc(s.apify_token_hint) + ').' : 'Not set: Google and Tripadvisor stay on the last snapshot.'} Find it at console.apify.com → Settings → API &amp; Integrations.</p>
       <form id="setf"><div class="field"><input id="tok" type="password" placeholder="apify_api_…" autocomplete="off"><button class="btn">Save</button></div>
