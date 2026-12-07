@@ -32,7 +32,12 @@ def _query(q: str, log=print) -> dict:
                 time.sleep(30 * (attempt + 1))
                 continue
             if r.ok:
-                return r.json()
+                try:
+                    return r.json()
+                except ValueError:  # an error or busy page sent with status 200
+                    ctype = r.headers.get("Content-Type", "?")
+                    errors.append(f"{host}: HTTP 200 but not JSON ({ctype}): {r.text[:120]!r}")
+                    break
             errors.append(f"{host}: HTTP {r.status_code}")
             break
     raise RuntimeError("OpenStreetMap (Overpass) refused the query: " + "; ".join(errors))
