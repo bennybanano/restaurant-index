@@ -1,0 +1,342 @@
+{
+  "trondheim": {
+    "id": "trondheim",
+    "name": "Trondheim",
+    "center": [
+      63.4305,
+      10.3951
+    ],
+    "zoom": 13,
+    "bbox": [
+      63.33,
+      10.15,
+      63.48,
+      10.62
+    ],
+    "google_location": "Trondheim, Norway",
+    "google_searches": [
+      "restaurant",
+      "cafe",
+      "bar",
+      "fast food",
+      "bakery"
+    ],
+    "google_polygon": [
+      [
+        10.363,
+        63.411
+      ],
+      [
+        10.432,
+        63.411
+      ],
+      [
+        10.432,
+        63.442
+      ],
+      [
+        10.363,
+        63.442
+      ],
+      [
+        10.363,
+        63.411
+      ]
+    ],
+    "google_zoom": 15,
+    "tripadvisor_url": "https://www.tripadvisor.com/Restaurants-g190499-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+    "tripadvisor_max": 140,
+    "wolt_city": "trondheim",
+    "delivery_points": [
+      [
+        63.4305,
+        10.3951
+      ],
+      [
+        63.4345,
+        10.413
+      ],
+      [
+        63.444,
+        10.443
+      ],
+      [
+        63.411,
+        10.433
+      ],
+      [
+        63.418,
+        10.396
+      ],
+      [
+        63.41,
+        10.345
+      ],
+      [
+        63.42,
+        10.48
+      ],
+      [
+        63.429,
+        10.528
+      ],
+      [
+        63.368,
+        10.345
+      ],
+      [
+        63.355,
+        10.37
+      ]
+    ],
+    "areas": [
+      [
+        "Midtbyen",
+        63.4305,
+        10.3951
+      ],
+      [
+        "Bakklandet",
+        63.4285,
+        10.404
+      ],
+      [
+        "Solsiden",
+        63.4345,
+        10.413
+      ],
+      [
+        "Møllenberg",
+        63.431,
+        10.418
+      ],
+      [
+        "Lademoen",
+        63.4375,
+        10.426
+      ],
+      [
+        "Lade",
+        63.444,
+        10.445
+      ],
+      [
+        "Ila",
+        63.4295,
+        10.374
+      ],
+      [
+        "Øya",
+        63.4215,
+        10.386
+      ],
+      [
+        "Elgeseter",
+        63.418,
+        10.397
+      ],
+      [
+        "Byåsen",
+        63.41,
+        10.345
+      ],
+      [
+        "Moholt",
+        63.411,
+        10.433
+      ],
+      [
+        "Charlottenlund",
+        63.42,
+        10.48
+      ],
+      [
+        "Ranheim",
+        63.429,
+        10.528
+      ],
+      [
+        "Saupstad",
+        63.368,
+        10.345
+      ],
+      [
+        "Tiller",
+        63.36,
+        10.38
+      ],
+      [
+        "Heimdal",
+        63.35,
+        10.358
+      ]
+    ],
+    "landmarks": [
+      [
+        "St. Olavs hospital",
+        63.4206,
+        10.3881
+      ],
+      [
+        "Torvet",
+        63.4305,
+        10.3951
+      ],
+      [
+        "Trondheim S",
+        63.4362,
+        10.3994
+      ],
+      [
+        "Solsiden",
+        63.4345,
+        10.413
+      ],
+      [
+        "NTNU Gløshaugen",
+        63.418,
+        10.403
+      ]
+    ]
+  },
+  "alesund": {
+    "id": "alesund",
+    "name": "Ålesund",
+    "center": [
+      62.4722,
+      6.1495
+    ],
+    "zoom": 13,
+    "bbox": [
+      62.38,
+      5.95,
+      62.56,
+      6.75
+    ],
+    "google_location": "Ålesund, Norway",
+    "tripadvisor_url": "https://www.tripadvisor.com/Restaurants-g190504-Alesund_More_og_Romsdal_Western_Norway.html",
+    "wolt_city": "alesund",
+    "delivery_points": [
+      [
+        62.4722,
+        6.1495
+      ],
+      [
+        62.471,
+        6.095
+      ],
+      [
+        62.465,
+        6.215
+      ],
+      [
+        62.484,
+        6.29
+      ],
+      [
+        62.4705,
+        6.342
+      ],
+      [
+        62.46,
+        6.37
+      ],
+      [
+        62.505,
+        6.16
+      ],
+      [
+        62.465,
+        6.43
+      ],
+      [
+        62.497,
+        6.69
+      ]
+    ],
+    "areas": [
+      [
+        "Sentrum",
+        62.4722,
+        6.153
+      ],
+      [
+        "Aspøy",
+        62.476,
+        6.17
+      ],
+      [
+        "Nørvøy",
+        62.4705,
+        6.165
+      ],
+      [
+        "Hessa",
+        62.471,
+        6.095
+      ],
+      [
+        "Skarbøvik",
+        62.4665,
+        6.115
+      ],
+      [
+        "Volsdalen",
+        62.469,
+        6.19
+      ],
+      [
+        "Larsgården",
+        62.465,
+        6.215
+      ],
+      [
+        "Breivika",
+        62.473,
+        6.25
+      ],
+      [
+        "Blindheim",
+        62.485,
+        6.29
+      ],
+      [
+        "Moa",
+        62.4705,
+        6.342
+      ],
+      [
+        "Spjelkavik",
+        62.46,
+        6.375
+      ],
+      [
+        "Åse",
+        62.465,
+        6.43
+      ],
+      [
+        "Ellingsøy",
+        62.505,
+        6.165
+      ],
+      [
+        "Skodje",
+        62.497,
+        6.69
+      ],
+      [
+        "Ørskog",
+        62.48,
+        6.81
+      ]
+    ],
+    "landmarks": [
+      [
+        "Sentrum (Brosundet)",
+        62.4722,
+        6.1495
+      ]
+    ]
+  }
+}

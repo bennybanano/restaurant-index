@@ -1,0 +1,2979 @@
+{
+"source": "tripadvisor",
+"collected": "2026-12-07T15:05:49Z",
+"cost_usd": 0.41,
+"obs": [
+{
+"source": "tripadvisor",
+"source_id": "1119863",
+"name": "Apotekergata No. 5",
+"lat": 62.472008,
+"lon": 6.152126,
+"address": "Apotekergata 5 Hotel Brosundet, Alesund 6004 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 526,
+"hist": [
+19,
+19,
+41,
+106,
+341
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d1119863-Reviews-Apotekergata_No_5-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.5,
+"value": 4,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#3 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/08/ba/2e/39/maki.jpg",
+"website": "http://apotekergata5.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "11827830",
+"name": "O'Learys",
+"lat": 62.5586,
+"lon": 6.115177,
+"address": "Flyplassvegen 27 Alesund Airport, Alesund 6040 Norway",
+"rating": 2,
+"scale": 5,
+"count": 27,
+"hist": [
+8,
+11,
+7,
+1,
+0
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d11827830-Reviews-O_Learys-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"American",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 2.2,
+"food": 2.5,
+"value": 1.8,
+"atmosphere": 2
+},
+"extra": {
+"ranking": "#70 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/23/21/a9/57/caption.jpg",
+"website": "https://olearys.no/alesund-airport-vigra/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12550720",
+"name": "Dirty Nelly Irish Pub",
+"lat": 62.471363,
+"lon": 6.150694,
+"address": "Kirkegata 1, Alesund 6004 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 75,
+"hist": [
+10,
+6,
+11,
+24,
+24
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d12550720-Reviews-Dirty_Nelly_Irish_Pub-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pub",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.6,
+"food": 3.6,
+"value": 3.7,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#1 of 4 Bars & Pubs in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/9f/c6/88/ta-img-20200725-214655.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12871261",
+"name": "Molo Brew",
+"lat": 62.469913,
+"lon": 6.153217,
+"address": "Keiser Wilhelms gate 2, Alesund 6002 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 187,
+"hist": [
+7,
+10,
+20,
+62,
+88
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d12871261-Reviews-Molo_Brew-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.1,
+"value": 3.9,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#9 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/17/ee/b7/5f/20190614-104247-largejpg.jpg",
+"website": "http://molobrew.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12907488",
+"name": "Fisketorget Delikatesse",
+"lat": 62.471386,
+"lon": 6.157797,
+"address": "Keiser Wilhelms gate 25, Alesund 6003 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 130,
+"hist": [
+9,
+7,
+8,
+32,
+74
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d12907488-Reviews-Fisketorget_Delikatesse-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Seafood",
+"Sushi",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.2,
+"food": 4.5,
+"value": 4.3,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#12 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2f/64/3f/1b/restaurant-2nd-floor.jpg",
+"website": "https://www.facebook.com/fisketorgetdelikatesse/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "13814901",
+"name": "Nonna Lina Pizzeria & Ristorante",
+"lat": 62.47497,
+"lon": 6.153874,
+"address": "Tollbugata 2, Alesund 6002 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 226,
+"hist": [
+18,
+20,
+29,
+48,
+111
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d13814901-Reviews-Nonna_Lina_Pizzeria_Ristorante-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"Mediterranean",
+"Sicilian",
+"Southern-Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4.1,
+"value": 3.7,
+"atmosphere": 3.9
+},
+"extra": {
+"ranking": "#14 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/29/f1/23/41/caption.jpg",
+"website": "https://www.nonnalina.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "14126785",
+"name": "Burger King",
+"lat": 62.471935,
+"lon": 6.159283,
+"address": "Kipervikgata 5, Alesund 6003 Norway",
+"rating": 1.2,
+"scale": 5,
+"count": 9,
+"hist": [
+8,
+0,
+1,
+0,
+0
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d14126785-Reviews-Burger_King-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"American",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 1,
+"food": 1.3,
+"value": 1,
+"atmosphere": 1.3
+},
+"extra": {
+"ranking": "#72 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": "https://www.burgerking.no/?utm_source=exnet&utm_medium=organic&utm_campaign=1008571178"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "14966462",
+"name": "Real American Steakhouse",
+"lat": 62.472645,
+"lon": 6.151776,
+"address": "Apotekergata 2, Alesund 6004 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 168,
+"hist": [
+36,
+19,
+18,
+29,
+66
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d14966462-Reviews-Real_American_Steakhouse-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Steakhouse",
+"Bar",
+"Barbecue",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.6,
+"food": 3.4,
+"value": 3.1,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#32 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/29/b8/4d/91/caption.jpg",
+"website": "http://www.facebook.com/Brosundet/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "14984223",
+"name": "Bro",
+"lat": 62.47114,
+"lon": 6.15285,
+"address": "Notenesgata 1, Alesund 6002 Norway",
+"rating": 4,
+"scale": 5,
+"count": 200,
+"hist": [
+16,
+17,
+25,
+41,
+101
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d14984223-Reviews-Bro-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.1,
+"value": 3.6,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#15 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/8a/3b/7a/the-restaurant-is-located.jpg",
+"website": "http://brobro.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15087540",
+"name": "Evergreens Bistro",
+"lat": 62.471317,
+"lon": 6.154161,
+"address": "Rasmus Rønnebergs Gate 6 Kremmergaarden Kjøpesenter, Alesund 6002 Norway",
+"rating": 4.9,
+"scale": 5,
+"count": 90,
+"hist": [
+0,
+1,
+3,
+4,
+82
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15087540-Reviews-Evergreens_Bistro-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Mexican",
+"International",
+"European",
+"Fusion",
+"Healthy",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.9,
+"value": 4.6,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#5 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/22/04/86/5b/bistroen-finner-du-ved.jpg",
+"website": "http://evergreens.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15293197",
+"name": "wok & Grill",
+"lat": 62.471634,
+"lon": 6.160901,
+"address": "Keiser Wilhelms gate 39, Alesund 6003 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 50,
+"hist": [
+2,
+4,
+1,
+8,
+35
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15293197-Reviews-Wok_Grill-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Chinese",
+"Asian",
+"Healthy",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.7,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#16 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1d/58/65/65/biff-indrefilet-nr-39.jpg",
+"website": "https://www.facebook.com/311176132973026"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15350946",
+"name": "Vinterhagen",
+"lat": 62.465954,
+"lon": 6.353247,
+"address": "Moaveien 1 Ålesund, Alesund 6018 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 64,
+"hist": [
+11,
+6,
+4,
+8,
+35
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15350946-Reviews-Vinterhagen-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"American",
+"Barbecue",
+"European",
+"Contemporary",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4,
+"value": 3.9,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#35 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/17/74/56/ca/you-can-also-sit-outside.jpg",
+"website": "https://www.facebook.com/vinterhagenMoa/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15514388",
+"name": "Espresso House",
+"lat": 62.464363,
+"lon": 6.352271,
+"address": "Langelandsvegen Moa Kjøpesenter, Alesund Norway",
+"rating": 2.9,
+"scale": 5,
+"count": 12,
+"hist": [
+2,
+1,
+6,
+2,
+1
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15514388-Reviews-Espresso_House-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 4,
+"value": 4
+},
+"extra": {
+"ranking": "#59 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/b6/14/5a/photo0jpg.jpg",
+"website": "http://Espressohouse.com"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15523668",
+"name": "Vino Bar",
+"lat": 62.47179,
+"lon": 6.151006,
+"address": "Apotekergata 10, Alesund 6004 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 122,
+"hist": [
+0,
+2,
+3,
+8,
+109
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15523668-Reviews-Vino_Bar-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Wine Bar",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.9,
+"food": 4.6,
+"value": 4.9,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#1 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/e2/b0/4b/photo0jpg.jpg",
+"website": "http://www.vinobar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15617051",
+"name": "Vest Restaurant",
+"lat": 62.46518,
+"lon": 6.34787,
+"address": "Langelandsvegen 1, Alesund 6010 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 25,
+"hist": [
+0,
+2,
+3,
+3,
+17
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15617051-Reviews-Vest_Restaurant-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Italian",
+"Japanese",
+"Pizza",
+"Sushi",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 5,
+"value": 4.8,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#23 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1a/ac/b1/87/vest-restaurant.jpg",
+"website": "http://www.vestrestaurant.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15636310",
+"name": "Jordbaerpikene",
+"lat": 62.46625,
+"lon": 6.35028,
+"address": "Moavegen 1 Amfi Moa, Alesund 6018 Norway",
+"rating": 3.1,
+"scale": 5,
+"count": 21,
+"hist": [
+2,
+6,
+6,
+1,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15636310-Reviews-Jordbaerpikene-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants",
+"Quick Bites"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 3.5,
+"value": 3.5
+},
+"extra": {
+"ranking": "#58 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/e0/4f/bd/20181228-160900-largejpg.jpg",
+"website": "http://www.jbp.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15843543",
+"name": "Polarbjørn",
+"lat": 62.473667,
+"lon": 6.158345,
+"address": "Storgata 16, Alesund 6002 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 174,
+"hist": [
+2,
+9,
+18,
+25,
+120
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d15843543-Reviews-Polarbjorn-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"French",
+"International",
+"European",
+"Fusion",
+"Healthy",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.6,
+"value": 4.3,
+"atmosphere": 4.6
+},
+"extra": {
+"ranking": "#2 of 95 Restaurants in Alesund",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/62/d0/47/nydelig-utsikt.jpg",
+"website": "https://www.parkenhotel.no/restaurant"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1591009",
+"name": "Let`s Eat Deli",
+"lat": 62.4714,
+"lon": 6.1594,
+"address": "Keiser Wilhelms gate 32, Alesund 6003 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 88,
+"hist": [
+4,
+0,
+8,
+27,
+49
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d1591009-Reviews-Let_s_Eat_Deli-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"International",
+"European",
+"Spanish",
+"Deli",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.5,
+"value": 4.5,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#19 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/a0/af/51/hos-oss-finner-du-alltid.jpg",
+"website": "http://www.letseat.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "16733567",
+"name": "Happy Elefante - Bar, Grill & Music",
+"lat": 62.474453,
+"lon": 6.156642,
+"address": "Kongens Gate 19, Alesund 6002 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 141,
+"hist": [
+14,
+19,
+22,
+29,
+57
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d16733567-Reviews-Happy_Elefante_Bar_Grill_Music-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 3.8,
+"value": 3.6,
+"atmosphere": 3.4
+},
+"extra": {
+"ranking": "#24 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/6c/2c/27/happy-elefante-bar-grill.jpg",
+"website": "https://www.facebook.com/Happyelefantebar/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17230720",
+"name": "Sabrura Sticks & Sushi",
+"lat": 62.46521,
+"lon": 6.35252,
+"address": "Langelandsveien 43, Alesund Norway",
+"rating": 2.9,
+"scale": 5,
+"count": 42,
+"hist": [
+10,
+9,
+7,
+7,
+9
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d17230720-Reviews-Sabrura_Sticks_Sushi-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Sushi",
+"Restaurants",
+"Quick Bites"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 3.9,
+"value": 3.6,
+"atmosphere": 3
+},
+"extra": {
+"ranking": "#60 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/9d/46/6c/sticks-spring-rolls-and.jpg",
+"website": "https://www.facebook.com/pg/sabrurasushi/posts/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17556950",
+"name": "Fellini Restaurant & Pizzeria",
+"lat": 62.466545,
+"lon": 6.358009,
+"address": "Spjelkavikkrysset, Alesund 6022 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 15,
+"hist": [
+2,
+1,
+2,
+4,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d17556950-Reviews-Fellini_Restaurant_Pizzeria-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.3,
+"food": 3.5,
+"value": 3.5,
+"atmosphere": 3.5
+},
+"extra": {
+"ranking": "#43 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/e5/31/80/return-of-the-goats-na.jpg",
+"website": "http://www.fellinirestaurant.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17556954",
+"name": "Pizzabakeren",
+"lat": 62.46547,
+"lon": 6.25623,
+"address": "Lerstadvegen 2, Alesund 6015 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d17556954-Reviews-Pizzabakeren-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://www.pizzabakeren.no/?utm_source=gmb&utm_medium=organic&utm_campaign=google_mybusiness&utm_content=gaseid"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17566672",
+"name": "Peppes Pizza",
+"lat": 62.46483,
+"lon": 6.35154,
+"address": "Langelandsvegen 25, Alesund 6010 Norway",
+"rating": 1.3,
+"scale": 5,
+"count": 31,
+"hist": [
+24,
+5,
+1,
+1,
+0
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d17566672-Reviews-Peppes_Pizza-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Italian",
+"American",
+"Diner",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 1.2,
+"food": 2.5,
+"value": 1.5,
+"atmosphere": 1.5
+},
+"extra": {
+"ranking": "#73 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1a/0e/a0/a7/rotete-og-ingen-som-rydder.jpg",
+"website": "https://www.peppes.no/desktop/s/frontpage/?17"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17714282",
+"name": "Christian Gaard Bygdetun AS",
+"lat": 62.25358,
+"lon": 6.503333,
+"address": "Rynningen 102, Alesund 6183 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 32,
+"hist": [
+2,
+3,
+0,
+1,
+26
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d17714282-Reviews-Christian_Gaard_Bygdetun_AS-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Pub",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.7,
+"value": 4.7,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#21 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/52/01/42/caption.jpg",
+"website": "https://christian-gaard.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1887533",
+"name": "Tajmahal Tandoori",
+"lat": 62.475376,
+"lon": 6.156445,
+"address": "Kongens gate 32, Alesund 6002 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 347,
+"hist": [
+30,
+29,
+55,
+98,
+135
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d1887533-Reviews-Tajmahal_Tandoori-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Indian",
+"Asian",
+"Pakistani",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.1,
+"value": 3.7,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#11 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/23/c9/45/1a/taj-mahal-tandoori.jpg",
+"website": "http://www.tajmahaltandoori.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "20990335",
+"name": "Hk Restaurant",
+"lat": 62.475033,
+"lon": 6.156702,
+"address": "Kongens gate 28, Alesund 6002 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 22,
+"hist": [
+1,
+2,
+1,
+4,
+14
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d20990335-Reviews-Hk_Restaurant-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"International",
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.1,
+"food": 3.3,
+"value": 3.2,
+"atmosphere": 3.6
+},
+"extra": {
+"ranking": "#26 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/24/74/5a/03/caption.jpg",
+"website": "https://www.facebook.com/105013147875941"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21184619",
+"name": "Cinque Minuti",
+"lat": 62.473778,
+"lon": 6.157104,
+"address": "Kongens Gate 14, Alesund 6002 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 92,
+"hist": [
+6,
+5,
+7,
+8,
+66
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d21184619-Reviews-Cinque_Minuti-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"Cafe",
+"Mediterranean",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.4,
+"value": 4.3,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#13 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/bd/86/0e/something-for-anyone.jpg",
+"website": "https://www.facebook.com/5minutialesund/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21265288",
+"name": "Kebab House",
+"lat": 62.4707,
+"lon": 6.151154,
+"address": "Nedre Strandgate 1, Alesund 6004 Norway",
+"rating": 4.6,
+"scale": 5,
+"count": 146,
+"hist": [
+10,
+3,
+1,
+5,
+127
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d21265288-Reviews-Kebab_House-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"Fast Food",
+"International",
+"Barbecue",
+"Street Food",
+"Middle Eastern",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.4,
+"value": 4.4,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#6 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/94/27/1f/photo0jpg.jpg",
+"website": "https://www.kebabhus.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21327612",
+"name": "Bryt Tapasbar",
+"lat": 62.471226,
+"lon": 6.152875,
+"address": "Notenesgata 1, Alesund 6002 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 78,
+"hist": [
+6,
+18,
+10,
+13,
+31
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d21327612-Reviews-Bryt_Tapasbar-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Mediterranean",
+"European",
+"Spanish",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 4.1,
+"value": 3.3,
+"atmosphere": 3.6
+},
+"extra": {
+"ranking": "#27 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1c/c7/25/c7/bryt-tapasbar-alesund.jpg",
+"website": "http://www.bryttapas.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21338283",
+"name": "Koiwa Sushi",
+"lat": 62.44138,
+"lon": 6.37207,
+"address": "Blindheimshaugen 9, Alesund 6012 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 11,
+"hist": [
+2,
+1,
+1,
+0,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d21338283-Reviews-Koiwa_Sushi-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Japanese",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#45 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/9c/c3/7c/caption.jpg",
+"website": "http://www.koiwa.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2305468",
+"name": "Anno",
+"lat": 62.471317,
+"lon": 6.151309,
+"address": "Apotekergata 9B, Alesund 6004 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 1024,
+"hist": [
+61,
+60,
+157,
+382,
+364
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2305468-Reviews-Anno-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"Seafood",
+"International",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4,
+"value": 3.6,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#7 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/77/b7/8a/apotekergata-9b.jpg",
+"website": "http://www.anno.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23176364",
+"name": "Milano Restaurant Spjelkavik",
+"lat": 62.46408,
+"lon": 6.36411,
+"address": "Nedregaardsvegen 9, Alesund 6010 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 15,
+"hist": [
+2,
+0,
+1,
+2,
+10
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d23176364-Reviews-Milano_Restaurant_Spjelkavik-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Turkish",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.8,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#36 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/fc/0f/53/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23208801",
+"name": "Liv Og Røre - Moa",
+"lat": 62.46477,
+"lon": 6.35435,
+"address": "Langelandsvegen 35 3rd Floor - AMFI Moa, Alesund 6010 Norway",
+"rating": 2.2,
+"scale": 5,
+"count": 18,
+"hist": [
+7,
+7,
+0,
+2,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d23208801-Reviews-Liv_Og_Rore_Moa-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"American",
+"Grill",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 1.4,
+"food": 1.8,
+"value": 1.6,
+"atmosphere": 1.5
+},
+"extra": {
+"ranking": "#69 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1d/11/3b/d4/bowling.jpg",
+"website": "http://www.livrore.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2331440",
+"name": "Teaterfabrikken",
+"lat": 62.47326,
+"lon": 6.14576,
+"address": "Molovn. 22, Alesund 6004 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 22,
+"hist": [
+3,
+2,
+2,
+8,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2331440-Reviews-Teaterfabrikken-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"International",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3,
+"value": 3.8,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#46 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": "http://www.teaterfabrikken.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2331486",
+"name": "Molja Restaurant",
+"lat": 62.473713,
+"lon": 6.151253,
+"address": "Molovn. 6, Alesund 6004 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 17,
+"hist": [
+3,
+2,
+1,
+8,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2331486-Reviews-Molja_Restaurant-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"International",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4.1,
+"value": 4,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#54 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/10/02/c5/72/good-food-at-affordable.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333910",
+"name": "Lobby Bar",
+"lat": 62.47566,
+"lon": 6.15522,
+"address": "Sorenskriver Bulls G. 7 Radisson Blu Hotel, Alesund 6002 Norway",
+"rating": 3.5,
+"scale": 5,
+"count": 10,
+"hist": [
+1,
+0,
+4,
+3,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333910-Reviews-Lobby_Bar-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 4.5,
+"value": 3.3,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#55 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/07/65/3a/16/skanzen-bar.jpg",
+"website": "http://www.radissonblu.com/hotel-alesund/restaurants-and-bars"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333913",
+"name": "Barbord Lobby Bar at the Scandic",
+"lat": 62.473488,
+"lon": 6.151238,
+"address": "Molovn. 6, Alesund 6004 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 9,
+"hist": [
+2,
+0,
+0,
+5,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333913-Reviews-Barbord_Lobby_Bar_at_the_Scandic-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4,
+"value": 4
+},
+"extra": {
+"ranking": "#4 of 4 Bars & Pubs in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0c/07/e7/22/dsc-0004-largejpg.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333915",
+"name": "Lobby Bar at the Parken",
+"lat": 62.47372,
+"lon": 6.15871,
+"address": "Storgata 16, Alesund 6002 Norway",
+"rating": 3.2,
+"scale": 5,
+"count": 13,
+"hist": [
+1,
+1,
+7,
+2,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333915-Reviews-Lobby_Bar_at_the_Parken-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 1,
+"value": 4
+},
+"extra": {
+"ranking": "#3 of 4 Bars & Pubs in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/02/83/34/d3/lobby-bar.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333924",
+"name": "Big Bite",
+"lat": 62.471226,
+"lon": 6.154401,
+"address": "Rasmus Roennebergs gate 6 Kremmergaarden, Alesund 6002 Norway",
+"rating": 2,
+"scale": 5,
+"count": 6,
+"hist": [
+3,
+1,
+1,
+1,
+0
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333924-Reviews-Big_Bite-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 2.8,
+"food": 2.3,
+"value": 2.5,
+"atmosphere": 1.8
+},
+"extra": {
+"ranking": "#68 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/31/1f/f5/6f/caption.jpg",
+"website": "http://www.bigbite.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333928",
+"name": "Coop Obs Cafe",
+"lat": 62.47312,
+"lon": 6.15098,
+"address": "Moaveien 1, Alesund 6018 Norway",
+"rating": 2.4,
+"scale": 5,
+"count": 11,
+"hist": [
+4,
+1,
+4,
+2,
+0
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333928-Reviews-Coop_Obs_Cafe-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.3,
+"food": 2.5,
+"value": 2.5,
+"atmosphere": 2
+},
+"extra": {
+"ranking": "#67 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/13/43/00/43/20180612-140430-largejpg.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333940",
+"name": "Cafe Moa Syd",
+"lat": 62.46483,
+"lon": 6.35154,
+"address": "Langelandsvegen 25, Alesund 6010 Norway",
+"rating": 2.4,
+"scale": 5,
+"count": 20,
+"hist": [
+8,
+3,
+4,
+3,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333940-Reviews-Cafe_Moa_Syd-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"International",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.3,
+"food": 2.3,
+"value": 2.8,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#64 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": "https://www.facebook.com/pages/Caf%C3%A9-Moa-Syd-As/131690446963431"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333958",
+"name": "Big Bite - Moaveien",
+"lat": 62.47312,
+"lon": 6.15098,
+"address": "Moaveien 1, Alesund 6018 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 11,
+"hist": [
+2,
+0,
+3,
+4,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333958-Reviews-Big_Bite_Moaveien-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Fast Food",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4.5,
+"value": 4.5,
+"atmosphere": 2
+},
+"extra": {
+"ranking": "#56 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/14/84/3a/f1/photo0jpg.jpg",
+"website": "http://www.bigbite.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333971",
+"name": "Braud & Bollur",
+"lat": 62.46483,
+"lon": 6.35154,
+"address": "Langelandsveien 25, Alesund 6018 Norway",
+"rating": 2.6,
+"scale": 5,
+"count": 14,
+"hist": [
+4,
+2,
+4,
+3,
+1
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333971-Reviews-Braud_Bollur-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 4,
+"value": 4
+},
+"extra": {
+"ranking": "#66 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2333981",
+"name": "Galleri Flora",
+"lat": 62.47372,
+"lon": 6.15871,
+"address": "Storgata 16, Alesund 6002 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 5,
+"hist": [
+0,
+0,
+0,
+1,
+4
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d2333981-Reviews-Galleri_Flora-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4
+},
+"extra": {
+"ranking": "#47 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "24108736",
+"name": "Dampsentralen",
+"lat": 62.471146,
+"lon": 6.158087,
+"address": "Keiser Wilhelmsgate﻿ 22, Alesund 6002 Norway",
+"rating": 4,
+"scale": 5,
+"count": 24,
+"hist": [
+2,
+2,
+2,
+7,
+11
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d24108736-Reviews-Dampsentralen-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Italian",
+"Bar",
+"Pizza",
+"European",
+"Diner",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.4,
+"value": 3.8,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#31 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/24/6d/3e/f6/dampsentralen.jpg",
+"website": "http://www.dampsentralen.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25374437",
+"name": "Smutthullet pub",
+"lat": 62.47149,
+"lon": 6.17438,
+"address": "Einarvigata, Alesund Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 7,
+"hist": [
+1,
+0,
+0,
+1,
+5
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d25374437-Reviews-Smutthullet_pub-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#2 of 4 Bars & Pubs in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/d7/54/3b/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26322030",
+"name": "Havnehagen",
+"lat": 62.471256,
+"lon": 6.152989,
+"address": "Notenesgata 1, Alesund 6002 Norway",
+"rating": 4,
+"scale": 5,
+"count": 7,
+"hist": [
+1,
+0,
+0,
+3,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d26322030-Reviews-Havnehagen-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 4.3,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#42 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/29/c1/a5/1e/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26723115",
+"name": "Burger King",
+"lat": 62.491085,
+"lon": 6.607733,
+"address": "Digernes Næringsområde 4, Straumen, Alesund 6260 Norway",
+"rating": 5,
+"scale": 5,
+"count": 1,
+"hist": [
+0,
+0,
+0,
+0,
+1
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g26723167-d26723115-Reviews-Burger_King-Straumen_Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"American",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#1 of 1 Restaurant in Straumen",
+"award": null,
+"image": null,
+"website": "https://www.burgerking.no/?utm_source=exnet&utm_medium=organic&utm_campaign=1008571199"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26723123",
+"name": "Burger King",
+"lat": 62.46506,
+"lon": 6.34753,
+"address": "Langelandsveien 1, Moa, Alesund 6010 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g26723158-d26723123-Reviews-Burger_King-Moa_Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://www.burgerking.no/?utm_source=exnet&utm_medium=organic&utm_campaign=1008571189"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27148688",
+"name": "Green Garden",
+"lat": 62.47279,
+"lon": 6.158368,
+"address": "Løvenvoldgata 8 Hotel 1904, Alesund 6002 Norway",
+"rating": 4,
+"scale": 5,
+"count": 11,
+"hist": [
+1,
+1,
+2,
+0,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d27148688-Reviews-Green_Garden-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.3,
+"value": 3.8,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#38 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/30/3e/b1/a6/caption.jpg",
+"website": "https://1904.no/fasiliteter/green-garden"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27471018",
+"name": "Koiwa",
+"lat": 62.441387,
+"lon": 6.372068,
+"address": "Blindheimshaugen 9, Alesund 6012 Norway",
+"rating": 5,
+"scale": 5,
+"count": 1,
+"hist": [
+0,
+0,
+0,
+0,
+1
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d27471018-Reviews-Koiwa-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#52 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/99/41/e4/caption.jpg",
+"website": "https://koiwa.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27690144",
+"name": "Soi One Ålesund",
+"lat": 62.470848,
+"lon": 6.153133,
+"address": "Rasmus Rønnebergs gate 4, Alesund 6002 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 88,
+"hist": [
+6,
+6,
+5,
+10,
+61
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d27690144-Reviews-Soi_One_Alesund-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.6,
+"value": 4.6,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#10 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/43/3c/93/seating-area.jpg",
+"website": "https://soione.no/restaurant/soi-one-alesund/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27962956",
+"name": "Egon Moa Alesund",
+"lat": 62.46479,
+"lon": 6.351561,
+"address": "Langelandsvegen 25, Alesund 6010 Norway",
+"rating": 2.5,
+"scale": 5,
+"count": 21,
+"hist": [
+7,
+6,
+2,
+3,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d27962956-Reviews-Egon_Moa_Alesund-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.3,
+"food": 2.2,
+"value": 1.7,
+"atmosphere": 3.2
+},
+"extra": {
+"ranking": "#65 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/a0/bd/3d/caption.jpg",
+"website": "https://egon.no/restauranter/moere-og-romsdal/egon-moa"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28064474",
+"name": "Kebab King",
+"lat": 62.47187,
+"lon": 6.159275,
+"address": "Kipervikgata 5, Alesund 6003 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28064474-Reviews-Kebab_King-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"American",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://www.burgerking.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28064778",
+"name": "Krua Thai",
+"lat": 62.471416,
+"lon": 6.160395,
+"address": "Keiser Wilhelms Gate 34, Alesund 6003 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28064778-Reviews-Krua_Thai-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Thai",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://kruathai.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28065357",
+"name": "Ålesund Kebab Shawerma & Pizza (halal)",
+"lat": 62.471516,
+"lon": 6.153312,
+"address": "Notenesgata 3, Alesund 6002 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28065357-Reviews-Alesund_Kebab_Shawerma_Pizza_halal-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://www.facebook.com/1548664495427143"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28065671",
+"name": "Gyros House Ålesund",
+"lat": 62.471165,
+"lon": 6.160054,
+"address": "Kiperviktorget, Alesund 6003 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28065671-Reviews-Gyros_House_Alesund-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Greek",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://www.facebook.com/100635038982295"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28065675",
+"name": "Master Mat",
+"lat": 62.471237,
+"lon": 6.166483,
+"address": "Sundgata 1, Alesund 6003 Norway",
+"rating": 5,
+"scale": 5,
+"count": 1,
+"hist": [
+0,
+0,
+0,
+0,
+1
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28065675-Reviews-Master_Mat-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Diner",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#49 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": "https://mastermat.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28066582",
+"name": "Nor Seafoods",
+"lat": 62.473106,
+"lon": 6.144297,
+"address": "Molovegen 24, Alesund 6004 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28066582-Reviews-Nor_Seafoods-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Seafood",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "http://www.nor-seafoods.com"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28066584",
+"name": "Express Pizza",
+"lat": 62.471943,
+"lon": 6.151266,
+"address": "Apotekergata 8, Alesund 6004 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d28066584-Reviews-Express_Pizza-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "https://www.facebook.com/1516777325109121"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "29010918",
+"name": "O'connor's Irish Pub - Ålesund",
+"lat": 62.472866,
+"lon": 6.151796,
+"address": "Brunholmgata 10, Alesund 6004 Norway",
+"rating": 5,
+"scale": 5,
+"count": 3,
+"hist": [
+0,
+0,
+0,
+0,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d29010918-Reviews-O_connor_s_Irish_Pub_Alesund-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Irish",
+"Pub",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.5,
+"value": 4.5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#41 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/30/49/8b/72/the-bar.jpg",
+"website": "https://oconnors.no/alesund/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33261713",
+"name": "Elefante Gastrobar",
+"lat": 62.47414,
+"lon": 6.15713,
+"address": "Kongensgate 18, Alesund 6002 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d33261713-Reviews-Elefante_Gastrobar-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pub",
+"Gastropub",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "http://elefante.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33416693",
+"name": "Namaste Indian Tandoori",
+"lat": 62.47357,
+"lon": 6.156866,
+"address": "Kongens Gate 12, Alesund 6002 Norway",
+"rating": 4.9,
+"scale": 5,
+"count": 11,
+"hist": [
+0,
+0,
+0,
+1,
+10
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d33416693-Reviews-Namaste_Indian_Tandoori-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Indian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.8,
+"value": 4.4,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#20 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/30/fe/5d/c5/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33964918",
+"name": "Indian Masala house",
+"lat": 62.475143,
+"lon": 6.156609,
+"address": "Kongens Gate 28, Alesund 6002 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 17,
+"hist": [
+1,
+0,
+0,
+1,
+15
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d33964918-Reviews-Indian_Masala_house-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Indian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 4,
+"value": 3.7,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#17 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/cc/41/4b/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34103907",
+"name": "Krystall bar",
+"lat": 62.472813,
+"lon": 6.158474,
+"address": "Løvenvoldgata 8, Alesund 6002 Norway",
+"rating": 5,
+"scale": 5,
+"count": 2,
+"hist": [
+0,
+0,
+0,
+0,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34103907-Reviews-Krystall_bar-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#44 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/3f/f9/67/krystall-er-baren-for.jpg",
+"website": "https://1904.no/fasiliteter/krystall-bar"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34119178",
+"name": "Forum",
+"lat": 62.474815,
+"lon": 6.15681,
+"address": "Kongens Gate 24, Alesund 6002 Norway",
+"rating": 5,
+"scale": 5,
+"count": 3,
+"hist": [
+0,
+0,
+0,
+0,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34119178-Reviews-Forum-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 3,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#40 of 95 Restaurants in Alesund",
+"award": null,
+"image": null,
+"website": "http://forumaalesund.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34120147",
+"name": "Rasoi Ålesund Restaurant",
+"lat": 62.47124,
+"lon": 6.161702,
+"address": "Rådstugata 3b,, Alesund 6003 Norway",
+"rating": 5,
+"scale": 5,
+"count": 6,
+"hist": [
+0,
+0,
+0,
+0,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34120147-Reviews-Rasoi_Alesund_Restaurant-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Indian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#28 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/3b/55/bd/indisk-restaurant-i-lune.jpg",
+"website": "https://rasoi.e-susoft.com/home"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34120149",
+"name": "Rasoi Indian As",
+"lat": 62.47124,
+"lon": 6.161701,
+"address": "Rådstugata 3b, Alesund 6003 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34120149-Reviews-Rasoi_Indian_As-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Indian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": "http://rasoirestaurant.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34245451",
+"name": "Koiwa Ramen Bar",
+"lat": 62.47528,
+"lon": 6.156551,
+"address": "Kongens gate 30 Ålesund, Alesund 6002 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 5,
+"hist": [
+0,
+0,
+0,
+1,
+4
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34245451-Reviews-Koiwa_Ramen_Bar-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Japanese",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#33 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/34/07/2f/56/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34277760",
+"name": "Café Hermann",
+"lat": 62.472595,
+"lon": 6.157417,
+"address": "Grimmergata 1, Alesund 6002 Norway",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34277760-Reviews-Cafe_Hermann-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": null,
+"award": null,
+"image": null,
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34378786",
+"name": "Le sund",
+"lat": 62.47622,
+"lon": 6.16114,
+"address": "Norway, Alesund Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 19,
+"hist": [
+2,
+2,
+2,
+2,
+11
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34378786-Reviews-Le_sund-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.4,
+"value": 4.3,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#30 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/bc/e1/a7/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34514791",
+"name": "MUNCHY Ålesund",
+"lat": 62.471703,
+"lon": 6.155062,
+"address": "Rasmus Rønnebergs Gate 6, Alesund 6002 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 9,
+"hist": [
+1,
+0,
+0,
+1,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d34514791-Reviews-MUNCHY_Alesund-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"Fast Food",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.5,
+"value": 4.4,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#34 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/e9/8c/91/caption.jpg",
+"website": "http://www.munchy.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3505712",
+"name": "Steinovnen Bar & Pizzeria",
+"lat": 62.47197,
+"lon": 6.165813,
+"address": "Gjerdegata 4 Utstillingsplassen, Alesund 6003 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 75,
+"hist": [
+11,
+3,
+15,
+18,
+28
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d3505712-Reviews-Steinovnen_Bar_Pizzeria-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pizza",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3.5,
+"value": 3.7,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#37 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/03/c7/06/63/steinovnen.jpg",
+"website": "http://steinovnen.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3505863",
+"name": "Long Cheng Resturant",
+"lat": 62.47484,
+"lon": 6.156151,
+"address": "Kongens gate 25, Alesund 6002 Norway",
+"rating": 3.2,
+"scale": 5,
+"count": 135,
+"hist": [
+17,
+24,
+27,
+44,
+23
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d3505863-Reviews-Long_Cheng_Resturant-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Chinese",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.1,
+"food": 3.3,
+"value": 3.1,
+"atmosphere": 3.4
+},
+"extra": {
+"ranking": "#53 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/13/56/0d/73/photo3jpg.jpg",
+"website": "http://www.lonch.no/index.html"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "4501267",
+"name": "Milk Bar & Lounge",
+"lat": 62.47415,
+"lon": 6.155372,
+"address": "Skaregata 1A, Alesund 6002 Norway",
+"rating": 4,
+"scale": 5,
+"count": 119,
+"hist": [
+5,
+5,
+17,
+46,
+46
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d4501267-Reviews-Milk_Bar_Lounge-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 4.1,
+"value": 3.8,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#18 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/08/9e/24/36/milk-bar-lounge.jpg",
+"website": "http://www.milkbar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7056638",
+"name": "Take That Piano",
+"lat": 62.47174,
+"lon": 6.15885,
+"address": "Kipervikgata 1b, Alesund 6003 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 12,
+"hist": [
+1,
+0,
+2,
+5,
+4
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d7056638-Reviews-Take_That_Piano-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3,
+"food": 2.5,
+"value": 3,
+"atmosphere": 3.5
+},
+"extra": {
+"ranking": "#51 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/b8/37/bf/bar.jpg",
+"website": "https://tadetpiano.com/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "776753",
+"name": "XL Diner",
+"lat": 62.474342,
+"lon": 6.155086,
+"address": "Skaregata 1B, Alesund 6002 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 1108,
+"hist": [
+31,
+41,
+106,
+278,
+652
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d776753-Reviews-XL_Diner-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Seafood",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.4,
+"value": 3.9,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#4 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/73/a6/5a/restaurant-xl-diner.jpg",
+"website": "http://www.xldiner.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7797924",
+"name": "Red & Hot",
+"lat": 62.460873,
+"lon": 6.266865,
+"address": "Hatlaskaret 1, Alesund 6016 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 29,
+"hist": [
+0,
+0,
+5,
+14,
+10
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d7797924-Reviews-Red_Hot-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.4,
+"value": 4,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#25 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0f/c9/26/97/it-s-summer-time.jpg",
+"website": "http://www.rednhot.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7814004",
+"name": "Spisestua",
+"lat": 62.46652,
+"lon": 6.351439,
+"address": "Moavegen 1, Alesund 6018 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 71,
+"hist": [
+9,
+2,
+5,
+14,
+41
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d7814004-Reviews-Spisestua-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Cafe",
+"European",
+"Diner",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.2,
+"value": 4.1,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#22 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0b/df/d5/67/spisestua.jpg",
+"website": "http://www.facebook.com/pages/Spisestua/536890539656485"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "8129127",
+"name": "Zuuma",
+"lat": 62.473892,
+"lon": 6.156117,
+"address": "Skansegata 20, Alesund 6002 Norway",
+"rating": 4,
+"scale": 5,
+"count": 602,
+"hist": [
+30,
+57,
+77,
+159,
+279
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d8129127-Reviews-Zuuma-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Japanese",
+"Seafood",
+"Sushi",
+"Asian",
+"Healthy",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 4.2,
+"value": 3.7,
+"atmosphere": 3.2
+},
+"extra": {
+"ranking": "#8 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0f/ca/11/49/zuuma-sushi-grill.jpg",
+"website": "https://zuuma.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "9790823",
+"name": "Mølla",
+"lat": 62.47126,
+"lon": 6.15079,
+"address": "Kirkegata 1, Alesund 6004 Norway",
+"rating": 2.3,
+"scale": 5,
+"count": 21,
+"hist": [
+12,
+1,
+2,
+2,
+4
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d9790823-Reviews-Molla-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Pub",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 2,
+"food": 1.3,
+"value": 1.7,
+"atmosphere": 1
+},
+"extra": {
+"ranking": "#71 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/7a/99/47/outside-taken-in-june.jpg",
+"website": "https://mlla.business.site/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "9861102",
+"name": "Meet & Eat Cafe-Bistro",
+"lat": 62.466053,
+"lon": 6.355222,
+"address": "Langelandsvegen 51, Alesund 6010 Norway",
+"rating": 3.1,
+"scale": 5,
+"count": 20,
+"hist": [
+5,
+1,
+4,
+7,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190504-d9861102-Reviews-Meet_Eat_Cafe_Bistro-Alesund_More_og_Romsdal_Western_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 2.8,
+"food": 3,
+"value": 2.5
+},
+"extra": {
+"ranking": "#61 of 95 Restaurants in Alesund",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/16/dd/54/92/meet-eat-cafe-bistro.jpg",
+"website": null
+}
+}
+]
+}

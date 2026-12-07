@@ -1,0 +1,5474 @@
+{
+"source": "tripadvisor",
+"collected": "2026-12-07T15:28:01Z",
+"cost_usd": 0.7001000000000001,
+"obs": [
+{
+"source": "tripadvisor",
+"source_id": "10048589",
+"name": "Capri Restaurant",
+"lat": 63.37365,
+"lon": 10.34678,
+"address": "Oevre Flataasveg 1a, Trondheim 7079 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 36,
+"hist": [
+0,
+1,
+9,
+13,
+13
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d10048589-Reviews-Capri_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"Turkish",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.3,
+"value": 4.4,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#59 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/45/b6/89/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "10720088",
+"name": "E.C Dahls Bryggeri",
+"lat": 63.441933,
+"lon": 10.427016,
+"address": "Strandveien 71, Trondheim 7042 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 255,
+"hist": [
+2,
+8,
+11,
+77,
+157
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d10720088-Reviews-E_C_Dahls_Bryggeri-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Pub",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.6,
+"value": 4.4,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#5 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0c/dd/6c/dc/interiorbilder-fra-pub.jpg",
+"website": "http://www.ecdahls.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "10726608",
+"name": "Ladekaia",
+"lat": 63.457024,
+"lon": 10.447083,
+"address": "Leiv Eirikssons vei 42, Trondheim 7040 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 122,
+"hist": [
+1,
+6,
+14,
+45,
+56
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d10726608-Reviews-Ladekaia-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Cafe",
+"Diner",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 3.8,
+"value": 3.9,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#42 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/13/da/eb/51/evening-view.jpg",
+"website": "http://Ladekaia.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "10830136",
+"name": "Vi Fire Cafe & Interior",
+"lat": 63.43338,
+"lon": 10.392829,
+"address": "Olav Tryggvasons Gate 42, Trondheim 7011 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 72,
+"hist": [
+1,
+0,
+0,
+11,
+60
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d10830136-Reviews-Vi_Fire_Cafe_Interior-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Cafe",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.9,
+"food": 4.9,
+"value": 4.9,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#25 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/11/73/9e/8d/meson-de-atencion-del.jpg",
+"website": "https://vi-fire-cafe-interioer-as.sumupstore.com/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1083278",
+"name": "Robata Asian Fusion",
+"lat": 63.433784,
+"lon": 10.393815,
+"address": "Munkegata 41, Trondheim 7011 Norway",
+"rating": 4,
+"scale": 5,
+"count": 219,
+"hist": [
+9,
+17,
+37,
+64,
+92
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d1083278-Reviews-Robata_Asian_Fusion-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Seafood",
+"Sushi",
+"Asian",
+"Grill",
+"Japanese Fusion",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4.3,
+"value": 3.7,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#45 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/35/36/fd/0c/sushi-og-varmretter-hos.jpg",
+"website": "https://robata.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "11644277",
+"name": "ØX Tap Room",
+"lat": 63.430832,
+"lon": 10.393861,
+"address": "Munkegata 26, Trondheim 7011 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 109,
+"hist": [
+7,
+2,
+7,
+41,
+52
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d11644277-Reviews-OX_Tap_Room-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Brew Pub",
+"Bar",
+"European",
+"Pub",
+"Norwegian",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.1,
+"value": 4.1,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#1 of 14 Bars & Pubs in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1c/2e/57/28/don-t-you-find-your-kind.jpg",
+"website": "http://www.oxtap.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "11888458",
+"name": "Sabrura Sticks & Sushi Bakklandet",
+"lat": 63.42793,
+"lon": 10.40268,
+"address": "Øvre Bakklandet 66, Trondheim 7016 Norway",
+"rating": 3.5,
+"scale": 5,
+"count": 74,
+"hist": [
+10,
+6,
+12,
+28,
+18
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d11888458-Reviews-Sabrura_Sticks_Sushi_Bakklandet-Trondheim_Trondheim_Municipality_Trondelag_Centr.html",
+"categories": [
+"Japanese",
+"Seafood",
+"Sushi",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.8,
+"value": 3.7,
+"atmosphere": 3.6
+},
+"extra": {
+"ranking": "#116 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/11/33/40/58/sabrura-sticks-sushi.jpg",
+"website": "http://sabrurasushi.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1192736",
+"name": "AiSuma",
+"lat": 63.432217,
+"lon": 10.404203,
+"address": "Kjøpsmannsgata 57, Trondheim 7011 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 640,
+"hist": [
+6,
+26,
+81,
+188,
+339
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d1192736-Reviews-AiSuma-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Barbecue",
+"European",
+"Grill",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.3,
+"value": 4,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#6 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/14/22/24/21/wall-of-barrels.jpg",
+"website": "http://www.aisuma.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1213193",
+"name": "Krambua",
+"lat": 63.433678,
+"lon": 10.402737,
+"address": "Krambugata 12-14, Trondheim 7010 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 156,
+"hist": [
+13,
+13,
+31,
+62,
+37
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d1213193-Reviews-Krambua-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Pub",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3.9,
+"value": 3.6,
+"atmosphere": 3.5
+},
+"extra": {
+"ranking": "#69 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/16/f9/d5/e1/lunsj.jpg",
+"website": "http://www.krambuatrondheim.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12149500",
+"name": "Mesob Resturant",
+"lat": 63.43366,
+"lon": 10.392775,
+"address": "Munkegata 64, Trondheim 7011 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 65,
+"hist": [
+4,
+2,
+1,
+9,
+49
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12149500-Reviews-Mesob_Resturant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"African",
+"Ethiopian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.5,
+"value": 4.6,
+"atmosphere": 4.6
+},
+"extra": {
+"ranking": "#33 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/ad/35/db/caption.jpg",
+"website": "http://mesob.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12179056",
+"name": "Kompis Lade",
+"lat": 63.447018,
+"lon": 10.444206,
+"address": "Oestmarkveien 2, Trondheim 7040 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 60,
+"hist": [
+7,
+6,
+6,
+20,
+21
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12179056-Reviews-Kompis_Lade-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Pizza",
+"Fast Food",
+"Barbecue",
+"Grill",
+"Diner",
+"Restaurants",
+"Quick Bites"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.3,
+"value": 3.1,
+"atmosphere": 2.8
+},
+"extra": {
+"ranking": "#112 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0e/7b/ec/67/getlstd-property-photo.jpg",
+"website": "http://kompisrestauranter.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12208274",
+"name": "SELLANRAA Bok & Bar",
+"lat": 63.430695,
+"lon": 10.400239,
+"address": "Kongens gate 2, Trondheim 7011 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 70,
+"hist": [
+1,
+4,
+5,
+12,
+48
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12208274-Reviews-SELLANRAA_Bok_Bar-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Cafe",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.7,
+"value": 4.8,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#43 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/13/d7/a5/fb/endroit-tres-chaleureux.jpg",
+"website": "http://www.sellanraabar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12387622",
+"name": "Rosenborg Bakeri AS",
+"lat": 63.433826,
+"lon": 10.415518,
+"address": "Rosenborggt 8-10 Mollenberg, Trondheim 7014 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 52,
+"hist": [
+9,
+2,
+6,
+15,
+20
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12387622-Reviews-Rosenborg_Bakeri_AS-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 3.7,
+"value": 3.4,
+"atmosphere": 2.5
+},
+"extra": {
+"ranking": "#120 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/10/e5/d0/d1/the-rosenborgers-our.jpg",
+"website": "http://rosenborgbakeri.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12503321",
+"name": "Smak Trondheim",
+"lat": 63.433228,
+"lon": 10.394632,
+"address": "Olav Tryggvasons gate 34, Trondheim 7011 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 26,
+"hist": [
+8,
+0,
+1,
+2,
+15
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12503321-Reviews-Smak_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Indian",
+"Pizza",
+"Asian",
+"Grill",
+"Sri Lankan",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 3.6,
+"value": 3.7,
+"atmosphere": 2.5
+},
+"extra": {
+"ranking": "#150 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/26/bf/f3/front.jpg",
+"website": "https://www.facebook.com/smaktrondheim/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12503776",
+"name": "Olivia Solsiden",
+"lat": 63.435493,
+"lon": 10.409231,
+"address": "Beddingen 16, Trondheim 7014 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 538,
+"hist": [
+25,
+42,
+63,
+149,
+259
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12503776-Reviews-Olivia_Solsiden-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"Mediterranean",
+"European",
+"Tuscan",
+"Central-Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.2,
+"value": 4.1,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#24 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/11/7e/42/05/a-cosy-and-inviting-atmosphere.jpg",
+"website": "http://www.olivia.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12659179",
+"name": "Habitat",
+"lat": 63.43335,
+"lon": 10.39543,
+"address": "Olav Tryggvasons gate 30, Trondheim 7011 Norway",
+"rating": 4,
+"scale": 5,
+"count": 55,
+"hist": [
+4,
+6,
+5,
+10,
+30
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12659179-Reviews-Habitat-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Pizza",
+"European",
+"Pub",
+"Norwegian",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.3,
+"value": 4,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#2 of 14 Bars & Pubs in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/26/32/a9/b7/caption.jpg",
+"website": "http://www.facebook.com/habitattrondheim/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12663192",
+"name": "Bula Neobistro",
+"lat": 63.43169,
+"lon": 10.391601,
+"address": "Prinsens gate 32, Trondheim 7011 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 189,
+"hist": [
+2,
+5,
+6,
+28,
+148
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12663192-Reviews-Bula_Neobistro-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 4.6,
+"value": 4.5,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#10 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/10/19/70/a0/img-20170728-233600-489.jpg",
+"website": "http://www.bulabistro.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12800615",
+"name": "Spontan Vinbar",
+"lat": 63.432133,
+"lon": 10.395854,
+"address": "Fjordgata 1, Trondheim 7011 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 99,
+"hist": [
+6,
+7,
+8,
+21,
+57
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12800615-Reviews-Spontan_Vinbar-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Wine Bar",
+"Scandinavian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.3,
+"value": 4.1,
+"atmosphere": 3.7
+},
+"extra": {
+"ranking": "#47 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/25/63/f8/3b/caption.jpg",
+"website": "http://www.spontanvinbar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "12815022",
+"name": "Fagn",
+"lat": 63.433987,
+"lon": 10.396359,
+"address": "Ørjaveita 4, Trondheim 7010 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 282,
+"hist": [
+4,
+17,
+22,
+30,
+209
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d12815022-Reviews-Fagn-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.5,
+"value": 4.3,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#16 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/c4/2d/fe/wineroom.jpg",
+"website": "http://fagn.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "13313669",
+"name": "Lille ThAILAND restaurant og bar",
+"lat": 63.4188,
+"lon": 10.39658,
+"address": "Elgeseter gate 21b, Trondheim 7030 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 24,
+"hist": [
+2,
+0,
+7,
+6,
+9
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d13313669-Reviews-Lille_ThAILAND_restaurant_og_bar-Trondheim_Trondheim_Municipality_Trondelag_Cent.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"food": 1,
+"value": 1
+},
+"extra": {
+"ranking": "#111 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/8a/4f/c7/photo0jpg.jpg",
+"website": "https://www.facebook.com/konthai2017/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "14966466",
+"name": "Lan Na Restaurant",
+"lat": 63.43307,
+"lon": 10.400364,
+"address": "Søndre gate 17, Trondheim 7011 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 88,
+"hist": [
+7,
+5,
+6,
+28,
+42
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d14966466-Reviews-Lan_Na_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4.2,
+"value": 3.9,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#56 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/cb/17/a2/lan-na.jpg",
+"website": "http://www.lan-na.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15222523",
+"name": "Edgar Kafé",
+"lat": 63.42253,
+"lon": 10.39492,
+"address": "Elgeseter gate 1, Trondheim 7030 Norway",
+"rating": 5,
+"scale": 5,
+"count": 3,
+"hist": [
+0,
+0,
+0,
+0,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d15222523-Reviews-Edgar_Kafe-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Mexican",
+"Bar",
+"Cafe",
+"European",
+"Pub",
+"Wine Bar",
+"Norwegian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#127 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/95/47/1f/edgar-logo.jpg",
+"website": "http://www.samfundet.no/edgar"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1548509",
+"name": "Radisson Blue",
+"lat": 63.4543,
+"lon": 10.91501,
+"address": "Lufthavnveien 30, Trondheim 7502 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 45,
+"hist": [
+2,
+2,
+8,
+21,
+12
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d1548509-Reviews-Radisson_Blue-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Central European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.1,
+"value": 3.7,
+"atmosphere": 3.5
+},
+"extra": {
+"ranking": "#77 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/13/7c/4a/15/photo0jpg.jpg",
+"website": "http://www.radissonblu.com/en/hotel-trondheimairport"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15780106",
+"name": "NB6",
+"lat": 63.42854,
+"lon": 10.402944,
+"address": "Nedre Bakklandet 6, Trondheim 7014 Norway",
+"rating": 4.6,
+"scale": 5,
+"count": 23,
+"hist": [
+1,
+0,
+0,
+5,
+17
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d15780106-Reviews-NB6-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.5,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#67 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/16/34/d2/2a/nb6.jpg",
+"website": "http://www.nb6.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "15806248",
+"name": "Provincialen",
+"lat": 63.42998,
+"lon": 10.40005,
+"address": "Kongens gate 3, Trondheim 7011 Norway",
+"rating": 4.9,
+"scale": 5,
+"count": 39,
+"hist": [
+1,
+0,
+0,
+0,
+38
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d15806248-Reviews-Provincialen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.2,
+"value": 4.2
+},
+"extra": {
+"ranking": "#51 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/16/9b/3f/13/photo0jpg.jpg",
+"website": "http://www.provincialen.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17206419",
+"name": "Speilsalen",
+"lat": 63.431667,
+"lon": 10.398731,
+"address": "Dronningens gate 5 Britannia Hotel, Trondheim 7011 Norway",
+"rating": 4.9,
+"scale": 5,
+"count": 78,
+"hist": [
+1,
+1,
+0,
+1,
+75
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17206419-Reviews-Speilsalen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.9,
+"food": 4.8,
+"value": 4.5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#23 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/18/98/aa/c1/a-classic-yet-modern.jpg",
+"website": "http://britannia.no/en/dine-with-us/speilsalen"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17353697",
+"name": "Jonathan Grill",
+"lat": 63.431847,
+"lon": 10.398288,
+"address": "Dronningensgate 5 Britannia Hotel, Trondheim 7011 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 149,
+"hist": [
+8,
+26,
+26,
+33,
+56
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17353697-Reviews-Jonathan_Grill-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Steakhouse",
+"Barbecue",
+"Grill",
+"Fusion",
+"Japanese Fusion",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4,
+"value": 3.4,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#58 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/18/92/38/19/jonathan-heill.jpg",
+"website": "https://britannia.no/en/dine-with-us/jonathan-grill"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17384028",
+"name": "Thuy Asia Restaurant",
+"lat": 63.43645,
+"lon": 10.42791,
+"address": "Innherredsveien 65A, Trondheim 7068 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 20,
+"hist": [
+4,
+2,
+3,
+5,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17384028-Reviews-Thuy_Asia_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Chinese",
+"Fast Food",
+"Asian",
+"Thai",
+"Vietnamese",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3,
+"food": 4,
+"value": 3
+},
+"extra": {
+"ranking": "#140 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/b4/55/7c/nice-decorations.jpg",
+"website": "http://www.facebook.com/ThuyAsiaRestaurant/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17526589",
+"name": "Vinbaren",
+"lat": 63.431786,
+"lon": 10.398567,
+"address": "Dronningens gate 5, Trondheim 7011 Norway",
+"rating": 5,
+"scale": 5,
+"count": 7,
+"hist": [
+0,
+0,
+0,
+0,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17526589-Reviews-Vinbaren-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"French",
+"International",
+"European",
+"Wine Bar",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 4.7,
+"value": 4.3
+},
+"extra": {
+"ranking": "#100 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1c/2c/f3/e7/vinbaren-s-tasting-room.jpg",
+"website": "https://britannia.no/mat-og-drikke/vinbaren-2"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17625000",
+"name": "Kona Bar & Restaurant",
+"lat": 63.434044,
+"lon": 10.398319,
+"address": "Ferjemannsveien 16, Trondheim 7042 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 71,
+"hist": [
+7,
+9,
+7,
+17,
+31
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17625000-Reviews-Kona_Bar_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Japanese",
+"Bar",
+"Sushi",
+"Asian",
+"Street Food",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 4,
+"value": 3.5,
+"atmosphere": 2.7
+},
+"extra": {
+"ranking": "#91 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/19/e6/25/48/kona-bar-restaurant.jpg",
+"website": "http://www.konabar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17820991",
+"name": "Brasserie Britannia",
+"lat": 63.431915,
+"lon": 10.398558,
+"address": "Dronningensgate 5 Britannia Hotel, Trondheim 7011 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 165,
+"hist": [
+11,
+31,
+23,
+30,
+70
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17820991-Reviews-Brasserie_Britannia-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"French",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 3.7,
+"value": 3.6,
+"atmosphere": 3.7
+},
+"extra": {
+"ranking": "#64 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/18/b1/8d/5d/decoratively-tiled-brasserie.jpg",
+"website": "http://britannia.no/en/dine-with-us/brasserie-britannia"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "17839288",
+"name": "Sot",
+"lat": 63.42995,
+"lon": 10.39594,
+"address": "Munkegata 19, Trondheim 7013 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 13,
+"hist": [
+1,
+1,
+2,
+3,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d17839288-Reviews-Sot-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Contemporary",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 3,
+"value": 3
+},
+"extra": {
+"ranking": "#115 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1d/be/bb/22/sot.jpg",
+"website": "http://www.sotbar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "1785831",
+"name": "Lille Saigon",
+"lat": 63.43454,
+"lon": 10.398013,
+"address": "Fjordgata 25, Trondheim 7010 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 75,
+"hist": [
+6,
+4,
+14,
+32,
+19
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d1785831-Reviews-Lille_Saigon-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Vietnamese",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.6,
+"value": 3.8,
+"atmosphere": 3
+},
+"extra": {
+"ranking": "#95 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/04/71/d7/38/innvendig-pa-lille-saigon.jpg",
+"website": "http://lillesaigon.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "19436421",
+"name": "Hevd Bakeri & Pizzeria",
+"lat": 63.43097,
+"lon": 10.395049,
+"address": "Kongens Gate 18, Trondheim 7011 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 173,
+"hist": [
+18,
+15,
+15,
+42,
+83
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d19436421-Reviews-Hevd_Bakeri_Pizzeria-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 4.1,
+"value": 3.7,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#46 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/29/c6/9d/e9/caption.jpg",
+"website": "http://hevd.no/no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "19882317",
+"name": "Ree Thai Takeaway",
+"lat": 63.401394,
+"lon": 10.403862,
+"address": "Baard Iversens veg 4, Trondheim 7037 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 5,
+"hist": [
+0,
+0,
+0,
+1,
+4
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d19882317-Reviews-Ree_Thai_Takeaway-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#114 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1c/9e/1a/a5/thai-takeaway-pa-nidarvoll.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "20031215",
+"name": "Golden Kebab",
+"lat": 63.43402,
+"lon": 10.39895,
+"address": "Carl Johans gate 4, Trondheim 7010 Norway",
+"rating": 5,
+"scale": 5,
+"count": 2,
+"hist": [
+0,
+0,
+0,
+0,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d20031215-Reviews-Golden_Kebab-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Turkish",
+"Diner",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#135 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2f/2f/20/03/golden-kebab.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "20051411",
+"name": "Star Kebab & Grill",
+"lat": 63.433388,
+"lon": 10.398167,
+"address": "Sondregata 25, Trondheim 7010 Norway",
+"rating": 3.5,
+"scale": 5,
+"count": 11,
+"hist": [
+4,
+0,
+0,
+1,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d20051411-Reviews-Star_Kebab_Grill-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Turkish",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.3,
+"value": 3.3,
+"atmosphere": 2.5
+},
+"extra": {
+"ranking": "#145 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/39/14/ba/star-kebab-grill.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "20282452",
+"name": "Brooklyn Diner og Sportsbar",
+"lat": 63.43443,
+"lon": 10.41362,
+"address": "Beddingen 2-4, Trondheim 7042 Norway",
+"rating": 2.6,
+"scale": 5,
+"count": 17,
+"hist": [
+7,
+4,
+0,
+1,
+5
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d20282452-Reviews-Brooklyn_Diner_og_Sportsbar-Trondheim_Trondheim_Municipality_Trondelag_Central_N.html",
+"categories": [
+"Italian",
+"American",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 2,
+"food": 3,
+"value": 3,
+"atmosphere": 3
+},
+"extra": {
+"ranking": "#226 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/21/12/c4/cf/forsiden-av-restauranten.jpg",
+"website": "http://brooklyndiner.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2043608",
+"name": "Frida",
+"lat": 63.43465,
+"lon": 10.400699,
+"address": "Fjordgata 15, Trondheim 7010 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 863,
+"hist": [
+58,
+73,
+107,
+283,
+342
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d2043608-Reviews-Frida-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Mexican",
+"Latin",
+"Grill",
+"Dining bars",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4.1,
+"value": 3.7,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#39 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/8a/70/b4/outside-frida.jpg",
+"website": "http://www.restaurantfrida.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "20991921",
+"name": "Lager11 Streetfood & Scene",
+"lat": 59.6453,
+"lon": 11.326908,
+"address": "Sluppenvegen 11, Trondheim 7037 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 32,
+"hist": [
+9,
+0,
+2,
+6,
+15
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d20991921-Reviews-Lager11_Streetfood_Scene-Trondheim_Trondheim_Municipality_Trondelag_Central_Norw.html",
+"categories": [
+"Chinese",
+"Fast Food",
+"International",
+"Contemporary",
+"Street Food",
+"Dining bars",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.7,
+"value": 4.3,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#125 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/25/14/71/06/mathall.jpg",
+"website": "http://www.lager11.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21065179",
+"name": "Koh I Nor",
+"lat": 63.429665,
+"lon": 10.39844,
+"address": "Var Frue Strete 3, Trondheim 7013 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 134,
+"hist": [
+6,
+13,
+20,
+16,
+79
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d21065179-Reviews-Koh_I_Nor-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Indian",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 4.6,
+"value": 4.2,
+"atmosphere": 3.4
+},
+"extra": {
+"ranking": "#37 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/a0/0d/ac/caption.jpg",
+"website": "https://www.kohinor.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21381915",
+"name": "Sushi Me Buffé Ravnkloa",
+"lat": 60.625217,
+"lon": 10.603032,
+"address": "Fjordgata 45 Ravnkloa, Trondheim 7010 Norway",
+"rating": 4,
+"scale": 5,
+"count": 16,
+"hist": [
+3,
+0,
+2,
+0,
+11
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d21381915-Reviews-Sushi_Me_Buffe_Ravnkloa-Trondheim_Trondheim_Municipality_Trondelag_Central_Norwa.html",
+"categories": [
+"Sushi",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.3,
+"food": 4.7,
+"value": 4,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#105 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/29/d8/0c/c4/caption.jpg",
+"website": "http://sushime.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "21392380",
+"name": "Héctor Food & Fiesta",
+"lat": 63.43496,
+"lon": 10.41098,
+"address": "Tmv-Kaia 25, Trondheim 7042 Norway",
+"rating": 2.8,
+"scale": 5,
+"count": 201,
+"hist": [
+66,
+42,
+17,
+24,
+52
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d21392380-Reviews-Hector_Food_Fiesta-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Mexican",
+"Bar",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 2.9,
+"food": 3.2,
+"value": 2.6,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#211 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/34/a3/ec/caption.jpg",
+"website": "http://www.hectormexican.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2167617",
+"name": "Restaurant Kommandanten",
+"lat": 63.427216,
+"lon": 10.410731,
+"address": "Kristiansten Festning Kristianstensbakken 30, Trondheim 7016 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 95,
+"hist": [
+4,
+5,
+11,
+31,
+44
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d2167617-Reviews-Restaurant_Kommandanten-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.3,
+"value": 4.1,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#68 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/06/67/83/0e/restaurant-kommandanten.jpg",
+"website": "http://www.festningenservering.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2211027",
+"name": "Bakgaarden Bar og Spiseri",
+"lat": 63.432793,
+"lon": 10.403097,
+"address": "Kjoepmannsgata 40, Trondheim 7011 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 607,
+"hist": [
+20,
+37,
+72,
+166,
+312
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d2211027-Reviews-Bakgaarden_Bar_og_Spiseri-Trondheim_Trondheim_Municipality_Trondelag_Central_Norw.html",
+"categories": [
+"European",
+"Spanish",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.2,
+"value": 3.9,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#20 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/03/16/ac/77/bakgarden-bar-spiseri.jpg",
+"website": "http://www.bakgaarden.com/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2271446",
+"name": "Søstrene Karlsen",
+"lat": 63.43479,
+"lon": 10.411026,
+"address": "Tmv-Kaia 25, Trondheim 7042 Norway",
+"rating": 3.5,
+"scale": 5,
+"count": 344,
+"hist": [
+39,
+40,
+63,
+107,
+95
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d2271446-Reviews-Sostrene_Karlsen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Seafood",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 3.9,
+"value": 3.4,
+"atmosphere": 3.7
+},
+"extra": {
+"ranking": "#62 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/09/19/45/7b/photo1jpg.jpg",
+"website": "http://www.sostrenekarlsen.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23378931",
+"name": "Rive Gauche",
+"lat": 63.428104,
+"lon": 10.40226,
+"address": "Øvre Bakklandet 66, Trondheim 7016 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 67,
+"hist": [
+1,
+2,
+4,
+5,
+55
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d23378931-Reviews-Rive_Gauche-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"French",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.7,
+"value": 4.5,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#22 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1d/54/36/4a/view-form-the-old-town.jpg",
+"website": "http://www.rivegauche.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23559133",
+"name": "Mellomveien",
+"lat": 63.43797,
+"lon": 10.428296,
+"address": "Mellomveien 18, Trondheim 7067 Norway",
+"rating": 5,
+"scale": 5,
+"count": 2,
+"hist": [
+0,
+0,
+0,
+0,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d23559133-Reviews-Mellomveien-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Pub",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#7 of 14 Bars & Pubs in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/30/f5/35/82/front.jpg",
+"website": "http://fb.com/mellomveien"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23681496",
+"name": "Gubalari",
+"lat": 63.432316,
+"lon": 10.402474,
+"address": "Kjøpmannsgata 38 Kuk Building, Trondheim 7011 Norway",
+"rating": 3.3,
+"scale": 5,
+"count": 99,
+"hist": [
+11,
+24,
+19,
+13,
+32
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d23681496-Reviews-Gubalari-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 3.5,
+"value": 3.5,
+"atmosphere": 3.6
+},
+"extra": {
+"ranking": "#107 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/48/76/dc/gubalari-is-lthe-restaurant.jpg",
+"website": "http://www.gubalari.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23752062",
+"name": "Lerka",
+"lat": 63.41344,
+"lon": 10.413094,
+"address": "Dybdahls veg 3, Trondheim 7051 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 6,
+"hist": [
+1,
+0,
+0,
+0,
+5
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d23752062-Reviews-Lerka-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 4.3,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#129 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/21/6a/69/51/friske-gode-salater-med.jpg",
+"website": "http://www.matlerka.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23764698",
+"name": "Grafen",
+"lat": 63.43066,
+"lon": 10.39804,
+"address": "Kongens gate 8 Toppen Av Nordre, Trondheim 7011 Norway",
+"rating": 3,
+"scale": 5,
+"count": 126,
+"hist": [
+29,
+37,
+9,
+9,
+42
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d23764698-Reviews-Grafen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"French",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3,
+"food": 3.2,
+"value": 3,
+"atmosphere": 3.4
+},
+"extra": {
+"ranking": "#197 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/21/f8/40/82/a-picture-from-our-entrance.jpg",
+"website": "http://www.cafegrafen.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "23855337",
+"name": "Brasilia Trondheim",
+"lat": 63.43294,
+"lon": 10.407364,
+"address": "Ferjemannsveien 10, Trondheim 7014 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 566,
+"hist": [
+20,
+47,
+24,
+39,
+436
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d23855337-Reviews-Brasilia_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Steakhouse",
+"Brazilian",
+"Barbecue",
+"Grill",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.4,
+"value": 4.2,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#3 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/26/b8/67/c4/buffet.jpg",
+"website": "https://brasilia.no/locations/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "24070170",
+"name": "Barbecuez Restaurant",
+"lat": 63.43334,
+"lon": 10.411003,
+"address": "Innherredsveien 14, Trondheim 7042 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 108,
+"hist": [
+1,
+3,
+3,
+5,
+96
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d24070170-Reviews-Barbecuez_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Fast Food",
+"Diner",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.6,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#8 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/26/0c/96/33/b.jpg",
+"website": "https://www.facebook.com/Barbecuez.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "24099392",
+"name": "Hevd Håndverksbakeri Adressahuset",
+"lat": 63.432644,
+"lon": 10.407456,
+"address": "Ferjemannsveien 10, Trondheim 7014 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 13,
+"hist": [
+0,
+2,
+0,
+2,
+9
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d24099392-Reviews-Hevd_Handverksbakeri_Adressahuset-Trondheim_Trondheim_Municipality_Trondelag_Cen.html",
+"categories": [
+"Italian",
+"Pizza",
+"Cafe",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5
+},
+"extra": {
+"ranking": "#86 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/25/19/95/fd/sour-dough-pala-romana.jpg",
+"website": "http://hevd.no/no/hevd+adressahuset"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "24153332",
+"name": "Verde",
+"lat": 63.433926,
+"lon": 10.404051,
+"address": "Kjøpmannsgata 48 Inside Olavshallen, Trondheim 7010 Norway",
+"rating": 5,
+"scale": 5,
+"count": 2,
+"hist": [
+0,
+0,
+0,
+0,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d24153332-Reviews-Verde-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Indian",
+"Mediterranean",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#152 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/24/7d/5a/ba/a-wide-variety-of-vegetarian.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "24976175",
+"name": "Maki",
+"lat": 63.431488,
+"lon": 10.407429,
+"address": "Nedre Bakklandet 75, Trondheim 7014 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 26,
+"hist": [
+2,
+1,
+1,
+1,
+21
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d24976175-Reviews-Maki-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Seafood",
+"Sushi",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.1,
+"value": 3.9,
+"atmosphere": 3.7
+},
+"extra": {
+"ranking": "#61 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/1c/d7/c2/caption.jpg",
+"website": "https://makikitchen.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25002495",
+"name": "Visit Bjørn",
+"lat": 63.434013,
+"lon": 10.39799,
+"address": "Carl Johans gate 12, Trondheim 7010 Norway",
+"rating": 5,
+"scale": 5,
+"count": 47,
+"hist": [
+0,
+0,
+0,
+0,
+47
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d25002495-Reviews-Visit_Bjorn-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 4.9,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#11 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/3e/c1/dd/visit-bjorn-ligge-i-carl.jpg",
+"website": "http://visitbjorn.com"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25091692",
+"name": "Trønderburger",
+"lat": 63.433372,
+"lon": 10.397966,
+"address": "Olav Tryggvasons gate 22, Trondheim 7011 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 30,
+"hist": [
+2,
+0,
+1,
+7,
+20
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d25091692-Reviews-Tronderburger-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.7,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#52 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/26/c4/7e/c2/cowboy-bbq-bacon.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25265181",
+"name": "Burger.no",
+"lat": 63.43149,
+"lon": 10.407452,
+"address": "Nedre Bakklandet 75, Trondheim 7014 Norway",
+"rating": 4,
+"scale": 5,
+"count": 21,
+"hist": [
+1,
+3,
+3,
+2,
+12
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d25265181-Reviews-Burger_no-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#87 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/9d/25/6d/caption.jpg",
+"website": "https://burger.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25421873",
+"name": "Koie Ramen",
+"lat": 63.432594,
+"lon": 10.399434,
+"address": "Thomas Angells gate 1, Trondheim 7011 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 29,
+"hist": [
+3,
+2,
+1,
+6,
+17
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d25421873-Reviews-Koie_Ramen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Japanese",
+"Asian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.5,
+"food": 3.7,
+"value": 3.5,
+"atmosphere": 2.9
+},
+"extra": {
+"ranking": "#79 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/b7/f8/0e/caption.jpg",
+"website": "https://koieramen.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25427882",
+"name": "Osteria Moderna",
+"lat": 63.434006,
+"lon": 10.398712,
+"address": "Carl Johans gate 6, Trondheim 7010 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 89,
+"hist": [
+6,
+17,
+14,
+18,
+34
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d25427882-Reviews-Osteria_Moderna-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"Mediterranean",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4,
+"value": 3.6,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#71 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/92/15/7e/surdeigsbrod-med-hjemmelaget.jpg",
+"website": "http://osteriamoderna.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "25794888",
+"name": "Namaste Norge Trondheim",
+"lat": 63.433826,
+"lon": 10.401125,
+"address": "Brattørgata 5, Trondheim 7010 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 56,
+"hist": [
+3,
+1,
+4,
+13,
+35
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d25794888-Reviews-Namaste_Norge_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norwa.html",
+"categories": [
+"Indian",
+"Barbecue",
+"Asian",
+"Pakistani",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.9,
+"value": 4.7,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#38 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/2a/87/49/caption.jpg",
+"website": "https://namastenorge.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26359338",
+"name": "Sumo Torget Trondheim",
+"lat": 63.43101,
+"lon": 10.39211,
+"address": "Kongens gate 22, 7011 Trondheim, Trondheim 7011 Norway",
+"rating": 3.3,
+"scale": 5,
+"count": 60,
+"hist": [
+14,
+9,
+9,
+4,
+24
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d26359338-Reviews-Sumo_Torget_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Sushi",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.6,
+"food": 4.4,
+"value": 3.7,
+"atmosphere": 3.9
+},
+"extra": {
+"ranking": "#122 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/31/07/4d/b2/fusion-table.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26365621",
+"name": "Bifrons",
+"lat": 63.42741,
+"lon": 10.393539,
+"address": "Bispegata 9a, Trondheim 7013 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 79,
+"hist": [
+3,
+9,
+7,
+9,
+51
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d26365621-Reviews-Bifrons-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Wine Bar",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.2,
+"value": 4.1,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#36 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/dc/90/ee/bifrons-serves-the-best.jpg",
+"website": "https://bifrons.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26636969",
+"name": "MANA Restaurant",
+"lat": 63.397617,
+"lon": 10.397105,
+"address": "Sluppenvegen 23, Trondheim Norway",
+"rating": 4.9,
+"scale": 5,
+"count": 41,
+"hist": [
+0,
+0,
+0,
+3,
+38
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d26636969-Reviews-MANA_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Healthy",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.9,
+"food": 4.9,
+"value": 4.9,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#19 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/3e/68/da/caption.jpg",
+"website": "http://www.manasluppen.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26667150",
+"name": "Frumento Trondheim",
+"lat": 63.4311,
+"lon": 10.4511,
+"address": "Kong Øysteins veg 3, Trondheim 7045 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 15,
+"hist": [
+0,
+0,
+1,
+3,
+11
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d26667150-Reviews-Frumento_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.6,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#60 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/59/e5/3a/triveleg-italiens-restaurant.jpg",
+"website": "https://frumento.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26846760",
+"name": "VYDA Restaurant",
+"lat": 63.43101,
+"lon": 10.39211,
+"address": "Magnus Berrføtts Veg 4A, Trondheim 7046 Norway",
+"rating": 3.5,
+"scale": 5,
+"count": 11,
+"hist": [
+3,
+0,
+2,
+0,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d26846760-Reviews-VYDA_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Vietnamese",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4,
+"value": 4,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#149 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/a4/5a/4c/veldig-god-vyda-suppe.jpg",
+"website": "https://www.facebook.com/profile.php?id=100047316235844"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "26860967",
+"name": "Krua Samui Bread&Rice",
+"lat": 63.434654,
+"lon": 10.3992,
+"address": "Fjordgata, Trondheim Norway",
+"rating": 5,
+"scale": 5,
+"count": 2,
+"hist": [
+0,
+0,
+0,
+0,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d26860967-Reviews-Krua_Samui_Bread_Rice-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Thai",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#174 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/73/b3/d6/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27166432",
+"name": "Blomster og vin",
+"lat": 63.42909,
+"lon": 10.403848,
+"address": "Nedre Bakklandet 21, Trondheim 7014 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 41,
+"hist": [
+1,
+6,
+3,
+3,
+28
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d27166432-Reviews-Blomster_og_vin-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Wine Bar",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4.1,
+"value": 3.8,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#53 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/ec/2f/03/bord-for-2.jpg",
+"website": "http://blomsterogvin.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27166930",
+"name": "Pizzapizza",
+"lat": 63.43101,
+"lon": 10.39211,
+"address": "Jakobsliveien 1, Trondheim 7058 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 18,
+"hist": [
+4,
+0,
+0,
+0,
+14
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d27166930-Reviews-Pizzapizza-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.1,
+"food": 3,
+"value": 3,
+"atmosphere": 3.1
+},
+"extra": {
+"ranking": "#99 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/95/3c/a7/pizza-tradizionale-har.jpg",
+"website": "https://pizzapizza.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27185903",
+"name": "Tollbua",
+"lat": 63.43929,
+"lon": 10.402643,
+"address": "Brattørkaia 13B, Trondheim 7010 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 41,
+"hist": [
+1,
+1,
+3,
+8,
+28
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d27185903-Reviews-Tollbua-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Healthy",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.7,
+"value": 4.8,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#40 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/78/09/09/tollbua-offers-a-four.jpg",
+"website": "https://tollbua-trondheim.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2734388",
+"name": "Mr Chuong",
+"lat": 63.43072,
+"lon": 10.4144,
+"address": "Nonnegata 24, Trondheim 7014 Norway",
+"rating": 3.3,
+"scale": 5,
+"count": 28,
+"hist": [
+8,
+1,
+3,
+8,
+8
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d2734388-Reviews-Mr_Chuong-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Chinese",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 2.7,
+"food": 2.9,
+"value": 3,
+"atmosphere": 1.3
+},
+"extra": {
+"ranking": "#201 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/9b/54/b0/caption.jpg",
+"website": "http://www.mrchuong.com/401833378"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "2734392",
+"name": "Three Lions English Pub",
+"lat": 63.434063,
+"lon": 10.400982,
+"address": "10-12b Brattorgata, Trondheim 7010 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 112,
+"hist": [
+12,
+8,
+15,
+26,
+51
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d2734392-Reviews-Three_Lions_English_Pub-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"British",
+"Pub",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 3.7,
+"value": 3.9,
+"atmosphere": 4.6
+},
+"extra": {
+"ranking": "#81 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/df/cb/0c/three-lions-trondheim.jpg",
+"website": "http://www.threelions.no/site/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27526337",
+"name": "Leo's Italian Pizzeria",
+"lat": 63.433548,
+"lon": 10.393766,
+"address": "Munkegata 39, Trondheim 7011 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 78,
+"hist": [
+0,
+3,
+4,
+9,
+62
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d27526337-Reviews-Leo_s_Italian_Pizzeria-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"European",
+"Romana",
+"Lazio",
+"Central-Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 4.8,
+"value": 4.6,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#14 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/b2/e8/08/our-place-in-the-sun.jpg",
+"website": "https://leospizza.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "27689875",
+"name": "26 North Trondheim",
+"lat": 63.433296,
+"lon": 10.404795,
+"address": "Kjøpmannsgata 73a Radisson Blu Royal Garden, Trondheim 7010 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 20,
+"hist": [
+0,
+1,
+1,
+2,
+16
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d27689875-Reviews-26_North_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Contemporary",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 4.8,
+"value": 4.9,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#55 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/0d/54/6d/26-north.jpg",
+"website": "https://trondheim.26north.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28036684",
+"name": "Y av Klempe og Dons",
+"lat": 63.436806,
+"lon": 10.425644,
+"address": "Mellomveien 4a, Trondheim 7067 Norway",
+"rating": 5,
+"scale": 5,
+"count": 10,
+"hist": [
+0,
+0,
+0,
+0,
+10
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d28036684-Reviews-Y_av_Klempe_og_Dons-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Mexican",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 4.8,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#70 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2c/ee/42/48/klempe-y-dons-eller-bare.jpg",
+"website": "https://klempedons.munu.shop/bookingswidget"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28062968",
+"name": "Tavern På Sverresborg",
+"lat": 63.422123,
+"lon": 10.357749,
+"address": "Sverresborg Alle 11, Trondheim 7020 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 13,
+"hist": [
+2,
+1,
+2,
+2,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d28062968-Reviews-Tavern_Pa_Sverresborg-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3.5,
+"value": 3.8,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#117 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/34/4f/66/d4/tavern-pa-sverresborg.jpg",
+"website": "http://tavernrestaurant.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28132149",
+"name": "Pøbel Restaurant Trondheim",
+"lat": 63.43382,
+"lon": 10.396855,
+"address": "Nordre Gate 24, Trondheim 7011 Norway",
+"rating": 5,
+"scale": 5,
+"count": 7,
+"hist": [
+0,
+0,
+0,
+0,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d28132149-Reviews-Pobel_Restaurant_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_No.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#88 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2d/72/41/72/chambre-separe-with-your.jpg",
+"website": "http://www.poebel.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "28209348",
+"name": "Saga",
+"lat": 63.434517,
+"lon": 10.40371,
+"address": "Fjordgata 1, Trondheim 7010 Norway",
+"rating": 4.8,
+"scale": 5,
+"count": 168,
+"hist": [
+1,
+1,
+6,
+19,
+141
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d28209348-Reviews-Saga-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Healthy",
+"Wine Bar",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.7,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#2 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/ae/dc/58/sjokreps-ramslok-og-vin.jpg",
+"website": "http://spontanvinbar.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3250975",
+"name": "Graffi Grill Solsiden",
+"lat": 63.434322,
+"lon": 10.412683,
+"address": "TMV Kaia 5-7 Solsiden Shopping Centre, Trondheim 7014 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 549,
+"hist": [
+31,
+52,
+92,
+176,
+198
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3250975-Reviews-Graffi_Grill_Solsiden-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Barbecue",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.8,
+"value": 3.6,
+"atmosphere": 3.7
+},
+"extra": {
+"ranking": "#26 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1d/8c/5a/e8/cosy-interior.jpg",
+"website": "http://graffigrill.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "32717479",
+"name": "Phoenix Gastropub",
+"lat": 63.430702,
+"lon": 10.394261,
+"address": "Munkegata 26, Trondheim 7011 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 33,
+"hist": [
+7,
+6,
+2,
+5,
+13
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d32717479-Reviews-Phoenix_Gastropub-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Central European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3.6,
+"value": 3.7,
+"atmosphere": 3.6
+},
+"extra": {
+"ranking": "#118 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/57/6d/01/caption.jpg",
+"website": "https://phoenix-trondheim.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "32853826",
+"name": "Pincho Nation Trondheim",
+"lat": 63.4327,
+"lon": 10.406957,
+"address": "Ferjemannsveien 12, Trondheim 7042 Norway",
+"rating": 3.2,
+"scale": 5,
+"count": 44,
+"hist": [
+7,
+9,
+10,
+5,
+13
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d32853826-Reviews-Pincho_Nation_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norwa.html",
+"categories": [
+"Italian",
+"American",
+"Bar",
+"International",
+"Asian",
+"Pub",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 2.8,
+"food": 2.9,
+"value": 2.4,
+"atmosphere": 3
+},
+"extra": {
+"ranking": "#147 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/35/3d/a9/20/good-food-good-company.jpg",
+"website": "https://pinchonation.no/restaurant/no-trondheim-ferjemannsveien"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3294641",
+"name": "Sabrura Sticks & Sushi Byhaven",
+"lat": 63.427917,
+"lon": 10.402967,
+"address": "Olav Tryggvasons Gate 28 Olav Tryggvasons gate 28, Trondheim 7011 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 140,
+"hist": [
+11,
+24,
+23,
+38,
+44
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3294641-Reviews-Sabrura_Sticks_Sushi_Byhaven-Trondheim_Trondheim_Municipality_Trondelag_Central_N.html",
+"categories": [
+"Japanese",
+"Sushi",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.1,
+"food": 3.5,
+"value": 3.6,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#104 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/21/8f/1a/da/nigiris.jpg",
+"website": "http://www.sabrurasushi.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "32980462",
+"name": "Kombo",
+"lat": 63.43222,
+"lon": 10.397236,
+"address": "Nordre Gate 12, Trondheim 7011 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 37,
+"hist": [
+3,
+5,
+7,
+6,
+16
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d32980462-Reviews-Kombo-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 3.5,
+"value": 3.4,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#80 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2f/05/c8/5e/logo.jpg",
+"website": "http://komborestaurant.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33132211",
+"name": "Phd Eat Restaurant",
+"lat": 63.433315,
+"lon": 10.394723,
+"address": "Olav Trygvassons Gate 34, Trondheim 7011 Norway",
+"rating": 5,
+"scale": 5,
+"count": 5,
+"hist": [
+0,
+0,
+0,
+0,
+5
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d33132211-Reviews-Phd_Eat_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Indian",
+"Asian",
+"Nepali",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#98 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/30/7d/d1/43/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33264912",
+"name": "Himalayan Oven",
+"lat": 63.433388,
+"lon": 10.398335,
+"address": "Olav Tryggvasons Gate 20, Trondheim 7011 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 30,
+"hist": [
+1,
+1,
+0,
+1,
+27
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d33264912-Reviews-Himalayan_Oven-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Indian",
+"Asian",
+"Nepali",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 4.8,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#35 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/30/3e/ce/d3/caption.jpg",
+"website": "https://www.himalayanoven.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33372013",
+"name": "Sjøgangen Spiseri",
+"lat": 63.43772,
+"lon": 10.398398,
+"address": "Brattørakaia 17b, Trondheim 7010 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 14,
+"hist": [
+0,
+0,
+1,
+2,
+11
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d33372013-Reviews-Sjogangen_Spiseri-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 5,
+"value": 5,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#54 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/31/bd/77/be/a-variety-of-delicious.jpg",
+"website": "http://wwe.sjogangenspiseri.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33415795",
+"name": "Daglig Deig",
+"lat": 63.43178,
+"lon": 10.406729,
+"address": "Nedre Bakklandet 58, Trondheim 7014 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 26,
+"hist": [
+1,
+2,
+2,
+1,
+20
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d33415795-Reviews-Daglig_Deig-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"European",
+"Neapolitan",
+"Campania",
+"Northern-Italian",
+"Central-Italian",
+"Southern-Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 4.6,
+"value": 4.6,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#50 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/5c/b7/25/varmesjokolade.jpg",
+"website": "https://www.dagligdeig.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3350581",
+"name": "Ramp pub & spiseri",
+"lat": 63.438126,
+"lon": 10.421492,
+"address": "Strandveien 25A, Trondheim 7067 Norway",
+"rating": 4.5,
+"scale": 5,
+"count": 88,
+"hist": [
+0,
+2,
+4,
+32,
+50
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3350581-Reviews-Ramp_pub_spiseri-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Cafe",
+"International",
+"European",
+"Pub",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.4,
+"value": 4.3,
+"atmosphere": 4.6
+},
+"extra": {
+"ranking": "#44 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/20/ad/d4/46/caption.jpg",
+"website": "http://www.lamoramp.com"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3384950",
+"name": "Kieglekroa",
+"lat": 63.4311,
+"lon": 10.390994,
+"address": "Kongens gate 30, Trondheim 7012 Norway",
+"rating": 4,
+"scale": 5,
+"count": 63,
+"hist": [
+3,
+4,
+6,
+25,
+25
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3384950-Reviews-Kieglekroa-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Pub",
+"Norwegian",
+"Bars & Pubs",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 3.4,
+"value": 3.8,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#3 of 14 Bars & Pubs in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0b/33/b6/96/photo0jpg.jpg",
+"website": "http://kieglekroa.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3385101",
+"name": "Kafé To Tårn",
+"lat": 63.42716,
+"lon": 10.39599,
+"address": "Bispegata 5, Trondheim 7013 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 46,
+"hist": [
+2,
+0,
+9,
+27,
+8
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3385101-Reviews-Kafe_To_Tarn-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Cafe",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.2,
+"food": 4.1,
+"value": 4,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#113 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/25/97/42/herlige-hjemmebakte-kaker.jpg",
+"website": "http://www.bakeriet.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "33993964",
+"name": "Kebabaluba",
+"lat": 63.431854,
+"lon": 10.393393,
+"address": "Dronningens Gate 11, Trondheim 7011 Norway",
+"rating": 2.8,
+"scale": 5,
+"count": 4,
+"hist": [
+1,
+1,
+1,
+0,
+1
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d33993964-Reviews-Kebabaluba-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Middle Eastern",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 2.3,
+"food": 2.3,
+"value": 2,
+"atmosphere": 2
+},
+"extra": {
+"ranking": "#202 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/af/9c/2b/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34008417",
+"name": "Glød",
+"lat": 63.4149,
+"lon": 10.395952,
+"address": "Professor Brochs gate 8B, Trondheim 7030 Norway",
+"rating": 4.6,
+"scale": 5,
+"count": 17,
+"hist": [
+0,
+1,
+1,
+2,
+13
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34008417-Reviews-Glod-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Fusion",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.6,
+"value": 4.3,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#57 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/v2/photo-o/35/6b/45/1a/image.jpg",
+"website": "https://glodrestaurant.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34067547",
+"name": "Hammerhead B.C Taproom",
+"lat": 63.434204,
+"lon": 10.399964,
+"address": "Søndre gate 24, Trondheim 7010 Norway",
+"rating": 4,
+"scale": 5,
+"count": 5,
+"hist": [
+1,
+0,
+0,
+1,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34067547-Reviews-Hammerhead_B_C_Taproom-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 2,
+"food": 1,
+"value": 1,
+"atmosphere": 1
+},
+"extra": {
+"ranking": "#136 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/04/0e/e3/caption.jpg",
+"website": "http://hammerhead.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34079069",
+"name": "Jaki Bar",
+"lat": 63.43631,
+"lon": 10.399568,
+"address": "Sjøgangen 11, Trondheim 7011 Norway",
+"rating": 5,
+"scale": 5,
+"count": 9,
+"hist": [
+0,
+0,
+0,
+0,
+9
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34079069-Reviews-Jaki_Bar-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Bar",
+"Pizza",
+"Cafe",
+"Pub",
+"Dining bars",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.8,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#66 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/29/65/71/raskt-og-godt.jpg",
+"website": "https://www.jakibar.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3419088",
+"name": "Lyche",
+"lat": 63.42253,
+"lon": 10.39492,
+"address": "Elgeseter gate 1 7030, Trondheim 7030 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 32,
+"hist": [
+2,
+1,
+1,
+10,
+18
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3419088-Reviews-Lyche-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"International",
+"Scandinavian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 4.3,
+"value": 4.7,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#94 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/06/75/5f/40/lyche.jpg",
+"website": "http://www.samfundet.no/lyche"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34298812",
+"name": "Tablå",
+"lat": 63.429348,
+"lon": 10.392089,
+"address": "Prinsens gate 20, Trondheim 7012 Norway",
+"rating": 5,
+"scale": 5,
+"count": 6,
+"hist": [
+0,
+0,
+0,
+0,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34298812-Reviews-Tabla-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"French",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#84 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/32/d9/c4/bb/caption.jpg",
+"website": "https://www.tablaa.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34331838",
+"name": "Olgas",
+"lat": 63.432323,
+"lon": 10.398426,
+"address": "Dronningens gate 10b, Trondheim 7011 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 7,
+"hist": [
+0,
+0,
+2,
+0,
+5
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34331838-Reviews-Olgas-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Diner",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 5,
+"food": 4.3,
+"value": 4.5,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#96 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/d7/d1/b6/caption.jpg",
+"website": "https://www.facebook.com/olgas.trondheim"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34392770",
+"name": "Bakklandet øl og vinstue",
+"lat": 63.429424,
+"lon": 10.403789,
+"address": "Nedre Bakklandet 20, Trondheim 7014 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 4,
+"hist": [
+0,
+1,
+0,
+0,
+3
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34392770-Reviews-Bakklandet_ol_og_vinstue-Trondheim_Trondheim_Municipality_Trondelag_Central_Norw.html",
+"categories": [
+"Italian",
+"Belgian",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {
+"service": 5,
+"value": 5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#124 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/33/4d/4e/13/god-stemning.jpg",
+"website": "http://www.vinstua.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34576044",
+"name": "Snurr Sommergården Kongens gate Trondheim",
+"lat": 63.430634,
+"lon": 10.396377,
+"address": "Kongens gate 14b, Trondheim 7013 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 3,
+"hist": [
+0,
+0,
+0,
+1,
+2
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34576044-Reviews-Snurr_Sommergarden_Kongens_gate_Trondheim-Trondheim_Trondheim_Municipality_Trond.html",
+"categories": [
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": null,
+"closed": false,
+"aspects": {},
+"extra": {
+"ranking": "#121 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/34/ab/c3/2d/caption.jpg",
+"website": "https://snurrbakeri.no/snurr-sommergarden"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "34715498",
+"name": "Knudtzon Gården",
+"lat": 63.433403,
+"lon": 10.403768,
+"address": "Kjøpmannsgata 44, Trondheim 7010 Norway",
+"rating": 4.9,
+"scale": 5,
+"count": 8,
+"hist": [
+0,
+0,
+0,
+1,
+7
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d34715498-Reviews-Knudtzon_Garden-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"French",
+"Asian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4.6,
+"value": 4.8,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#73 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/35/44/da/56/caption.jpg",
+"website": null
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3506435",
+"name": "Phu Yen",
+"lat": 63.430107,
+"lon": 10.391171,
+"address": "Repslagerveita 2, Trondheim 7012 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 118,
+"hist": [
+5,
+6,
+9,
+38,
+60
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3506435-Reviews-Phu_Yen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Vietnamese",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.3,
+"value": 4.5,
+"atmosphere": 3.9
+},
+"extra": {
+"ranking": "#31 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/de/4c/c0/asiatisk-tema.jpg",
+"website": "https://phuyen.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3506859",
+"name": "Antikvariatet",
+"lat": 63.4284,
+"lon": 10.4027,
+"address": "Nedre Bakklandet 4, Trondheim 7014 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 148,
+"hist": [
+4,
+1,
+9,
+60,
+74
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3506859-Reviews-Antikvariatet-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Cafe",
+"European",
+"Pub",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 3.7,
+"value": 4.1,
+"atmosphere": 4.8
+},
+"extra": {
+"ranking": "#32 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/7d/7c/b3/20180331-174544-largejpg.jpg",
+"website": "https://www.facebook.com/106346922773023"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3543469",
+"name": "San Sebastian Torget",
+"lat": 63.43092,
+"lon": 10.395894,
+"address": "Kongens Gate 16, Trondheim 7011 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 416,
+"hist": [
+39,
+55,
+52,
+137,
+133
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3543469-Reviews-San_Sebastian_Torget-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Mediterranean",
+"European",
+"Spanish",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3.8,
+"value": 3.5,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#75 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/26/6e/d8/10/et-utvalg-av-var-deilige.jpg",
+"website": "https://www.sansebastian.no/torget"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3680525",
+"name": "Benja Siam Midtbyen - Thai Restaurant",
+"lat": 63.431522,
+"lon": 10.39265,
+"address": "Ravelsveita 6, Trondheim 7011 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 312,
+"hist": [
+13,
+17,
+39,
+106,
+137
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3680525-Reviews-Benja_Siam_Midtbyen_Thai_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Ce.html",
+"categories": [
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 4.3,
+"value": 4.2,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#27 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/08/3f/35/64/benja-siam.jpg",
+"website": "https://midtbyen.benjasiam.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3724403",
+"name": "Kvilhaugen Gard",
+"lat": 63.42303,
+"lon": 10.423472,
+"address": "Blusuvollsbakken 20, Trondheim 7052 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 75,
+"hist": [
+8,
+2,
+3,
+23,
+39
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3724403-Reviews-Kvilhaugen_Gard-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 3.9,
+"value": 3.6,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#89 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/09/9b/2c/47/kvilhaugen-gard.jpg",
+"website": "http://www.kvilhaugen.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3736176",
+"name": "Indian Tandoori",
+"lat": 63.433846,
+"lon": 10.400022,
+"address": "Soendre gate 22A, Trondheim 7010 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 380,
+"hist": [
+35,
+34,
+56,
+99,
+156
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3736176-Reviews-Indian_Tandoori-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Indian",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 4.1,
+"value": 3.7,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#28 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/90/b4/50/store-varme-lokaler.jpg",
+"website": "http://tandooritrondheim.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "3880085",
+"name": "Peking House Restaurant",
+"lat": 63.434376,
+"lon": 10.396098,
+"address": "Fjordgata 35, Trondheim 7010 Norway",
+"rating": 3.3,
+"scale": 5,
+"count": 84,
+"hist": [
+11,
+17,
+14,
+23,
+19
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d3880085-Reviews-Peking_House_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Chinese",
+"Asian",
+"Cantonese",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.3,
+"food": 3.1,
+"value": 3.4,
+"atmosphere": 2.9
+},
+"extra": {
+"ranking": "#184 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/03/cb/85/fc/peking-house-fra-utsiden.jpg",
+"website": "http://www.peking-house.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "4049925",
+"name": "Ila Brainnstasjon",
+"lat": 63.42955,
+"lon": 10.36931,
+"address": "Ilevollen 32B Ilaparken, Trondheim 7018 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 42,
+"hist": [
+2,
+2,
+1,
+15,
+22
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d4049925-Reviews-Ila_Brainnstasjon-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Cafe",
+"European",
+"Pub",
+"Soups",
+"Norwegian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 3.4,
+"value": 3.8,
+"atmosphere": 3.8
+},
+"extra": {
+"ranking": "#72 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/28/e2/1a/92/caption.jpg",
+"website": "http://www.ilabrainnstasjon.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "4297792",
+"name": "Kalas & Canasta",
+"lat": 63.428352,
+"lon": 10.403187,
+"address": "Nedre Bakklandet 5, Trondheim 7014 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 476,
+"hist": [
+12,
+20,
+34,
+140,
+270
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d4297792-Reviews-Kalas_Canasta-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"International",
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.4,
+"food": 4.3,
+"value": 4,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#4 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/2e/5e/48/photo1jpg.jpg",
+"website": "http://www.kalasogcanasta.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "4477685",
+"name": "Cafe Dublin",
+"lat": 63.430534,
+"lon": 10.392277,
+"address": "Kongens gate 15, Trondheim 7013 Norway",
+"rating": 3.5,
+"scale": 5,
+"count": 153,
+"hist": [
+14,
+14,
+34,
+58,
+33
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d4477685-Reviews-Cafe_Dublin-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Irish",
+"Bar",
+"European",
+"Pub",
+"Bars & Pubs",
+"Restaurants",
+"Quick Bites"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.5,
+"value": 3.4,
+"atmosphere": 4.3
+},
+"extra": {
+"ranking": "#4 of 14 Bars & Pubs in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/14/b7/85/df/photo0jpg.jpg",
+"website": "http://www.cafedublin.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "4507491",
+"name": "Lille Skansen",
+"lat": 63.431896,
+"lon": 10.377456,
+"address": "Nedre Ila 2, Trondheim 7018 Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 131,
+"hist": [
+18,
+9,
+14,
+49,
+41
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d4507491-Reviews-Lille_Skansen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Seafood",
+"European",
+"Grill",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.7,
+"value": 3.6,
+"atmosphere": 3.9
+},
+"extra": {
+"ranking": "#74 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0d/c0/0f/a3/forjul-pa-lille-skansen.jpg",
+"website": "http://www.lille-skansen.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "4719401",
+"name": "Una Pizzeria e Bar Solsiden",
+"lat": 63.435284,
+"lon": 10.410427,
+"address": "Beddingen 14, Trondheim 7014 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 1354,
+"hist": [
+17,
+44,
+142,
+504,
+647
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d4719401-Reviews-Una_Pizzeria_e_Bar_Solsiden-Trondheim_Trondheim_Municipality_Trondelag_Central_No.html",
+"categories": [
+"Italian",
+"Pizza",
+"Mediterranean",
+"European",
+"Neapolitan",
+"Campania",
+"Southern-Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.2,
+"food": 4.2,
+"value": 4,
+"atmosphere": 3.9
+},
+"extra": {
+"ranking": "#15 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/05/38/b1/12/una-pizzeria-e-bar.jpg",
+"website": "http://www.unapizzeria.no/no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "5826038",
+"name": "Sushime",
+"lat": 63.434814,
+"lon": 10.414124,
+"address": "Beddingen 1 Solsiden next to Scandic Hotel, Trondheim 7014 Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 193,
+"hist": [
+5,
+6,
+12,
+63,
+107
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d5826038-Reviews-Sushime-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Japanese",
+"Seafood",
+"Sushi",
+"Asian",
+"Fusion",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.5,
+"value": 4.2,
+"atmosphere": 3.4
+},
+"extra": {
+"ranking": "#29 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/05/36/08/f3/sushime-solsiden.jpg",
+"website": "http://www.sushime.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "6484045",
+"name": "Bristol Conditori",
+"lat": 63.43206,
+"lon": 10.39679,
+"address": "Dronningens gate 18, Trondheim 7011 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 69,
+"hist": [
+13,
+5,
+9,
+26,
+16
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d6484045-Reviews-Bristol_Conditori-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Cafe",
+"European",
+"Scandinavian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 3.7,
+"value": 3.4,
+"atmosphere": 4.4
+},
+"extra": {
+"ranking": "#170 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/08/dd/c8/03/i-have-a-11x14-antique.jpg",
+"website": "http://www.facebook.com/pages/Bristol-Conditori/179256928795971"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "6874308",
+"name": "SOT Bar & Burger",
+"lat": 63.434402,
+"lon": 10.412664,
+"address": "Tmv-Kaia 3, Trondheim 7042 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 235,
+"hist": [
+22,
+22,
+43,
+88,
+60
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d6874308-Reviews-SOT_Bar_Burger-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Bar",
+"Fast Food",
+"Grill",
+"Pub",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 3.4,
+"value": 3.2,
+"atmosphere": 3.6
+},
+"extra": {
+"ranking": "#82 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/3c/11/9d/sot-beef.jpg",
+"website": "http://www.sotbar.no/restauranter/solsiden"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "691553",
+"name": "To Rom og Kjøkken",
+"lat": 63.433846,
+"lon": 10.398818,
+"address": "Carl Johans gate 5, Trondheim 7010 Norway",
+"rating": 4.7,
+"scale": 5,
+"count": 1362,
+"hist": [
+8,
+20,
+43,
+242,
+1049
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d691553-Reviews-To_Rom_og_Kjokken-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Mediterranean",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 4.8,
+"value": 4.5,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#1 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2a/33/cb/9d/scallop-from-froya.jpg",
+"website": "http://www.toromogkjokken.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "739786",
+"name": "Peppes Pizza Trondheim",
+"lat": 63.430244,
+"lon": 10.401898,
+"address": "Kjoepmannsgata 25, Trondheim 7013 Norway",
+"rating": 3.2,
+"scale": 5,
+"count": 159,
+"hist": [
+17,
+21,
+50,
+52,
+19
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d739786-Reviews-Peppes_Pizza_Trondheim-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Pizza",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.7,
+"food": 3.7,
+"value": 3.3,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#133 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/11/30/71/b0/peppes-pizza.jpg",
+"website": "http://www.peppes.no/pp13/s/frontpage/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7599905",
+"name": "Alma's Bar & Kjøkken",
+"lat": 63.4303,
+"lon": 10.391882,
+"address": "Kongens gate 19, Trondheim 7012 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 91,
+"hist": [
+5,
+13,
+19,
+33,
+21
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d7599905-Reviews-Alma_s_Bar_Kjokken-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Pizza",
+"International",
+"European",
+"Wine Bar",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 3.7,
+"value": 3.4,
+"atmosphere": 3.5
+},
+"extra": {
+"ranking": "#103 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2f/8f/32/1d/velkommen-til-alma-s.jpg",
+"website": "http://restaurantalmas.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7623998",
+"name": "Smile Pizza & Grill",
+"lat": 63.43274,
+"lon": 10.42492,
+"address": "Stadsing Dahls gate 34, Trondheim 7043 Norway",
+"rating": 3.6,
+"scale": 5,
+"count": 22,
+"hist": [
+4,
+2,
+2,
+5,
+9
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d7623998-Reviews-Smile_Pizza_Grill-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"American",
+"Pizza",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.8,
+"food": 4.8,
+"value": 4.5,
+"atmosphere": 4.7
+},
+"extra": {
+"ranking": "#138 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/31/93/e4/smile-pizza-og-grill.jpg",
+"website": "http://smilepizza.no/meny"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7772585",
+"name": "Mong Sushi",
+"lat": 63.43386,
+"lon": 10.4018,
+"address": "Brattoergata 3A, Trondheim 7010 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 24,
+"hist": [
+3,
+0,
+2,
+4,
+15
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d7772585-Reviews-Mong_Sushi-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Japanese",
+"Sushi",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4.2,
+"value": 4.2
+},
+"extra": {
+"ranking": "#102 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1c/4c/f8/06/mong-sushi-as.jpg",
+"website": "https://www.facebook.com/175429385808597"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "780194",
+"name": "Frati",
+"lat": 63.43072,
+"lon": 10.393854,
+"address": "Kongens Gate 20, Trondheim 7011 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 1203,
+"hist": [
+44,
+91,
+189,
+470,
+409
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d780194-Reviews-Frati-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4,
+"value": 3.9,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#21 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0c/02/92/89/frati.jpg",
+"website": "http://www.frati.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7804618",
+"name": "Daniel paa Hjoernet",
+"lat": 63.43204,
+"lon": 10.40262,
+"address": "Kjoepmannsgata 34, Trondheim 7011 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 12,
+"hist": [
+0,
+2,
+0,
+5,
+5
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d7804618-Reviews-Daniel_paa_Hjoernet-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 4.6,
+"food": 4,
+"value": 4.4,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#143 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/08/9d/9c/af/daniel-paa-hjoernet.jpg",
+"website": "https://www.facebook.com/pages/Daniel-p%C3%A5-Hj%C3%B8rnet/1426565834241680?sk=timeline"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "785780",
+"name": "Graffi Grill Midtbyen",
+"lat": 63.433605,
+"lon": 10.397705,
+"address": "Olav Tryggvasons Gt. 24, Trondheim 7011 Norway",
+"rating": 3.8,
+"scale": 5,
+"count": 655,
+"hist": [
+46,
+73,
+98,
+210,
+228
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d785780-Reviews-Graffi_Grill_Midtbyen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"American",
+"Bar",
+"Barbecue",
+"European",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.4,
+"food": 3.7,
+"value": 3.4,
+"atmosphere": 3.3
+},
+"extra": {
+"ranking": "#30 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/91/b6/84/photo0jpg.jpg",
+"website": "https://www.facebook.com/graffigrillmidtbyen"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "788819",
+"name": "Palmehaven",
+"lat": 63.431675,
+"lon": 10.398741,
+"address": "Dronningens gate 5, Trondheim 7011 Norway",
+"rating": 3.9,
+"scale": 5,
+"count": 125,
+"hist": [
+6,
+13,
+18,
+33,
+55
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d788819-Reviews-Palmehaven-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.6,
+"food": 4.1,
+"value": 3.5,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#65 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1a/9a/22/9c/palmehaven.jpg",
+"website": "http://britannia.no/mat-og-drikke/palmehaven-2"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "7893016",
+"name": "Thai Thai",
+"lat": 63.44369,
+"lon": 10.44652,
+"address": "Haakon Vii's gate 9 City Lade, Trondheim 7041 Norway",
+"rating": 3.4,
+"scale": 5,
+"count": 52,
+"hist": [
+7,
+5,
+12,
+17,
+11
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d7893016-Reviews-Thai_Thai-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 1,
+"closed": false,
+"aspects": {
+"service": 3.6,
+"food": 3.5,
+"value": 3.8,
+"atmosphere": 2.3
+},
+"extra": {
+"ranking": "#178 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2b/ce/3c/83/caption.jpg",
+"website": "http://thai-thai.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "794165",
+"name": "Emilies Eld Restaurant & Bar",
+"lat": 63.431183,
+"lon": 10.391618,
+"address": "Kongens gate 30, Trondheim 7012 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 858,
+"hist": [
+21,
+51,
+67,
+204,
+515
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d794165-Reviews-Emilies_Eld_Restaurant_Bar-Trondheim_Trondheim_Municipality_Trondelag_Central_Norw.html",
+"categories": [
+"European",
+"Fusion",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 4,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.4,
+"value": 4.1,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#7 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/10/7b/5a/82/the-restaurant.jpg",
+"website": "http://emilieseld.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "794828",
+"name": "Le Bistro",
+"lat": 63.43219,
+"lon": 10.394503,
+"address": "Munkegata 25, Trondheim 7011 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 333,
+"hist": [
+4,
+9,
+37,
+128,
+155
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d794828-Reviews-Le_Bistro-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"French",
+"Bar",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.2,
+"value": 4.2,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#13 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0f/17/5c/27/fransk-uformelt-og-godt.jpg",
+"website": "http://www.lebistrotrondheim.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "794977",
+"name": "Restaurant Nidelven",
+"lat": 63.435734,
+"lon": 10.406678,
+"address": "Havnegata 1-3 Scandic Nidelven, Trondheim Norway",
+"rating": 4.4,
+"scale": 5,
+"count": 118,
+"hist": [
+4,
+4,
+7,
+30,
+73
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d794977-Reviews-Restaurant_Nidelven-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.5,
+"food": 4.6,
+"value": 4.1,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#49 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/13/2b/3f/39/dsc-1452-largejpg.jpg",
+"website": "http://www.scandichotels.no/Hotels/Norge/Trondheim/Nidelven/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "810005",
+"name": "Napoli",
+"lat": 63.43063,
+"lon": 10.39071,
+"address": "St. Olavs gate, Trondheim Norway",
+"rating": 3.7,
+"scale": 5,
+"count": 68,
+"hist": [
+3,
+5,
+15,
+30,
+15
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d810005-Reviews-Napoli-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"European",
+"Grill",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4,
+"food": 3.7,
+"value": 4,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#85 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/12/7d/24/b5/20180330-133826-largejpg.jpg",
+"website": "http://www.facebook.com/Restaurant-Napoli-133034716743637"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "8117286",
+"name": "Broen Bar",
+"lat": 63.43557,
+"lon": 10.4064,
+"address": "Havnegata 1 Scandic Hotel, Trondheim 7010 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 16,
+"hist": [
+1,
+0,
+2,
+7,
+6
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d8117286-Reviews-Broen_Bar-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Cafe",
+"International",
+"Pub",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.8,
+"food": 4,
+"value": 3.8
+},
+"extra": {
+"ranking": "#123 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/19/3a/9d/58/broen-bar.jpg",
+"website": "https://www.facebook.com/437406493471613"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "8128576",
+"name": "Amber Asian Food Restaurant",
+"lat": 63.430683,
+"lon": 10.389027,
+"address": "Kongens gate 42, Trondheim 7012 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 412,
+"hist": [
+24,
+28,
+20,
+88,
+252
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d8128576-Reviews-Amber_Asian_Food_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_No.html",
+"categories": [
+"Japanese",
+"Seafood",
+"Sushi",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.2,
+"food": 4.3,
+"value": 4.1,
+"atmosphere": 4.1
+},
+"extra": {
+"ranking": "#18 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0f/0f/03/64/nice-atmosphere.jpg",
+"website": "http://amberrestaurant.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "8370659",
+"name": "Tag Restaurant & Bar",
+"lat": 63.432713,
+"lon": 10.398591,
+"address": "Thomas Angells gate 12B, Trondheim 7011 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 252,
+"hist": [
+24,
+15,
+20,
+42,
+151
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d8370659-Reviews-Tag_Restaurant_Bar-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"European",
+"Grill",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.9,
+"food": 3.9,
+"value": 3.9,
+"atmosphere": 4.2
+},
+"extra": {
+"ranking": "#41 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/0f/1c/a6/f0/tag-restaurant-og-bar.jpg",
+"website": "http://tagrestaurant.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "8825279",
+"name": "Milano Nardo",
+"lat": 63.40306,
+"lon": 10.427561,
+"address": "Hans Baucks veg 1, Trondheim 7033 Norway",
+"rating": 4.1,
+"scale": 5,
+"count": 51,
+"hist": [
+0,
+3,
+8,
+21,
+19
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d8825279-Reviews-Milano_Nardo-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Italian",
+"Pizza",
+"European",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.2,
+"food": 3.3,
+"value": 3.5,
+"atmosphere": 5
+},
+"extra": {
+"ranking": "#76 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1a/a0/5b/02/milano-nardo.jpg",
+"website": "https://www.facebook.com/121195537924912"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "886847",
+"name": "Baklandet Skydsstation",
+"lat": 63.42744,
+"lon": 10.403453,
+"address": "Øvre Bakklandet 33, Trondheim 7016 Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 985,
+"hist": [
+22,
+35,
+84,
+366,
+478
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d886847-Reviews-Baklandet_Skydsstation-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"European",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.3,
+"food": 4.2,
+"value": 4,
+"atmosphere": 4.5
+},
+"extra": {
+"ranking": "#12 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1b/94/22/a4/outdoor-view-enjoy-food.jpg",
+"website": "http://www.skydsstation.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "953008",
+"name": "Bangkok Cafe",
+"lat": 63.4319,
+"lon": 10.390626,
+"address": "Dronningens gate 23, Trondheim 7012 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 209,
+"hist": [
+4,
+9,
+23,
+85,
+88
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d953008-Reviews-Bangkok_Cafe-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Asian",
+"Thai",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4.4,
+"value": 4.3,
+"atmosphere": 3.7
+},
+"extra": {
+"ranking": "#34 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/15/c3/ee/8c/nr-05-pathai.jpg",
+"website": "http://www.bangkokcafe.no/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "9729680",
+"name": "Ladejarlen",
+"lat": 63.436214,
+"lon": 10.420304,
+"address": "Innherredsveien 50-52, Trondheim 7042 Norway",
+"rating": 4.6,
+"scale": 5,
+"count": 272,
+"hist": [
+10,
+4,
+5,
+41,
+212
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d9729680-Reviews-Ladejarlen-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Bar",
+"Pizza",
+"European",
+"Pub",
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.7,
+"food": 4.5,
+"value": 4.4,
+"atmosphere": 4.6
+},
+"extra": {
+"ranking": "#9 of 334 Restaurants in Trondheim",
+"award": "REGULAR_AWARD",
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/19/5a/20/16/20190922-184410-largejpg.jpg",
+"website": "https://www.facebook.com/ladejarlen/"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "9756825",
+"name": "Palermo Restaurant & Pizzeria",
+"lat": 63.39793,
+"lon": 10.359474,
+"address": "Boeckmans veg 110, Trondheim 7022 Norway",
+"rating": 4,
+"scale": 5,
+"count": 32,
+"hist": [
+4,
+0,
+3,
+11,
+14
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d9756825-Reviews-Palermo_Restaurant_Pizzeria-Trondheim_Trondheim_Municipality_Trondelag_Central_No.html",
+"categories": [
+"Italian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 3.2,
+"food": 2.2,
+"value": 2,
+"atmosphere": 2.3
+},
+"extra": {
+"ranking": "#132 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/18/cb/5f/ee/photo1jpg.jpg",
+"website": "http://www.palermotrondheim.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "9868506",
+"name": "Troll Restaurant",
+"lat": 63.435726,
+"lon": 10.396877,
+"address": "Fosenkaia 4A, Trondheim 7010 Norway",
+"rating": 4.2,
+"scale": 5,
+"count": 734,
+"hist": [
+31,
+50,
+63,
+171,
+419
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d9868506-Reviews-Troll_Restaurant-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+"categories": [
+"Scandinavian",
+"Norwegian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.2,
+"food": 4.3,
+"value": 4.1,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#17 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/1a/f1/ca/43/maleri-av-havard-lovnes.jpg",
+"website": "http://www.trollrestaurant.no"
+}
+},
+{
+"source": "tripadvisor",
+"source_id": "9869424",
+"name": "Sabrura Sticks & Sushi Solsiden",
+"lat": 63.435482,
+"lon": 10.415434,
+"address": "Bassengbakken 2, Trondheim 7042 Norway",
+"rating": 4,
+"scale": 5,
+"count": 92,
+"hist": [
+7,
+5,
+13,
+25,
+42
+],
+"url": "https://www.tripadvisor.com/Restaurant_Review-g190499-d9869424-Reviews-Sabrura_Sticks_Sushi_Solsiden-Trondheim_Trondheim_Municipality_Trondelag_Central_.html",
+"categories": [
+"Japanese",
+"Sushi",
+"Asian",
+"Restaurants"
+],
+"price": 2.5,
+"closed": false,
+"aspects": {
+"service": 4.1,
+"food": 4,
+"value": 4,
+"atmosphere": 4
+},
+"extra": {
+"ranking": "#78 of 334 Restaurants in Trondheim",
+"award": null,
+"image": "https://media-cdn.tripadvisor.com/media/photo-o/2e/b9/df/cd/storfamilien-eller-vennegjenge.jpg",
+"website": "http://www.sabrurasushi.no"
+}
+}
+]
+}

@@ -1,0 +1,1195 @@
+{
+"source": "wolt",
+"collected": "2026-12-07T15:08:02Z",
+"cost_usd": 0.0,
+"obs": [
+{
+"source": "wolt",
+"source_id": "649c002542717814e2824116",
+"name": "Stuen",
+"lat": 62.4753415,
+"lon": 6.1541167,
+"address": "Tollbugata 1",
+"rating": 8.6,
+"scale": 10,
+"count": 165,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/stuen",
+"categories": [
+"burger",
+"hamburger",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "stuen",
+"online": true,
+"short_description": "Matverten Stuen - 60 år med tradisjon",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64d0e7ea9e43d62fd0313341",
+"name": "Koiwa Sushi",
+"lat": 62.441121,
+"lon": 6.37307,
+"address": "Blindheimshaugen 9",
+"rating": 8.8,
+"scale": 10,
+"count": 18,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/koiwa-sushi",
+"categories": [
+"fish",
+"Sashimi",
+"sushi"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "koiwa-sushi",
+"online": true,
+"short_description": "Vi tilbyr fersk og smakfull sushi laget av lokale produkter. Hos oss for alle god smaksopplevelse til en hyggelig pris.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64d600c0f97c18016980b372",
+"name": "Big Bite Kremmergården",
+"lat": 62.471393,
+"lon": 6.154389,
+"address": "Rasmus Rønnebergs Gate 6",
+"rating": 8.4,
+"scale": 10,
+"count": 36,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/big-bite-kremmergrden",
+"categories": [
+"bowl",
+"chicken",
+"salad"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-kremmergrden",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64da260ac9a3b335385671d5",
+"name": "Let's Eat Deli",
+"lat": 62.4713365,
+"lon": 6.1594672,
+"address": "Keiser Wilhelms g. 32",
+"rating": 9.2,
+"scale": 10,
+"count": 58,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/lets-eat-deli",
+"categories": [
+"pasta",
+"salad",
+"sandwich"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "lets-eat-deli",
+"online": false,
+"short_description": "Sulten? Finn din favoritt",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64db499a024a9f098233973e",
+"name": "Jordbærpikene Moa",
+"lat": 62.4655697,
+"lon": 6.3527647,
+"address": "Langelandsvegen 35",
+"rating": 8.8,
+"scale": 10,
+"count": 16,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/jordbrpikene-moa",
+"categories": [
+"bowl",
+"burger",
+"café"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jordbrpikene-moa",
+"online": true,
+"short_description": "Lune Salater, digge Burgere og saftig Club Sandwich, laget på eget kjøkken med sesongens friske råvarer",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64de32afe5eaa94a76189410",
+"name": "Molo Brew",
+"lat": 62.4696333,
+"lon": 6.1531858,
+"address": "Keiser Wilhelms Gate 2 b",
+"rating": 8.4,
+"scale": 10,
+"count": 38,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/molo-brew",
+"categories": [
+"burger",
+"hamburger",
+"wings"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "molo-brew",
+"online": false,
+"short_description": "Mikrobryggeri og burger-restaurant i Ålesund.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "64fb02b89c56264e241eb56b",
+"name": "Egon Ålesund",
+"lat": 62.4727896,
+"lon": 6.1583684,
+"address": "Løvenvoldgata 8",
+"rating": 8.0,
+"scale": 10,
+"count": 80,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/egon-lesund",
+"categories": [
+"american",
+"burger",
+"grill"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon-lesund",
+"online": true,
+"short_description": "Her vil de fleste finne noe de liker.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6501c9e48f9a3f3d96a5ef19",
+"name": "Tajmahal Tandoori Restaurant",
+"lat": 62.4753755,
+"lon": 6.1564904,
+"address": "Kongens gate 32A",
+"rating": 9.2,
+"scale": 10,
+"count": 59,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/tajmahal-tandoori-restaurant",
+"categories": [
+"asian",
+"indian",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "tajmahal-tandoori-restaurant",
+"online": true,
+"short_description": "Smaken av India i hjertet av Ålesund",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6503210315c1955b4d8eb041",
+"name": "Sabrura Sticks & Sushi Moa",
+"lat": 62.465869,
+"lon": 6.353045,
+"address": "Langelandsvegen 25",
+"rating": 8.6,
+"scale": 10,
+"count": 69,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/sabrura-moa",
+"categories": [
+"asian",
+"bowl",
+"fish"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabrura-moa",
+"online": true,
+"short_description": "Sticks & Sushi",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65083f4db174c18f094a5881",
+"name": "Espresso House Ålesund",
+"lat": 62.4669843,
+"lon": 6.3500514,
+"address": "AMFI Moa, Langelandsvegen 25",
+"rating": 8.2,
+"scale": 10,
+"count": 27,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/espresso-house-lesund",
+"categories": [
+"bagel",
+"bakery",
+"breakfast"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "espresso-house-lesund",
+"online": true,
+"short_description": "Kvalitet i alle ledd – fra kaffebønnene, bakeriet og til våre ansatte.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65084100fb09e17ebbfbf79d",
+"name": "Burger King Ålesund Storsenter",
+"lat": 62.4719449,
+"lon": 6.1592475,
+"address": "Kipervikgata 5",
+"rating": 7.2,
+"scale": 10,
+"count": 350,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/burger-king-lesund-storsenter",
+"categories": [
+"burger",
+"hamburger",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-lesund-storsenter",
+"online": true,
+"short_description": "Flamed Grilled Burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6508456afb09e17ebbfbf7a9",
+"name": "Burger King Ålesund Moa",
+"lat": 62.4652009,
+"lon": 6.3478456,
+"address": "Langelandsvegen 1",
+"rating": 7.6,
+"scale": 10,
+"count": 235,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/burger-king-lesund-moa",
+"categories": [
+"burger",
+"hamburger",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "burger-king-lesund-moa",
+"online": true,
+"short_description": "Flamed Grilled Burger",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "650abed123e9e66f563fe74d",
+"name": "Krua Thai Takeaway",
+"lat": 62.471374,
+"lon": 6.160216,
+"address": "Kiperviktorget",
+"rating": 8.2,
+"scale": 10,
+"count": 48,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/krua-thai-aalesund",
+"categories": [
+"thai",
+"wok",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "krua-thai-aalesund",
+"online": true,
+"short_description": "En smak av Thailand",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "650abed123e9e66f563fe74f",
+"name": "MaruCha Moa",
+"lat": 62.4655697,
+"lon": 6.3527647,
+"address": "Langelandsvegen 35",
+"rating": 8.6,
+"scale": 10,
+"count": 15,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/marucha-moa",
+"categories": [
+"asian",
+"dumplings",
+"bubble tea"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "marucha-moa",
+"online": true,
+"short_description": "Vi har mange forskjellige smaker og variasjoner. Prøv oss nå og finn din favoritt!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6515684860f4600fbfd226d1",
+"name": "Big Bite Stormoa (Ved XXL)",
+"lat": 62.4652615,
+"lon": 6.3503595,
+"address": "Langelandsvegen 25",
+"rating": 7.4,
+"scale": 10,
+"count": 23,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/big-bite-stormoa",
+"categories": [
+"chicken",
+"sandwich",
+"wrap"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-stormoa",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65310026cbfb9a407ffafbed",
+"name": "Piano Pizza",
+"lat": 62.4714543,
+"lon": 6.1531553,
+"address": "Notenesgata 3",
+"rating": 8.2,
+"scale": 10,
+"count": 40,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/verona-aalesund",
+"categories": [
+"pizza",
+"burger",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "verona-aalesund",
+"online": true,
+"short_description": "🚙 Denne restauranten leverer selv. Alle henvendelser må derfor rettes direkte til restaurantens kontaktnummer: +4747990555",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6533f4d668435c2484249743",
+"name": "Red & Hot",
+"lat": 62.4609474,
+"lon": 6.2668957,
+"address": "Hatlaskaret 1",
+"rating": 9.0,
+"scale": 10,
+"count": 69,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/red-n-hot-alesund",
+"categories": [
+"chinese",
+"thai",
+"dumplings"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "red-n-hot-alesund",
+"online": false,
+"short_description": "Smakfulle retter fra Asia med fokus på kinesisk og thai",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65523c1d4f9f573d52055872",
+"name": "Fisketorget Delikatesse Restaurant",
+"lat": 62.471414,
+"lon": 6.157582,
+"address": "Keiser Wilhelms Gate 25",
+"rating": 8.6,
+"scale": 10,
+"count": 81,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/fisketorget-delikatesse-restaurant",
+"categories": [
+"seafood",
+"fish",
+"sushi"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fisketorget-delikatesse-restaurant",
+"online": false,
+"short_description": "Opplev mangfoldet av havets delikatesser",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "65c216d60359a406db702941",
+"name": "Dampsentralen",
+"lat": 62.4712419,
+"lon": 6.1579609,
+"address": "Keiser Wilhelms gate 22",
+"rating": 8.6,
+"scale": 10,
+"count": 16,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/dampsentralen",
+"categories": [
+"pizza",
+"italian",
+"chicken"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "dampsentralen",
+"online": true,
+"short_description": "Come for the food, stay for the mood!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66153b9907276859cb93b5f7",
+"name": "Sabry Sushi",
+"lat": 62.4725222,
+"lon": 6.1656063,
+"address": "Parkgata 22",
+"rating": 8.4,
+"scale": 10,
+"count": 11,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/sabry-sushi",
+"categories": [
+"sushi",
+"japanese",
+"asian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "sabry-sushi",
+"online": false,
+"short_description": "Sushi med kreativitet, kvalitet og kunder i fokus",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6628c2796648a419e2fb34ec",
+"name": "SOI ONE Ålesund",
+"lat": 62.470849,
+"lon": 6.1531343,
+"address": "Rasmus Rønnebergs gate 4",
+"rating": 8.6,
+"scale": 10,
+"count": 208,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/soi-one-alesund",
+"categories": [
+"thai",
+"asian",
+"fried rice"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "soi-one-alesund",
+"online": true,
+"short_description": "Mat laget med stolthet og en stor dose kjærlighet for Thailandsk kvalitet og matkultur",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6630aa603e0b4727db9d544b",
+"name": "Fergekaia Pluto",
+"lat": 62.4727145,
+"lon": 6.2309722,
+"address": "Fogd Greves veg 3",
+"rating": 8.8,
+"scale": 10,
+"count": 180,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/fergekaia-pluto",
+"categories": [
+"burger",
+"european",
+"La Goffre"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fergekaia-pluto",
+"online": true,
+"short_description": "Fergekaias spennende og smakfulle retter.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6630ab9735f04465084dfcdc",
+"name": "Fergekaia Skarbøvik",
+"lat": 62.4667713,
+"lon": 6.1134957,
+"address": "Skarbøvikgata 26",
+"rating": 8.6,
+"scale": 10,
+"count": 116,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/fergekaia-skarbvik",
+"categories": [
+"burger",
+"european",
+"La Goffre"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "fergekaia-skarbvik",
+"online": true,
+"short_description": "Fergekaias spennende og smakfulle retter.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6633932478cd9e0d383f4d25",
+"name": "Namaste Indian Restaurant Ålesund",
+"lat": 62.4736301,
+"lon": 6.1570157,
+"address": "Kongens gate 12",
+"rating": 9.0,
+"scale": 10,
+"count": 30,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/namaste-aalesund",
+"categories": [
+"indian",
+"chicken",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "namaste-aalesund",
+"online": false,
+"short_description": "Dine indiske favoritter!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "665725f80bbefb70cbdb2651",
+"name": "Express Pizza Ålesund",
+"lat": 62.4719461,
+"lon": 6.1512438,
+"address": "Apotekergata 8",
+"rating": 8.6,
+"scale": 10,
+"count": 62,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/express-pizza-lesund",
+"categories": [
+"pizza",
+"chicken",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "express-pizza-lesund",
+"online": true,
+"short_description": "Byens beste pizza! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "66618a68534e752ead23e720",
+"name": "Egon Moa",
+"lat": 62.465815,
+"lon": 6.352547,
+"address": "Langelandsvegen 25",
+"rating": 7.6,
+"scale": 10,
+"count": 46,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/egon-moa",
+"categories": [
+"american",
+"burger",
+"grill"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "egon-moa",
+"online": true,
+"short_description": "Her vil de fleste finne noe de liker.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "670395999ca0ee01bce93a4a",
+"name": "Kebab1",
+"lat": 62.4647717,
+"lon": 6.303639,
+"address": "Borgundvegen 731",
+"rating": 7.8,
+"scale": 10,
+"count": 89,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/kebab1-aalesund",
+"categories": [
+"kebab",
+"burger",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "kebab1-aalesund",
+"online": true,
+"short_description": "Skikkelig digg kebab, burger og pizza!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "67a5cab4ecca4b79a68d8643",
+"name": "Big Bite Moa Øst",
+"lat": 62.4660346,
+"lon": 6.3568288,
+"address": "Langelandsveien 51",
+"rating": 8.6,
+"scale": 10,
+"count": 33,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/big-bite-moa",
+"categories": [
+"chicken",
+"salad",
+"sandwich"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "big-bite-moa",
+"online": true,
+"short_description": "Big Bite er mat i farta for folk i farta",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68416d8e33b2cf0a6cf72889",
+"name": "Pizzabakeren Blindheim",
+"lat": 62.4431398,
+"lon": 6.3703569,
+"address": "Blindheimsvegen 10",
+"rating": 9.2,
+"scale": 10,
+"count": 17,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/pizzabakeren-blindheim",
+"categories": [
+"chicken",
+"dessert",
+"ice cream"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-blindheim",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68416e6533b2cf0a6cf7288f",
+"name": "Pizzabakeren Breivika",
+"lat": 62.470448,
+"lon": 6.346636,
+"address": "Lerstadvegen 506 B",
+"rating": 8.6,
+"scale": 10,
+"count": 41,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/pizzabakeren-breivika",
+"categories": [
+"chicken",
+"ice cream",
+"dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-breivika",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6841751058b462765285aa63",
+"name": "Pizzabakeren Gåseid",
+"lat": 62.4654654,
+"lon": 6.2563069,
+"address": "Lerstadvegen 2",
+"rating": 8.4,
+"scale": 10,
+"count": 83,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/pizzabakeren-gseid",
+"categories": [
+"chicken",
+"ice cream",
+"pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "pizzabakeren-gseid",
+"online": true,
+"short_description": "Pizza til folket! 🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68663023c7b53758490ce1fb",
+"name": "T&T Sushi",
+"lat": 62.4713172,
+"lon": 6.1604421,
+"address": "Kiperviktorget 1",
+"rating": 8.0,
+"scale": 10,
+"count": 23,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/tt-sushi",
+"categories": [
+"asian",
+"fried rice",
+"local"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "tt-sushi",
+"online": false,
+"short_description": "Sushi og asiatisk mat!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6866d61a7e0b09c616433f7c",
+"name": "Aroy Take Away",
+"lat": 62.4627272,
+"lon": 6.3641919,
+"address": "Spjelkavikvegen 50",
+"rating": 9.0,
+"scale": 10,
+"count": 51,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/aroy-take-away",
+"categories": [
+"asian",
+"thai",
+"seafood"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "aroy-take-away",
+"online": false,
+"short_description": "Deilig thaimat i Spjelkavika!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68b0f44c9f71a88130c02ac9",
+"name": "Master Mat Food AS",
+"lat": 62.4712428,
+"lon": 6.1664893,
+"address": "Sundgata 1",
+"rating": 8.2,
+"scale": 10,
+"count": 60,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/master-mat-food-as",
+"categories": [
+"burger",
+"chicken",
+"kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "master-mat-food-as",
+"online": true,
+"short_description": "Master mat, leverer god pizza og grill mat, laget på gode rå varer og serveres med kjærlighet!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "68cd502eed39712beff85c94",
+"name": "Indian Masala House",
+"lat": 62.4750822,
+"lon": 6.1566418,
+"address": "Kongens gate 28 A Ålesund",
+"rating": 8.4,
+"scale": 10,
+"count": 17,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/indian-masala-house-house",
+"categories": [
+"indian",
+"chicken",
+"curry"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "indian-masala-house-house",
+"online": true,
+"short_description": "Opplev tidløse øyeblikk på Indian Masala House!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6900b2ba7ade8267eee86fc5",
+"name": "Evergreens Bistro",
+"lat": 62.47124865692368,
+"lon": 6.153980762071285,
+"address": "Rasmus Rønnebergs gate 6",
+"rating": 9.0,
+"scale": 10,
+"count": 53,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/evergreens-bistro",
+"categories": [
+"bowl",
+"healthy",
+"vegetarian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "evergreens-bistro",
+"online": false,
+"short_description": "Høy kvalitet, sunn og fargerik mat.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "699da8c5b8fecfeea4bcf8c9",
+"name": "The Real American Steakhouse",
+"lat": 62.4723701,
+"lon": 6.1518665,
+"address": "Apotekergata 2, 6004 Ålesund",
+"rating": 7.8,
+"scale": 10,
+"count": 10,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/the-real-american-steakhouse",
+"categories": [
+"american",
+"steakhouse",
+"hamburger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "the-real-american-steakhouse",
+"online": false,
+"short_description": "Biff og burger av ypperste kvalitet!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "69bbaeb526698af4598cb998",
+"name": "Cinque Minuti",
+"lat": 62.4737535,
+"lon": 6.1571258,
+"address": "Kongens gate 14",
+"rating": 8.8,
+"scale": 10,
+"count": 80,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/cinque-minuti",
+"categories": [
+"pizza",
+"pasta",
+"italian"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "cinque-minuti",
+"online": false,
+"short_description": "Pizza & pasta levert hjem til deg!🍕",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6a82cc34bb886cc0199cb756",
+"name": "Munchy Ålesund",
+"lat": 62.47197379,
+"lon": 6.15445614,
+"address": "Rasmus Rønnebergs Gate 6",
+"rating": 8.0,
+"scale": 10,
+"count": 100,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/munchy-aalesund",
+"categories": [
+"american",
+"italian",
+"european"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "munchy-aalesund",
+"online": true,
+"short_description": "Ålesunds nye favorittsted.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6ac41a6fe5a47be75b6add3a",
+"name": "Jafs Brokiosken",
+"lat": 62.4709609,
+"lon": 6.1521512,
+"address": "Lorkenestorget",
+"rating": 6.0,
+"scale": 10,
+"count": 11,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/jafs-brokiosken",
+"categories": [
+"burger",
+"kebab",
+"drinks"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "jafs-brokiosken",
+"online": true,
+"short_description": "Fabelaktig Fastfood",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6acf7fcb4a370f0c7a7946db",
+"name": "El Camino Thon Senter Moa",
+"lat": 62.4655488,
+"lon": 6.3533709,
+"address": "Langelandsvegen 35",
+"rating": 7.8,
+"scale": 10,
+"count": 19,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/el-camino-thon-senter-moa-1",
+"categories": [
+"mexican",
+"burrito",
+"tortilla"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "el-camino-thon-senter-moa-1",
+"online": true,
+"short_description": "Inspired by the laid-back taquerias found in California, El Camino dishes up healthy and delicious Mexican food at a fast pace, with a laid back Baja vibe. Customize your burrito, taco or bowl exactly how you like it. Choose meats from only the best local suppliers - Stange and Strøm-Larsen - tender and barbecued to perfection in our Josper charcoal grill. Top up with your choice of fresh hand made salsas, vegetables and toppings. And why are you in love with our tortillas? Because they are made fresh and on site every day. The taste is the proof. What’s better than a fresh pressed tortilla? Nada.\nMeksikansk.",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6ad72d2436698fcf59ce9532",
+"name": "SmoothieXchange Moa",
+"lat": 62.4655488,
+"lon": 6.3533709,
+"address": "Langelandsvegen 35",
+"rating": null,
+"scale": 10,
+"count": 0,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/smoothiexchange-moa",
+"categories": [
+"bowl",
+"breakfast",
+"smoothie"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "smoothiexchange-moa",
+"online": true,
+"short_description": "Næringsrike smoothies laget på bestilling!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6adf3db138aee1a611ca849b",
+"name": "Peppes Pizza Moa",
+"lat": 62.46486402,
+"lon": 6.35212655,
+"address": "Langelandsvegen",
+"rating": 7.0,
+"scale": 10,
+"count": 15,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/peppes-pizza-moa",
+"categories": [
+"pizza",
+"italian",
+"european"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "peppes-pizza-moa",
+"online": true,
+"short_description": "Likt og delt siden 1970!",
+"image": null
+}
+},
+{
+"source": "wolt",
+"source_id": "6afd9d00e8c674f8123bbe82",
+"name": "Crispy Fried Chicken Ålesund",
+"lat": 62.4712428,
+"lon": 6.1664893,
+"address": "Sundgata 1",
+"rating": 8.2,
+"scale": 10,
+"count": 15,
+"hist": null,
+"url": "https://wolt.com/nb/nor/alesund/restaurant/crispy-fried-chicken-alesund",
+"categories": [
+"burger",
+"chicken",
+"fried chicken"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"slug": "crispy-fried-chicken-alesund",
+"online": true,
+"short_description": "Crispy & Delicious!",
+"image": null
+}
+}
+]
+}

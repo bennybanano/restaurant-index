@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Index</title>
+<meta name="claude:search" content="A restaurant ranking app that combines Google, Tripadvisor, Wolt and foodora ratings into one calibrated consensus score per place. Browse a ranked guide list with score badges, filter by type, cuisine, price, area or walking time from a landmark, tune how much each platform and aspect counts, view places on a map, compare them side by side, and read how each platform's ratings are distributed. Like a Metacritic-style aggregator or a statistical restaurant guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="static/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brandrow">
+    <a class="brand" href="#rank" aria-label="Restaurant Index home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" class="plate-o"/><circle cx="16" cy="16" r="9" class="plate-i"/><path d="M12.5 19.5l2.6-7h1.8l2.6 7" class="mk"/><path d="M13.6 16.8h4.8" class="mk"/></svg>
+      <span>Restaurant Index</span>
+    </a>
+    <label class="cityp"><span class="sr">City</span><select id="city"></select></label>
+    <nav class="tabs" id="tabs">
+      <a href="#rank" data-v="rank">Ranking</a>
+      <a href="#map" data-v="map">Map</a>
+      <a href="#compare" data-v="compare">Compare <b id="ccount"></b></a>
+      <a href="#method" data-v="method">Method</a>
+      <a href="#sources" data-v="sources" id="tab-sources" hidden>Sources</a>
+    </nav>
+  </div>
+  <div class="lenses scroll" id="lenses" role="tablist" aria-label="Ranking"></div>
+  <div class="filters">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search name, cuisine, street" autocomplete="off"></label>
+    <div class="chips" id="types" aria-label="Type"></div>
+    <div class="selects">
+      <select id="near" aria-label="Distance"></select>
+      <select id="walk" aria-label="Walking time" hidden>
+        <option value="5">≤ 5 min walk</option><option value="10">≤ 10 min walk</option><option value="15">≤ 15 min walk</option><option value="20">≤ 20 min walk</option><option value="30">≤ 30 min walk</option>
+      </select>
+      <select id="cuisine" aria-label="Cuisine"></select>
+      <select id="price" aria-label="Price">
+        <option value="">Any price</option><option value="1">kr (cheap)</option><option value="2">kr kr</option><option value="3">kr kr kr+</option>
+      </select>
+      <select id="area" aria-label="Area"></select>
+    </div>
+    <button class="tunebtn" id="tunebtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Tune <b id="tunedot" hidden></b></button>
+  </div>
+</header>
+
+<main>
+  <section class="view" id="v-rank">
+    <div class="ranklayout">
+      <div class="listcol">
+        <div class="finding" id="finding"></div>
+        <ol class="list" id="list"></ol>
+        <button class="more" id="more" type="button" hidden>Show more</button>
+      </div>
+      <div class="mapcol"><div class="mapbox" id="minimap"></div><p class="maphint" id="maphint"></p></div>
+    </div>
+  </section>
+  <section class="view" id="v-map" hidden><div class="mapbox big" id="bigmap"></div></section>
+  <section class="view" id="v-compare" hidden><div class="wrap" id="compare"></div></section>
+  <section class="view" id="v-method" hidden><div class="wrap" id="method"></div></section>
+  <section class="view" id="v-sources" hidden><div class="wrap" id="sources"></div></section>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet" id="tune" aria-label="Tune ranking" hidden>
+  <div class="sheethead"><h2>Tune the ranking</h2><button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="sheetbody">
+    <h3>Trust per platform</h3>
+    <p class="hint">How much each source counts. 0 ignores it. Weight already grows with review count and levels off.</p>
+    <div id="pw"></div>
+    <h3>What matters to you</h3>
+    <p class="hint">All at 0 = overall rating. Raising one leans on the signals that measure it (Tripadvisor sub-scores, delivery ratings for food).</p>
+    <div id="qw"></div>
+    <h3>Uncertainty</h3>
+    <div class="seg" id="conf" role="radiogroup" aria-label="Confidence"></div>
+    <p class="hint" id="confhint"></p>
+    <h3>Evidence</h3>
+    <div class="slider"><label for="minrev">Minimum reviews (all platforms)</label><input type="range" id="minrev" min="0" max="300" step="5"><output id="minrevo"></output></div>
+    <label class="check"><input type="checkbox" id="robust"> Down-weight suspicious ratings</label>
+    <label class="check"><input type="checkbox" id="showclosed"> Show permanently closed places</label>
+    <div class="slider off"><label for="recency">Recent reviews count extra</label><input type="range" id="recency" min="0" max="2" step="0.5" disabled><output>Needs 2 monthly refreshes</output></div>
+    <button class="reset" id="reset" type="button">Reset to defaults</button>
+  </div>
+</aside>
+<aside class="sheet right" id="detail" aria-label="Place details" hidden>
+  <div class="sheethead"><h2 id="dname"></h2><button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="sheetbody" id="dbody"></div>
+</aside>
+
+<p class="loading" id="loading">Loading ratings…</p>
+<script src="static/vendor/leaflet/leaflet.js"></script>
+<script src="static/app.js"></script>
+</body>
+</html>

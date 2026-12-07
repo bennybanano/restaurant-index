@@ -1,0 +1,1112 @@
+{
+"source": "foodora",
+"collected": "2026-12-07T15:06:10Z",
+"cost_usd": 0.0,
+"obs": [
+{
+"source": "foodora",
+"source_id": "an1d",
+"name": "Sabrura Sticks & Sushi Moa",
+"lat": 62.4655697,
+"lon": 6.3527647,
+"address": "Langelandsveien 35",
+"rating": 4.3,
+"scale": 5,
+"count": 561,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/an1d/sabrura-sticks-and-sushi-moa",
+"categories": [
+"Vegetar",
+"Asiatisk",
+"Sushi"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/an1d-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "aps2",
+"name": "Bua Yai Thaimat",
+"lat": 62.47192,
+"lon": 6.21947,
+"address": "Kolvikbakken 28",
+"rating": 4.2,
+"scale": 5,
+"count": 51,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/aps2/bua-yai-thaimat",
+"categories": [
+"Kylling",
+"Internasjonal",
+"Ris"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/aps2-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "blnl",
+"name": "Big Bite Moa Øst",
+"lat": 62.4660167,
+"lon": 6.3561764,
+"address": "51 Langelandsvegen",
+"rating": 3.7,
+"scale": 5,
+"count": 33,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/blnl/big-bite-moa-ost",
+"categories": [
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/blnl-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "by1u",
+"name": "Burger King - Moa",
+"lat": 62.4650657,
+"lon": 6.34755696,
+"address": "Langelandsveien 1\nAVD: 5043",
+"rating": 4.1,
+"scale": 5,
+"count": 2137,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/by1u/burger-king-moa",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/by1u-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "c82e",
+"name": "Kebab1",
+"lat": 62.464772,
+"lon": 6.3036406,
+"address": "Borgundvegen 731",
+"rating": 3.8,
+"scale": 5,
+"count": 221,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/c82e/kebab1",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/c82e-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "em4o",
+"name": "Big Bite Kremmergården",
+"lat": 62.4713479,
+"lon": 6.1544343,
+"address": "Rasmus Rønnebergs gate 6",
+"rating": 4.2,
+"scale": 5,
+"count": 386,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/em4o/big-bite-kremmergarden",
+"categories": [
+"Sandwich",
+"Bowls"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/em4o-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "fd6g",
+"name": "El Camino Moa",
+"lat": 62.4654592,
+"lon": 6.3536625,
+"address": "Langelandsvegen 25",
+"rating": 3.3,
+"scale": 5,
+"count": 27,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/fd6g/el-camino-moa",
+"categories": [
+"Meksikansk",
+"Burrito",
+"Bowls"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "El Camino",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/fd6g-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "fnsc",
+"name": "Gyros House Ålesund",
+"lat": 62.471218,
+"lon": 6.1596948,
+"address": "Kiperviktorget",
+"rating": 4.3,
+"scale": 5,
+"count": 94,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/fnsc/gyros-house-alesund-fnsc",
+"categories": [
+"Kylling",
+"Gresk",
+"Gyros",
+"Europeisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/fnsc-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "fz6o",
+"name": "Fergekaia Skarbøvik",
+"lat": 62.4667713,
+"lon": 6.1134957,
+"address": "Skarbøvikgata 26",
+"rating": 4.4,
+"scale": 5,
+"count": 337,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/fz6o/fergekaia-skarbovik",
+"categories": [
+"Burger",
+"Amerikansk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Fergekaia",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/fz6o-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "gzwn",
+"name": "Red & Hot",
+"lat": 62.4609533,
+"lon": 6.2669375,
+"address": "Hatlaskaret 1",
+"rating": 4.3,
+"scale": 5,
+"count": 542,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/gzwn/red-and-hot",
+"categories": [
+"Asiatisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/gzwn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "i9mk",
+"name": "Egon Ålesund",
+"lat": 62.4727896,
+"lon": 6.1583684,
+"address": "Løvenvoldgata 8",
+"rating": 3.7,
+"scale": 5,
+"count": 706,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/i9mk/egon-alesund",
+"categories": [
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Egon",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/i9mk-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "iied",
+"name": "Jafs Brokiosken",
+"lat": 62.4709413,
+"lon": 6.1523156,
+"address": "Lorkenestorget",
+"rating": 4.0,
+"scale": 5,
+"count": 38,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/iied/jafs-brokiosken-iied",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/iied-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "j0a2",
+"name": "Piano Pizza",
+"lat": 62.4714543,
+"lon": 6.1531554,
+"address": "Notenesgata 3",
+"rating": 4.4,
+"scale": 5,
+"count": 34,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/j0a2/piano-pizza-j0a2",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Dessert",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/j0a2-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "kboa",
+"name": "Peppes Pizza Moa",
+"lat": 62.4666358,
+"lon": 6.3499119,
+"address": "Moavegen 1",
+"rating": 4.1,
+"scale": 5,
+"count": 22,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/kboa/peppes-pizza-moa",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Peppes Pizza",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/kboa-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "l3f9",
+"name": "SOI ONE Ålesund",
+"lat": 62.470849,
+"lon": 6.1531343,
+"address": "Rasmus Rønnebergs gate 4",
+"rating": 4.3,
+"scale": 5,
+"count": 461,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/l3f9/soi-one-alesund",
+"categories": [
+"Asiatisk",
+"Thai"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/l3f9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "lemp",
+"name": "Rasoi Ålesund Restaurant",
+"lat": 62.4699084,
+"lon": 6.168321,
+"address": "Rådstugata 3b",
+"rating": 4.8,
+"scale": 5,
+"count": 355,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/lemp/rasoi-alesund-restaurant",
+"categories": [
+"Indisk",
+"Kylling",
+"Asiatisk",
+"Salat",
+"Internasjonal"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/lemp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ls67",
+"name": "Pizzabakeren Breivika",
+"lat": 62.4704338,
+"lon": 6.3464501,
+"address": "Lerstadvegen 506 B",
+"rating": 3.9,
+"scale": 5,
+"count": 259,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ls67/pizzabakeren-breivika",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/ls67-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mktd",
+"name": "Krua Thai",
+"lat": 62.47146708,
+"lon": 6.16035447,
+"address": "6003 Ålesund (Kiperviktorget)",
+"rating": 4.5,
+"scale": 5,
+"count": 46,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mktd/krua-thai-mktd",
+"categories": [
+"Kylling",
+"Asiatisk",
+"Thai",
+"Ris"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Krua Thai (Terminert profil)",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mktd-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mrg1",
+"name": "Espresso House Ålesund",
+"lat": 62.4654855,
+"lon": 6.353095,
+"address": "Langelandsveien 25",
+"rating": 4.3,
+"scale": 5,
+"count": 351,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mrg1/espresso-house-alesund",
+"categories": [
+"Drikker",
+"Sandwich",
+"Kaffe"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Espresso House",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mrg1-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "muzt",
+"name": "Jordbærpikene Moa",
+"lat": 62.4658704,
+"lon": 6.35358535,
+"address": "Langelandsveien 25",
+"rating": 4.3,
+"scale": 5,
+"count": 258,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/muzt/jordbaerpikene-moa",
+"categories": [
+"Sandwich",
+"Burger",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Jordbærpikene",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/muzt-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ncfz",
+"name": "Aroy Take Away",
+"lat": 62.4624372,
+"lon": 6.3626154,
+"address": "Spjelkavikvegen 50",
+"rating": 4.6,
+"scale": 5,
+"count": 149,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ncfz/aroy-take-away",
+"categories": [
+"Asiatisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ncfz-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "nsri",
+"name": "Crispy Fried Chicken Ålesund",
+"lat": 62.4712428,
+"lon": 6.1664893,
+"address": "Sundgata 1",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/nsri/crispy-fried-chicken-alesund",
+"categories": [
+"Kylling",
+"Burger",
+"Fritert Kylling",
+"Amerikansk"
+],
+"price": 0,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Crispy Fried Chicken - Sola",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/nsri-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "nvbx",
+"name": "Molo Brew",
+"lat": 62.4696337,
+"lon": 6.1531856,
+"address": "Keiser Wilhelms gate 2B 6003",
+"rating": 4.3,
+"scale": 5,
+"count": 478,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/nvbx/molo-brew",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/nvbx-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "o1t9",
+"name": "Moa Lets Eat",
+"lat": 62.46680985,
+"lon": 6.3489621,
+"address": "Moaveien 1",
+"rating": 4.2,
+"scale": 5,
+"count": 123,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/o1t9/moa-lets-eat",
+"categories": [
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/o1t9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ojnj",
+"name": "Let's Eat Deli",
+"lat": 62.4713582,
+"lon": 6.1594559,
+"address": "Keiser Wilhelmsgate 32",
+"rating": 4.6,
+"scale": 5,
+"count": 285,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ojnj/lets-eat-deli",
+"categories": [
+"Pasta",
+"Sandwich",
+"Dessert"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Let's Eat Deli",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ojnj-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "otig",
+"name": "Egon Moa",
+"lat": 62.4650818,
+"lon": 6.35152,
+"address": "Langelandsvegen 25",
+"rating": 3.9,
+"scale": 5,
+"count": 199,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/otig/egon-moa",
+"categories": [
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Egon",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/otig-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "p5pd",
+"name": "Koiwa Sushi",
+"lat": 62.4411215,
+"lon": 6.3730795,
+"address": "Blindheimshaugen 9",
+"rating": 4.5,
+"scale": 5,
+"count": 181,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/p5pd/koiwa-sushi",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/p5pd-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "p9n9",
+"name": "Sabry Sushi",
+"lat": 62.4725181,
+"lon": 6.1657653,
+"address": "Parkgata 22",
+"rating": 4.2,
+"scale": 5,
+"count": 23,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/p9n9/sabry-sushi",
+"categories": [
+"Vegetar",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/p9n9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "pams",
+"name": "Indian Masala House",
+"lat": 62.4750822,
+"lon": 6.1566418,
+"address": "Kongens gate 28 A",
+"rating": 4.5,
+"scale": 5,
+"count": 34,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/pams/indian-masala-house",
+"categories": [
+"Indisk",
+"Dessert",
+"Asiatisk",
+"Salat",
+"Ris"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/pams-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "qg8i",
+"name": "Express Pizzaria & Grill Take-Away & Levering",
+"lat": 62.4719443,
+"lon": 6.1512661,
+"address": "Apotekergata 8",
+"rating": 4.2,
+"scale": 5,
+"count": 140,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/qg8i/express-pizzaria-and-grill-take-away-and-levering",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Express Pizzaria & Grill",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/qg8i-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "qsb8",
+"name": "MaruCha Moa",
+"lat": 62.4664412,
+"lon": 6.3503332,
+"address": "Moavegen 1",
+"rating": 4.3,
+"scale": 5,
+"count": 39,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/qsb8/marucha-moa",
+"categories": [
+"Drikker",
+"Asiatisk",
+"Thai"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "MaruCha Moa",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/qsb8-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "r3ee",
+"name": "Munchy Ålesund",
+"lat": 62.4716762,
+"lon": 6.1550287,
+"address": "Rasmus Rønnebergs gate 6",
+"rating": 4.2,
+"scale": 5,
+"count": 120,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/r3ee/munchy-alesund",
+"categories": [
+"Pizza",
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/r3ee-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ro0i",
+"name": "Master Mat Food - Sentrum",
+"lat": 62.4712372,
+"lon": 6.1664825,
+"address": "Sundgata 1",
+"rating": 4.4,
+"scale": 5,
+"count": 28,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ro0i/master-mat-food-sentrum-ro0i",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Kebab",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Master Mat Food",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/ro0i-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ro42",
+"name": "Big Bite Stormoa",
+"lat": 62.465174,
+"lon": 6.3517326,
+"address": "Moaveien 1",
+"rating": 4.2,
+"scale": 5,
+"count": 64,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ro42/big-bite-stormoa",
+"categories": [
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ro42-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "t1i8",
+"name": "Smoothie Xchange Moa",
+"lat": 62.4669845,
+"lon": 6.3500435,
+"address": "Langelandsvegen 35",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/t1i8/smoothie-xchange-moa",
+"categories": [
+"Drikker",
+"Milkshake",
+"Bowls"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "SmoothieXchange",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/t1i8-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "u87h",
+"name": "Thai Thai Ålesund",
+"lat": 62.4660792,
+"lon": 6.3498102,
+"address": "Moavegen 1",
+"rating": 4.4,
+"scale": 5,
+"count": 38,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/u87h/thai-thai-alesund",
+"categories": [
+"Stekt Ris",
+"Asiatisk",
+"Thai",
+"Ris"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Thai Thai",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/u87h-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "vblp",
+"name": "Burger King - Ålesund Storsenter",
+"lat": 62.4719449,
+"lon": 6.1592475,
+"address": "Kipervikgata 5\nAVD: 5049",
+"rating": 3.8,
+"scale": 5,
+"count": 3390,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/vblp/burger-king-alesund-storsenter",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/vblp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "vp1h",
+"name": "TajMahal Tandori Restaurant",
+"lat": 62.4753755,
+"lon": 6.1564904,
+"address": "Kongens gate 32",
+"rating": 4.5,
+"scale": 5,
+"count": 81,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/vp1h/tajmahal-tandori-restaurant",
+"categories": [
+"Indisk",
+"Kylling",
+"Vegetar",
+"Asiatisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/vp1h-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "w49h",
+"name": "Namaste Ålesund",
+"lat": 62.4736212,
+"lon": 6.1570113,
+"address": "kongens gate 12",
+"rating": 4.4,
+"scale": 5,
+"count": 70,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/w49h/namaste-alesund",
+"categories": [
+"Indisk",
+"Kylling",
+"Asiatisk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Namaste",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/w49h-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "xmoj",
+"name": "Steinovnen Bar og Pizzeria",
+"lat": 62.471971,
+"lon": 6.1659398,
+"address": "Gjerdegata  4",
+"rating": 4.0,
+"scale": 5,
+"count": 47,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/xmoj/steinovnen-bar-og-pizzeria",
+"categories": [
+"Italiensk",
+"Meksikansk",
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/xmoj-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zari",
+"name": "Potetvogna",
+"lat": 62.47132843,
+"lon": 6.16005681,
+"address": "Keiser Wilhelms gate 32B",
+"rating": 4.0,
+"scale": 5,
+"count": 6,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zari/potetvogna",
+"categories": [
+"Kylling",
+"Drikker",
+"Internasjonal"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/zari-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zfsn",
+"name": "Pizzabakeren Gåseid",
+"lat": 62.4654739,
+"lon": 6.2561855,
+"address": "Lerstadvegen 2",
+"rating": 3.8,
+"scale": 5,
+"count": 181,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zfsn/pizzabakeren-gaseid",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/zfsn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zkru",
+"name": "Fergekaia Pluto",
+"lat": 62.4727145,
+"lon": 6.2309722,
+"address": "Fogd Greves veg 3",
+"rating": 4.5,
+"scale": 5,
+"count": 387,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zkru/fergekaia-pluto",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Fergekaia",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/zkru-listing.jpg",
+"with_comment": 0
+}
+}
+]
+}

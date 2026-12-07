@@ -1,0 +1,4785 @@
+{
+"source": "foodora",
+"collected": "2026-12-07T15:21:55Z",
+"cost_usd": 0.0,
+"obs": [
+{
+"source": "foodora",
+"source_id": "a6hp",
+"name": "Ruccola Restaurant",
+"lat": 63.4130939,
+"lon": 10.3766779,
+"address": "Dickaunsvingen 1",
+"rating": 4.0,
+"scale": 5,
+"count": 78,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/a6hp/ruccola-restaurant-a6hp",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/a6hp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "aasv",
+"name": "PizzaPizza Jakobsli",
+"lat": 63.4284718,
+"lon": 10.4955301,
+"address": "Jakobslivegen 1 B",
+"rating": 4.4,
+"scale": 5,
+"count": 189,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/aasv/pizzapizza-jakobsli",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/aasv-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ab3m",
+"name": "Lilleby Pub & Restaurant",
+"lat": 63.4422222,
+"lon": 10.4365072,
+"address": "Ladeveien 9",
+"rating": 4.9,
+"scale": 5,
+"count": 20,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ab3m/lilleby-pub-and-restaurant-ab3m",
+"categories": [
+"Kylling",
+"Drikker",
+"Asiatisk",
+"Thai",
+"Ris"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ab3m-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "acrf",
+"name": "Crispy Fried Chicken Solsiden",
+"lat": 63.434216,
+"lon": 10.4132863,
+"address": "Tmv-Kaia 1",
+"rating": 4.2,
+"scale": 5,
+"count": 112,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/acrf/crispy-fried-chicken-solsiden",
+"categories": [
+"Kylling",
+"Drikker",
+"Burger",
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/acrf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "afn4",
+"name": "Petter's Pizza Møllenberg",
+"lat": 63.4318974,
+"lon": 10.4127025,
+"address": "Nedre Møllenberg gate 45",
+"rating": 4.3,
+"scale": 5,
+"count": 65,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/afn4/petters-pizza-mollenberg",
+"categories": [
+"Italiensk",
+"Pizza",
+"Internasjonal"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Petters Pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/afn4-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ar79",
+"name": "Jordbærpikene City Syd",
+"lat": 63.36167597,
+"lon": 10.3779169,
+"address": "Østre rosten 28",
+"rating": 4.2,
+"scale": 5,
+"count": 334,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ar79/jordbaerpikene-city-syd",
+"categories": [
+"Sandwich",
+"Burger",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Jordbærpikene",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ar79-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "atqb",
+"name": "BABA",
+"lat": 63.4336772,
+"lon": 10.3969927,
+"address": "Olav Tryggvasons gt. 28",
+"rating": 4.5,
+"scale": 5,
+"count": 302,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/atqb/baba",
+"categories": [
+"Drikker",
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/atqb-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "b78s",
+"name": "Barbecuez Restaurant",
+"lat": 63.4340425,
+"lon": 10.3983192,
+"address": "Carl Johans gate 8",
+"rating": 4.3,
+"scale": 5,
+"count": 154,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/b78s/barbecuez-restaurant",
+"categories": [
+"Pizza",
+"Burger",
+"Salat",
+"Internasjonal"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Barbecuez",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/b78s-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "bj45",
+"name": "SweetGate",
+"lat": 63.4324069,
+"lon": 10.3953149,
+"address": "Jomfrugata 6",
+"rating": 3.7,
+"scale": 5,
+"count": 183,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/bj45/sweetgate",
+"categories": [
+"Dessert",
+"Kakor"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/bj45-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "c1po",
+"name": "Stjernegrillen",
+"lat": 63.35312049,
+"lon": 10.35527744,
+"address": "Søbstadvegen 12",
+"rating": 4.4,
+"scale": 5,
+"count": 3543,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/c1po/stjernegrillen",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Stjernegrillen",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/c1po-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "cbw2",
+"name": "PizzaPizza Lade",
+"lat": 63.4421611,
+"lon": 10.452761,
+"address": "Haakon VIIs gt. 15",
+"rating": 4.4,
+"scale": 5,
+"count": 113,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/cbw2/pizzapizza-lade-cbw2",
+"categories": [
+"Kylling",
+"Pizza",
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/cbw2-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "chct",
+"name": "McDonald's Tiller",
+"lat": 63.35942442,
+"lon": 10.37819183,
+"address": "Ivar Lykkes veg 2",
+"rating": 3.6,
+"scale": 5,
+"count": 4690,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/chct/mcdonalds-tiller",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "McDonald's",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/chct-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "csjm",
+"name": "Namaste Norge Trondheim",
+"lat": 63.4338275,
+"lon": 10.4011249,
+"address": "Brattørgata 5,",
+"rating": 4.5,
+"scale": 5,
+"count": 686,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/csjm/namaste-norge-trondheim",
+"categories": [
+"Indisk",
+"Vegetar",
+"Asiatisk",
+"Vegansk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Namaste Norge",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/csjm-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "cti6",
+"name": "Lille Szechuan Take-Away Byåsen",
+"lat": 63.39835342,
+"lon": 10.35819364,
+"address": "Bøckmans veg 113",
+"rating": 4.0,
+"scale": 5,
+"count": 380,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/cti6/lille-szechuan-take-away-byasen",
+"categories": [
+"Kinesisk",
+"Asiatisk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/cti6-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ctrk",
+"name": "Los Tacos Trondheim",
+"lat": 63.4334992,
+"lon": 10.4014047,
+"address": "Olav Tryggvasons gate 8-10",
+"rating": 3.8,
+"scale": 5,
+"count": 672,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ctrk/los-tacos-trondheim",
+"categories": [
+"Meksikansk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Los Tacos",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ctrk-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ctto",
+"name": "Istanbul Döner Chef",
+"lat": 63.43320525,
+"lon": 10.40137486,
+"address": "Olav Trygvasons gate 5",
+"rating": 4.1,
+"scale": 5,
+"count": 1396,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ctto/istanbul-doner-chef",
+"categories": [
+"Midtøsten",
+"Vegetar",
+"Kebab",
+"Tyrkisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ctto-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "cyms",
+"name": "Domino's Pizza Moholt",
+"lat": 63.4105057,
+"lon": 10.4363583,
+"address": "Jonsvannsveien 142",
+"rating": 3.9,
+"scale": 5,
+"count": 607,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/cyms/dominos-pizza-moholt",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Domino's",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/cyms-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "d3pn",
+"name": "Burger King - Olav Tryggvasonsgate",
+"lat": 63.4331758,
+"lon": 10.400588,
+"address": "Olav Trygvassons gate 13\nAVD:5004",
+"rating": 3.6,
+"scale": 5,
+"count": 1384,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/d3pn/burger-king-olav-tryggvasonsgate",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/d3pn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "d7wi",
+"name": "McDonald's Nidarvoll",
+"lat": 63.4010201,
+"lon": 10.4035552,
+"address": "Baard Iversens veg 2A",
+"rating": 3.7,
+"scale": 5,
+"count": 4879,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/d7wi/mcdonalds-nidarvoll",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "McDonald's",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/d7wi-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "do3w",
+"name": "Super Hero Pizza",
+"lat": 63.4331,
+"lon": 10.39614,
+"address": "Olav Tryggvasons Gate 33",
+"rating": 4.3,
+"scale": 5,
+"count": 1287,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/do3w/super-hero-pizza",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/do3w-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "dvam",
+"name": "Everest Sushi & Fusion",
+"lat": 63.43102,
+"lon": 10.39768,
+"address": "Nordre gate 4",
+"rating": 4.3,
+"scale": 5,
+"count": 99,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/dvam/everest-sushi-and-fusion",
+"categories": [
+"Japansk",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/dvam-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "dvia",
+"name": "Jordbærpikene Sirkus Leangen",
+"lat": 63.4355254,
+"lon": 10.4568924,
+"address": "Falkenborgvegen 9",
+"rating": 4.2,
+"scale": 5,
+"count": 277,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/dvia/jordbaerpikene-sirkus-leangen",
+"categories": [
+"Sandwich",
+"Burger",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Jordbærpikene",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/dvia-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "dy7z",
+"name": "Pizzabakeren Moholt",
+"lat": 63.4127265,
+"lon": 10.4306131,
+"address": "Bregnevegen 65",
+"rating": 3.9,
+"scale": 5,
+"count": 213,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/dy7z/pizzabakeren-moholt",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/dy7z-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ebzs",
+"name": "Trønderburger",
+"lat": 63.4334209,
+"lon": 10.39779058,
+"address": "Olav Tryggvasons gate 22",
+"rating": 4.3,
+"scale": 5,
+"count": 2796,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ebzs/tronderburger",
+"categories": [
+"Vegetar",
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Trønderburger",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ebzs-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ecb6",
+"name": "Sabrura Skovgård",
+"lat": 63.427842,
+"lon": 10.4941657,
+"address": "Jakobslivegen 1B",
+"rating": 4.3,
+"scale": 5,
+"count": 284,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ecb6/sabrura-skovgard",
+"categories": [
+"Burger",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ecb6-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ecv1",
+"name": "Pizzabakeren Ranheim",
+"lat": 63.4340511,
+"lon": 10.5031835,
+"address": "Skonnertvegen 8",
+"rating": 3.7,
+"scale": 5,
+"count": 125,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ecv1/pizzabakeren-ranheim-ecv1",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/ecv1-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "eifo",
+"name": "Crispy Fried Chicken Trondheim Øst",
+"lat": 63.4281374,
+"lon": 10.49696,
+"address": "Jakobslivegen 2",
+"rating": 4.1,
+"scale": 5,
+"count": 1456,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/eifo/crispy-fried-chicken-trondheim-ost",
+"categories": [
+"Kylling",
+"Burger",
+"Fritert Kylling",
+"Amerikansk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/eifo-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "emfw",
+"name": "Sumo Torget",
+"lat": 63.4307736,
+"lon": 10.3930678,
+"address": "Kongens gate 22",
+"rating": 4.0,
+"scale": 5,
+"count": 819,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/emfw/sumo-torget",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sumo",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/emfw-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ewwt",
+"name": "Pizzaro",
+"lat": 63.435454,
+"lon": 10.417738,
+"address": "Gamle Kongevei 2",
+"rating": 4.4,
+"scale": 5,
+"count": 519,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ewwt/pizzaro",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Kebab",
+"Tyrkisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzaro",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ewwt-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "f90g",
+"name": "Mama Mia Restaurant",
+"lat": 63.3875887,
+"lon": 10.3304198,
+"address": "Stavset center, Enromvegen 2",
+"rating": 4.3,
+"scale": 5,
+"count": 595,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/f90g/mama-mia-restaurant",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/f90g-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "f9c1",
+"name": "Curry In a Hurry",
+"lat": 63.3976995,
+"lon": 10.3956679,
+"address": "Sluppenvegen 11",
+"rating": 3.9,
+"scale": 5,
+"count": 61,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/f9c1/curry-in-a-hurry",
+"categories": [
+"Indisk",
+"Asiatisk",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/f9c1-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "g06d",
+"name": "Puffi - Lager 11",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": "Sluppenvegen 11",
+"rating": 5.0,
+"scale": 5,
+"count": 1,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/g06d/puffi-lager-11",
+"categories": [
+"Drikker",
+"Dessert",
+"Kaffe"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/g06d-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "g48b",
+"name": "Kinakjøkken",
+"lat": 63.39772,
+"lon": 10.39652,
+"address": "Sluppenvegen 11",
+"rating": 4.2,
+"scale": 5,
+"count": 32,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/g48b/kinakjokken",
+"categories": [
+"Kylling",
+"Asiatisk",
+"Sushi"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/g48b-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "g4m9",
+"name": "Jordbærpikene Lade",
+"lat": 63.443848,
+"lon": 10.4466916,
+"address": "Håkon VII`s gate 9",
+"rating": 4.1,
+"scale": 5,
+"count": 136,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/g4m9/jordbaerpikene-lade",
+"categories": [
+"Sandwich",
+"Burger",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Jordbærpikene",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/g4m9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "g6bp",
+"name": "Mat Fra Midtøsten Lager 11",
+"lat": 63.39767788,
+"lon": 10.3963009,
+"address": "Sluppenvegen 11",
+"rating": 4.4,
+"scale": 5,
+"count": 173,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/g6bp/mat-fra-midtosten-lager-11",
+"categories": [
+"Midtøsten"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Mat fra Midtøsten Lager 11",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/g6bp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "g8i1",
+"name": "Domino's Pizza Lerkendal",
+"lat": 63.4123228,
+"lon": 10.4026998,
+"address": "Klæbuveien 125",
+"rating": 3.9,
+"scale": 5,
+"count": 645,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/g8i1/dominos-pizza-lerkendal",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Domino's",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/g8i1-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "gfy7",
+"name": "RAS Restaurant Bakklandet Sentrum",
+"lat": 63.4311886,
+"lon": 10.4064992,
+"address": "Nedre Bakklandet 56C",
+"rating": 3.3,
+"scale": 5,
+"count": 126,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/gfy7/ras-restaurant-bakklandet-sentrum",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Bakklandet Pizza & Grill",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/gfy7-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "gp0y",
+"name": "Bangkok Cafe",
+"lat": 63.43184532,
+"lon": 10.39048609,
+"address": "Dronningens Gate 23",
+"rating": 4.4,
+"scale": 5,
+"count": 303,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/gp0y/bangkok-cafe",
+"categories": [
+"Kylling",
+"Asiatisk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/gp0y-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "guwn",
+"name": "Big Bite City Lade",
+"lat": 63.4431168,
+"lon": 10.4443673,
+"address": "Haakon VII gt 9",
+"rating": 3.8,
+"scale": 5,
+"count": 235,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/guwn/big-bite-city-lade",
+"categories": [
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/guwn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "gzf0",
+"name": "McDonald's Solsiden",
+"lat": 63.4347825,
+"lon": 10.4143115,
+"address": "beddingen 3",
+"rating": 3.4,
+"scale": 5,
+"count": 1697,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/gzf0/mcdonalds-solsiden",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "McDonald's",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/gzf0-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "h8dd",
+"name": "Don Manzo",
+"lat": 63.4338031,
+"lon": 10.4038506,
+"address": "Kjøpmannsgata 48",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/h8dd/don-manzo",
+"categories": [
+"Italiensk",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/h8dd-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "hil9",
+"name": "NaaN-Stop Tikka - Olavstorget",
+"lat": 63.4336888,
+"lon": 10.4036498,
+"address": "Kjøpmannsgata 46",
+"rating": 4.1,
+"scale": 5,
+"count": 154,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/hil9/naan-stop-tikka-olavstorget",
+"categories": [
+"Indisk",
+"Asiatisk",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/hil9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "hmmf",
+"name": "Boba Cha City Lade",
+"lat": 63.44301,
+"lon": 10.44733,
+"address": "Haakon VIIs gate 9",
+"rating": 4.2,
+"scale": 5,
+"count": 130,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/hmmf/boba-cha-city-lade",
+"categories": [
+"Asiatisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Boba Cha",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/hmmf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ho1k",
+"name": "Jordbærpikene Byhaven",
+"lat": 63.4336421,
+"lon": 10.3960301,
+"address": "Olav Tryggvasons Gate 28",
+"rating": 4.4,
+"scale": 5,
+"count": 84,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ho1k/jordbaerpikene-byhaven",
+"categories": [
+"Sandwich",
+"Burger",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Jordbærpikene",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ho1k-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "hp4q",
+"name": "Crispy Fried Chicken Trondheim Sør",
+"lat": 63.4022361,
+"lon": 10.3571387,
+"address": "184 Byåsveien",
+"rating": 4.2,
+"scale": 5,
+"count": 157,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/hp4q/crispy-fried-chicken-trondheim-sor",
+"categories": [
+"Kylling"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/hp4q-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "i5s8",
+"name": "Ace Asia Sushi & Nudler",
+"lat": 63.4292983,
+"lon": 10.3647896,
+"address": "Hanskemakerbakken 7",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/i5s8/ace-asia-sushi-and-nudler-i5s8",
+"categories": [
+"Vegetar",
+"Pad Thai",
+"Asiatisk",
+"Thai",
+"Sushi"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Ace Asia",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/i5s8-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "iees",
+"name": "Snurr Nyhavna",
+"lat": 63.4442061,
+"lon": 10.4323648,
+"address": "Ladebekken 24D",
+"rating": 4.0,
+"scale": 5,
+"count": 88,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/iees/snurr-nyhavna",
+"categories": [
+"Pasta",
+"Europeisk",
+"Bakeri",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Snurr Nyhavna",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/iees-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ijyz",
+"name": "Snurr Sommergården",
+"lat": 63.4306639,
+"lon": 10.3960618,
+"address": "Snurr Sommergården, Kongens gate 14B, 7013 Trondheim, Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 26,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ijyz/snurr-sommergarden",
+"categories": [
+"Drikker",
+"Sandwich",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Snurr Nyhavna",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ijyz-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "im1f",
+"name": "Naboen Pizza & Grill Sentrum",
+"lat": 63.3618965,
+"lon": 10.3899822,
+"address": "Torvmyra 2",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/im1f/naboen-pizza-and-grill-sentrum",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/im1f-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "imwl",
+"name": "Héctor Food & Fiesta",
+"lat": 63.43502693,
+"lon": 10.41078572,
+"address": "Tmv-Kaia 25",
+"rating": 4.3,
+"scale": 5,
+"count": 877,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/imwl/hector-food-and-fiesta",
+"categories": [
+"Meksikansk",
+"Tacos"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/imwl-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "iqu1",
+"name": "Sabrura Byåsen",
+"lat": 63.3984447,
+"lon": 10.3583653,
+"address": "Bøckmans veg 113",
+"rating": 4.3,
+"scale": 5,
+"count": 386,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/iqu1/sabrura-byasen",
+"categories": [
+"Burger",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/iqu1-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ivuh",
+"name": "Ruccola Pasta",
+"lat": 63.4128644,
+"lon": 10.3766526,
+"address": "Dickaunsvingen 1",
+"rating": 3.6,
+"scale": 5,
+"count": 38,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ivuh/ruccola-pasta",
+"categories": [
+"Italiensk",
+"Kylling",
+"Pasta"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ivuh-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "j19q",
+"name": "Mr Chuong",
+"lat": 63.43076936,
+"lon": 10.41447783,
+"address": "Nonnegata 24",
+"rating": 4.3,
+"scale": 5,
+"count": 456,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/j19q/mr-chuong",
+"categories": [
+"Kinesisk",
+"Asiatisk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/j19q-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "j3qe",
+"name": "Ace Asia Thaimat",
+"lat": 63.4295623,
+"lon": 10.3642154,
+"address": "Hanskemakerbakken 7",
+"rating": 3.9,
+"scale": 5,
+"count": 1025,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/j3qe/ace-asia-thaimat",
+"categories": [
+"Vegetar",
+"Asiatisk",
+"Thai"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Ace Asia",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/j3qe-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "jwlq",
+"name": "Arepas Tequeños & Mer",
+"lat": 63.4322289,
+"lon": 10.3924374,
+"address": "Prinsens Gate 51",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/jwlq/arepas-tequenos-and-mer",
+"categories": [
+"Drikker",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Churros Tequeños & Mer",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/jwlq-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "kdhd",
+"name": "Pizzabakeren Byåsen",
+"lat": 63.3976683,
+"lon": 10.35982,
+"address": "Selsbakkvegen 2c",
+"rating": 4.1,
+"scale": 5,
+"count": 232,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/kdhd/pizzabakeren-byasen",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/kdhd-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "knkx",
+"name": "La Border avd. Lager11",
+"lat": 63.3975695,
+"lon": 10.3963603,
+"address": "sluppenvegen 11",
+"rating": 4.1,
+"scale": 5,
+"count": 42,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/knkx/la-border-avd-lager11",
+"categories": [
+"Meksikansk",
+"Dessert",
+"Burrito"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "La Border",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/knkx-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "knvu",
+"name": "Estera",
+"lat": 63.3663797,
+"lon": 10.3485584,
+"address": "Reier Søbstads veg 18",
+"rating": 4.1,
+"scale": 5,
+"count": 70,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/knvu/estera",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/knvu-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "kyqb",
+"name": "Khawgeng Thai Tiller",
+"lat": 63.3567524,
+"lon": 10.3735943,
+"address": "5 Ivar Lykkes veg",
+"rating": 4.5,
+"scale": 5,
+"count": 38,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/kyqb/khawgeng-thai-tiller",
+"categories": [
+"Asiatisk",
+"Ris"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Khawgeng Thai ",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/kyqb-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "kyu4",
+"name": "Napolitana Restaurant",
+"lat": 63.4395669,
+"lon": 10.6003709,
+"address": "Malvikvegen 88",
+"rating": 4.4,
+"scale": 5,
+"count": 242,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/kyu4/napolitana-restaurant-kyu4",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/kyu4-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "l3ni",
+"name": "Pizzabakeren Heimdal",
+"lat": 63.3508312,
+"lon": 10.3545292,
+"address": "Anne Ekrens veg 13",
+"rating": 3.6,
+"scale": 5,
+"count": 52,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/l3ni/pizzabakeren-heimdal",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/l3ni-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "l3nu",
+"name": "Espresso House Trondheim Torg",
+"lat": 63.43038,
+"lon": 10.3933,
+"address": "Kongens gate 11",
+"rating": 4.3,
+"scale": 5,
+"count": 431,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/l3nu/espresso-house-trondheim-torg",
+"categories": [
+"Drikker",
+"Sandwich",
+"Kaffe"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Espresso House",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/l3nu-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "l5iw",
+"name": "Filo Café & Restaurant",
+"lat": 63.41128,
+"lon": 10.43241,
+"address": "Moholt allmenning",
+"rating": 4.9,
+"scale": 5,
+"count": 110,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/l5iw/filo-cafe-and-restaurant",
+"categories": [
+"Gresk",
+"Gyros",
+"Dessert",
+"Bowls",
+"Europeisk",
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/l5iw-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "l8r7",
+"name": "Digg Nordre Gate",
+"lat": 63.4330293,
+"lon": 10.3977111,
+"address": "Nordre Gate 15",
+"rating": 4.1,
+"scale": 5,
+"count": 1422,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/l8r7/digg-nordre-gate",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Digg",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/l8r7-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ld7l",
+"name": "Sushime Solsiden",
+"lat": 63.4346313,
+"lon": 10.41421874,
+"address": "Beddingen 1",
+"rating": 4.6,
+"scale": 5,
+"count": 911,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ld7l/sushime-solsiden",
+"categories": [
+"Asiatisk",
+"Sushi",
+"Salat"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sushime",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ld7l-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "losl",
+"name": "Bakgården Bar & Spiseri",
+"lat": 63.4328183,
+"lon": 10.4031249,
+"address": "Kjøpmannsgata 40",
+"rating": 4.2,
+"scale": 5,
+"count": 411,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/losl/bakgarden-bar-and-spiseri",
+"categories": [
+"Drikker",
+"Vegansk",
+"Tapas"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/losl-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "lv0d",
+"name": "Krem Mat & Kaffehus",
+"lat": 63.4357634,
+"lon": 10.4571473,
+"address": "Falkenborgveien 1",
+"rating": 4.0,
+"scale": 5,
+"count": 209,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/lv0d/krem-mat-and-kaffehus",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/lv0d-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "lvp0",
+"name": "Wood Pizza City Lade",
+"lat": 63.4436885,
+"lon": 10.446518,
+"address": "Haakon VII`S gate 9",
+"rating": 3.8,
+"scale": 5,
+"count": 55,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/lvp0/wood-pizza-city-lade",
+"categories": [
+"Italiensk",
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Wood Pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/lvp0-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "lzzi",
+"name": "Barbecuez",
+"lat": 63.4333464,
+"lon": 10.4109657,
+"address": "Innherredsveien 14,",
+"rating": 4.0,
+"scale": 5,
+"count": 773,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/lzzi/barbecuez",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Barbecuez",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/lzzi-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "m0n5",
+"name": "Teaology Trondheim Torg",
+"lat": 63.4303364,
+"lon": 10.3935757,
+"address": "Kongens gate 9",
+"rating": 4.6,
+"scale": 5,
+"count": 210,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/m0n5/teaology-trondheim-torg",
+"categories": [
+"Drikker",
+"Boble Te",
+"Asiatisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "TeaOlogy",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/m0n5-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "m1pi",
+"name": "ØX Solsiden",
+"lat": 63.4337165,
+"lon": 10.4119357,
+"address": "Dokkparken 1",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/m1pi/ox-solsiden-m1pi",
+"categories": [
+"Pizza",
+"Dessert",
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/m1pi-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "m1yy",
+"name": "PaoPao Bao & Ramen",
+"lat": 63.429461,
+"lon": 10.3927972,
+"address": "Prinsens gt. 13",
+"rating": 4.4,
+"scale": 5,
+"count": 602,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/m1yy/paopao-bao-and-ramen",
+"categories": [
+"Asiatisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/m1yy-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mi6c",
+"name": "Sam's Pizza & Grill Sentrum",
+"lat": 63.41958422,
+"lon": 10.39530952,
+"address": "Elgeseter Gate 18",
+"rating": 3.9,
+"scale": 5,
+"count": 201,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mi6c/sams-pizza-and-grill-sentrum",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Kebab"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sam's pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mi6c-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mu72",
+"name": "Donut Kongen",
+"lat": 63.4324755,
+"lon": 10.4117562,
+"address": "Nonnegata 6a",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mu72/donut-kongen",
+"categories": [
+"Drikker",
+"Dessert",
+"Donut",
+"Bakeri"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mu72-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mx9p",
+"name": "KEBAB KING",
+"lat": 63.4340525,
+"lon": 10.4021883,
+"address": "Brattørgata 4",
+"rating": 4.1,
+"scale": 5,
+"count": 118,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mx9p/kebab-king-mx9p",
+"categories": [
+"Midtøsten",
+"Tyrkisk",
+"Kebab"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mx9p-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mxpp",
+"name": "Benja Siam Syd",
+"lat": 63.3608883,
+"lon": 10.3788947,
+"address": "Østre Rosten 34",
+"rating": 4.6,
+"scale": 5,
+"count": 1068,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mxpp/benja-siam-syd",
+"categories": [
+"Vegetar",
+"Kinesisk",
+"Asiatisk",
+"Vegansk",
+"Thai"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mxpp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mxz5",
+"name": "Fyr På Lade",
+"lat": 63.4399942,
+"lon": 10.4623596,
+"address": "Haakon VIIs gate 12",
+"rating": 4.3,
+"scale": 5,
+"count": 2909,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mxz5/fyr-pa-lade",
+"categories": [
+"Burger",
+"Amerikansk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Fyr ",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mxz5-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "mznb",
+"name": "Fyr på Valentinlyst",
+"lat": 63.42405911,
+"lon": 10.44105847,
+"address": "Anders Estenstads veg 2",
+"rating": 4.5,
+"scale": 5,
+"count": 1188,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/mznb/fyr-pa-valentinlyst",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Fyr ",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/mznb-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n0gt",
+"name": "Nardo Pizza & Grill Sentrum",
+"lat": 63.41087815,
+"lon": 10.41733356,
+"address": "Torbjørn Bratts veg 11",
+"rating": 4.4,
+"scale": 5,
+"count": 877,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n0gt/nardo-pizza-and-grill-sentrum",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Nardo Pizza & Grill",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n0gt-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n0lf",
+"name": "Capri Flatåsen",
+"lat": 63.37365,
+"lon": 10.34678,
+"address": "Øvre Flatåsveg 1A",
+"rating": 4.4,
+"scale": 5,
+"count": 1772,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n0lf/capri-flatasen",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n0lf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n0xc",
+"name": "Sabrura Sticks & Sushi Solsiden",
+"lat": 63.435508,
+"lon": 10.415621,
+"address": "Bassengbakken 2",
+"rating": 4.3,
+"scale": 5,
+"count": 2458,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n0xc/sabrura-sticks-and-sushi-solsiden",
+"categories": [
+"Vegetar",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n0xc-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n0zc",
+"name": "Smile Pizza & Grill",
+"lat": 63.43274,
+"lon": 10.42492,
+"address": "Stadsing Dahls gate 34",
+"rating": 4.2,
+"scale": 5,
+"count": 2196,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n0zc/smile-pizza-and-grill",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Smile Pizza & Grill",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n0zc-listing.jpeg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n1bv",
+"name": "Ilsvika Restaurant",
+"lat": 63.431239,
+"lon": 10.360179,
+"address": "mellomila 64",
+"rating": 3.9,
+"scale": 5,
+"count": 87,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n1bv/ilsvika-restaurant",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n1bv-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n1cv",
+"name": "San Sebastian Torget",
+"lat": 63.430937,
+"lon": 10.3956414,
+"address": "Kongens gate 16",
+"rating": 3.7,
+"scale": 5,
+"count": 75,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n1cv/san-sebastian-torget",
+"categories": [
+"Spansk",
+"Burger",
+"Europeisk",
+"Salat",
+"Internasjonal"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n1cv-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n1nq",
+"name": "Amber Restaurant",
+"lat": 63.430679,
+"lon": 10.3890275,
+"address": "Kongens gate 42",
+"rating": 4.1,
+"scale": 5,
+"count": 229,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n1nq/amber-restaurant",
+"categories": [
+"Asiatisk",
+"Thai",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n1nq-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n1wy",
+"name": "Kompis Lade",
+"lat": 63.4469731,
+"lon": 10.44411553,
+"address": "Østmarkveien 2",
+"rating": 4.3,
+"scale": 5,
+"count": 2053,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n1wy/kompis-lade",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Kompis",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n1wy-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n2az",
+"name": "Egon Søndre",
+"lat": 63.43278,
+"lon": 10.40055,
+"address": "Ths. Angellsgt.8",
+"rating": 4.0,
+"scale": 5,
+"count": 263,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n2az/egon-sondre",
+"categories": [
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Egon",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n2az-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n2dx",
+"name": "Star Kebab Sentrum",
+"lat": 63.4334233,
+"lon": 10.3980588,
+"address": "Olav Tryvassons gate 22",
+"rating": 4.3,
+"scale": 5,
+"count": 1559,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n2dx/star-kebab-sentrum",
+"categories": [
+"Midtøsten",
+"Kebab",
+"Tyrkisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Star Kebab",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n2dx-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n2fi",
+"name": "Kompis Heimdal",
+"lat": 63.35105,
+"lon": 10.35598,
+"address": "Ringvålvegen 2",
+"rating": 4.3,
+"scale": 5,
+"count": 2717,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n2fi/kompis-heimdal",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Kompis",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n2fi-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n2gn",
+"name": "Oska Pizzeria",
+"lat": 63.43177,
+"lon": 10.4084,
+"address": "Bakkegata 2",
+"rating": 4.0,
+"scale": 5,
+"count": 1067,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n2gn/oska-pizzeria",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Kebab",
+"Tyrkisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n2gn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n2jh",
+"name": "Fellini Heimdal",
+"lat": 63.35015,
+"lon": 10.35484,
+"address": "Heimdalsvegen 5",
+"rating": 4.1,
+"scale": 5,
+"count": 672,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n2jh/fellini-heimdal",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n2jh-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n2tm",
+"name": "Ladejarlen",
+"lat": 63.4363,
+"lon": 10.42021,
+"address": "Innherredsveien 50-52",
+"rating": 4.1,
+"scale": 5,
+"count": 66,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n2tm/ladejarlen",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Kebab",
+"Tyrkisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n2tm-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3af",
+"name": "Capri Risvollan",
+"lat": 63.3910598,
+"lon": 10.43067495,
+"address": "Ingeborg Aas' veg 2-4",
+"rating": 4.5,
+"scale": 5,
+"count": 1237,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3af/capri-risvollan",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3af-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3ar",
+"name": "Big Bite Sirkus",
+"lat": 63.4360773,
+"lon": 10.45605985,
+"address": "falkenborgveien 1",
+"rating": 4.1,
+"scale": 5,
+"count": 408,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3ar/big-bite-sirkus",
+"categories": [
+"Kylling",
+"Meksikansk",
+"Tacos",
+"Bowls"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3ar-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3kz",
+"name": "Egon City Syd",
+"lat": 63.36191,
+"lon": 10.37894,
+"address": "Østre Rosten 28",
+"rating": 4.1,
+"scale": 5,
+"count": 602,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3kz/egon-city-syd",
+"categories": [
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Egon",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3kz-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3lx",
+"name": "Ekspress Pizza & Grill Byåsen",
+"lat": 63.39483,
+"lon": 10.33639,
+"address": "Odd Husbys veg 24",
+"rating": 4.3,
+"scale": 5,
+"count": 591,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3lx/ekspress-pizza-and-grill-byasen",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Kebab"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Ekspress pizza & grill trondheim",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3lx-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3ql",
+"name": "Pizza Roma Sentrum",
+"lat": 63.429818,
+"lon": 10.36672991,
+"address": "Abelsborg gate 10",
+"rating": 4.1,
+"scale": 5,
+"count": 2638,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3ql/pizza-roma-sentrum",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Kebab",
+"Tyrkisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizza Roma",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3ql-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3vo",
+"name": "Peppes Pizza Leangen",
+"lat": 63.4348964,
+"lon": 10.4596245,
+"address": "Falkenborgvegen 35C",
+"rating": 4.1,
+"scale": 5,
+"count": 431,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3vo/peppes-pizza-leangen",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Peppes Pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3vo-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3wg",
+"name": "Pizza Roma",
+"lat": 63.42983,
+"lon": 10.36732,
+"address": "Abelsborg gate 10",
+"rating": 4.2,
+"scale": 5,
+"count": 6574,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3wg/pizza-roma",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizza Roma",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3wg-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n3xw",
+"name": "McDonald's Trondheim Torg",
+"lat": 63.43035384,
+"lon": 10.39399859,
+"address": "Kongens Gate 9",
+"rating": 3.7,
+"scale": 5,
+"count": 8346,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n3xw/mcdonalds-trondheim-torg",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "McDonald's",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n3xw-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n4ed",
+"name": "La Bella",
+"lat": 63.42156,
+"lon": 10.49421,
+"address": "Jakobslivegen 53",
+"rating": 4.5,
+"scale": 5,
+"count": 804,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n4ed/la-bella",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n4ed-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n4ey",
+"name": "Heimdalsvegen Pizza & Grill",
+"lat": 63.35,
+"lon": 10.35605,
+"address": "Heimdalsvegen 8",
+"rating": 4.1,
+"scale": 5,
+"count": 1913,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n4ey/heimdalsvegen-pizza-and-grill",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n4ey-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n4qe",
+"name": "Burger King - Lade",
+"lat": 63.44047827,
+"lon": 10.46048027,
+"address": "Haakon VII's gate 10\nAVD: 5044",
+"rating": 4.1,
+"scale": 5,
+"count": 2396,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n4qe/burger-king-lade",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n4qe-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n4tn",
+"name": "Sabrura Sticks & Sushi City Lade",
+"lat": 63.4436418,
+"lon": 10.4467073,
+"address": "Haakon VII`s gate 9",
+"rating": 4.2,
+"scale": 5,
+"count": 680,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n4tn/sabrura-sticks-and-sushi-city-lade",
+"categories": [
+"Vegetar",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n4tn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n567",
+"name": "Pizzabakeren Lade",
+"lat": 63.4414884,
+"lon": 10.428561,
+"address": "Strandveien 71",
+"rating": 4.0,
+"scale": 5,
+"count": 66,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n567/pizzabakeren-lade",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/n567-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n5uj",
+"name": "Burger King - Munkegata",
+"lat": 63.43116,
+"lon": 10.39428,
+"address": "Munkegata 30\nAVD: 5018",
+"rating": 3.6,
+"scale": 5,
+"count": 5502,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n5uj/burger-king-munkegata",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n5uj-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n5vs",
+"name": "Burger King - City Syd",
+"lat": 63.362065,
+"lon": 10.37706455,
+"address": "Østre Rosten 28\nAVD: 5064",
+"rating": 3.9,
+"scale": 5,
+"count": 1818,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n5vs/burger-king-city-syd",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n5vs-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n5xo",
+"name": "Bella Italia",
+"lat": 63.35054,
+"lon": 10.35642,
+"address": "Heimdalsvegen 2",
+"rating": 4.3,
+"scale": 5,
+"count": 1440,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n5xo/bella-italia",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n5xo-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6cp",
+"name": "Bistro Byåsen",
+"lat": 63.40223,
+"lon": 10.35713,
+"address": "Byåsveien 184, 7022 Trondheim",
+"rating": 4.4,
+"scale": 5,
+"count": 783,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6cp/bistro-byasen",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Kebab",
+"Tyrkisk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6cp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6eh",
+"name": "La Border",
+"lat": 63.43281,
+"lon": 10.39831,
+"address": "Thomas Angells gate 14",
+"rating": 4.2,
+"scale": 5,
+"count": 1685,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6eh/la-border",
+"categories": [
+"Meksikansk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "La Border",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6eh-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6fz",
+"name": "Thai Thai Trondheim Torg",
+"lat": 63.430363,
+"lon": 10.393716,
+"address": "Kongens gate 9",
+"rating": 4.0,
+"scale": 5,
+"count": 408,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6fz/thai-thai-trondheim-torg",
+"categories": [
+"Stekt Ris",
+"Pad Thai",
+"Asiatisk",
+"Thai",
+"Ris"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Thai Thai",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6fz-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6gm",
+"name": "Sabrura Sticks & Sushi Bakklandet",
+"lat": 63.42793,
+"lon": 10.40268,
+"address": "Øvre Bakklandet 66",
+"rating": 4.3,
+"scale": 5,
+"count": 2768,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6gm/sabrura-sticks-and-sushi-bakklandet",
+"categories": [
+"Vegetar",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6gm-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6hf",
+"name": "Verona Pizzeria - Åsheim",
+"lat": 63.35685,
+"lon": 10.34321,
+"address": "Kongsvegen 49",
+"rating": 4.6,
+"scale": 5,
+"count": 246,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6hf/verona-pizzeria-asheim",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Verona Pizzeria",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6hf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6nn",
+"name": "Kompis Sorgenfri",
+"lat": 63.40516,
+"lon": 10.40036,
+"address": "Sorgenfriveien 18",
+"rating": 4.3,
+"scale": 5,
+"count": 1949,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6nn/kompis-sorgenfri",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Kompis",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6nn-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6ns",
+"name": "Peppes Pizza Kjøpmannsgata",
+"lat": 63.42999214,
+"lon": 10.40204212,
+"address": "Kjøpmannsgata 25",
+"rating": 4.0,
+"scale": 5,
+"count": 725,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6ns/peppes-pizza-kjopmannsgata",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Peppes Pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6ns-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6pk",
+"name": "Blåkiosken Lade",
+"lat": 63.45029,
+"lon": 10.44252,
+"address": "Sjømannsveien 14",
+"rating": 4.5,
+"scale": 5,
+"count": 1831,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6pk/blakiosken-lade",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Kebab",
+"Tyrkisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6pk-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6wa",
+"name": "SOT Solsiden",
+"lat": 63.434239,
+"lon": 10.412991,
+"address": "Tmv-Kaia 3",
+"rating": 4.0,
+"scale": 5,
+"count": 2932,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6wa/sot-solsiden",
+"categories": [
+"Vegetar",
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "SOT",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6wa-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6we",
+"name": "Thai Thai City Lade",
+"lat": 63.44343,
+"lon": 10.447395,
+"address": "Håkon VII gate 9",
+"rating": 4.0,
+"scale": 5,
+"count": 312,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6we/thai-thai-city-lade",
+"categories": [
+"Stekt Ris",
+"Kylling",
+"Drikker",
+"Pad Thai",
+"Asiatisk",
+"Thai",
+"Ris"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Thai Thai",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6we-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n6yr",
+"name": "Cafe Løkka",
+"lat": 63.433499,
+"lon": 10.408698,
+"address": "Dokkgata 8",
+"rating": 4.1,
+"scale": 5,
+"count": 683,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n6yr/cafe-lokka",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n6yr-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n7ed",
+"name": "Flipper Kafe",
+"lat": 63.43799649,
+"lon": 10.5074288,
+"address": "Strindfjordvegen 40",
+"rating": 4.0,
+"scale": 5,
+"count": 190,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n7ed/flipper-kafe",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n7ed-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n7jl",
+"name": "Da Vinci",
+"lat": 63.39443728,
+"lon": 10.3739565,
+"address": "Selsbakkvegen 44",
+"rating": 4.0,
+"scale": 5,
+"count": 323,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n7jl/da-vinci",
+"categories": [
+"Italiensk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n7jl-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n7sp",
+"name": "Big Bite City Syd",
+"lat": 63.36164661,
+"lon": 10.37765655,
+"address": "østre rosten 28",
+"rating": 4.3,
+"scale": 5,
+"count": 771,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n7sp/big-bite-city-syd",
+"categories": [
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/n7sp-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n7zn",
+"name": "Egon Prinsen",
+"lat": 63.4308,
+"lon": 10.39119,
+"address": "Kongensgt. 30",
+"rating": 4.0,
+"scale": 5,
+"count": 619,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n7zn/egon-prinsen",
+"categories": [
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Egon",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n7zn-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n7zs",
+"name": "Sabrura Sticks & Sushi City Syd",
+"lat": 63.36182655,
+"lon": 10.37707599,
+"address": "Østre Rosten 28",
+"rating": 4.4,
+"scale": 5,
+"count": 1521,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n7zs/sabrura-sticks-and-sushi-city-syd",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n7zs-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n8dg",
+"name": "Sesam",
+"lat": 63.42253,
+"lon": 10.39492,
+"address": "Elgesether gate 1",
+"rating": 4.0,
+"scale": 5,
+"count": 10737,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n8dg/sesam",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sesam",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n8dg-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n8dq",
+"name": "Milano Nardo",
+"lat": 63.40307009,
+"lon": 10.42811853,
+"address": "Hans Baucks Vei 1 Hans Baucks Veg 1",
+"rating": 4.4,
+"scale": 5,
+"count": 1431,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n8dq/milano-nardo",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n8dq-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n8kk",
+"name": "Peppes Pizza Heimdal",
+"lat": 63.35035,
+"lon": 10.356167,
+"address": "Heimdalsvegen 4",
+"rating": 4.0,
+"scale": 5,
+"count": 509,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n8kk/peppes-pizza-heimdal",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Peppes Pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n8kk-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n8pf",
+"name": "Lan Na Restaurant",
+"lat": 63.432983,
+"lon": 10.400506,
+"address": "Søndre Gate 17",
+"rating": 4.3,
+"scale": 5,
+"count": 3608,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n8pf/lan-na-restaurant",
+"categories": [
+"Asiatisk",
+"Thai"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n8pf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n8tq",
+"name": "Mong Sushi",
+"lat": 63.433928,
+"lon": 10.40183233,
+"address": "Brattørgata 3A",
+"rating": 4.5,
+"scale": 5,
+"count": 1995,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n8tq/mong-sushi",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n8tq-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9as",
+"name": "Sabrura Sticks & Sushi Torvet",
+"lat": 63.42995,
+"lon": 10.39594,
+"address": "Munkegata 19",
+"rating": 4.0,
+"scale": 5,
+"count": 2001,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9as/sabrura-sticks-and-sushi-torvet",
+"categories": [
+"Burger",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabrura",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9as-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9hp",
+"name": "Burger King - Tiller",
+"lat": 63.35807,
+"lon": 10.37483,
+"address": "Ivar Lykkes veg 3\nAVD: 5033",
+"rating": 3.8,
+"scale": 5,
+"count": 1896,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9hp/burger-king-tiller",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Burger King",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9hp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9mf",
+"name": "Viva Italia Moholt",
+"lat": 63.41013,
+"lon": 10.44513,
+"address": "Vegamot 12",
+"rating": 4.2,
+"scale": 5,
+"count": 645,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9mf/viva-italia-moholt",
+"categories": [
+"Italiensk",
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9mf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9pb",
+"name": "Egon Solsiden",
+"lat": 63.434726,
+"lon": 10.411645,
+"address": "TMV Kaia 2",
+"rating": 4.0,
+"scale": 5,
+"count": 918,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9pb/egon-solsiden",
+"categories": [
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Egon",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9pb-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9tk",
+"name": "Nardo Pizza & Grill",
+"lat": 63.41087815,
+"lon": 10.41733356,
+"address": "Torbjørn Bratts veg 11",
+"rating": 4.2,
+"scale": 5,
+"count": 2032,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9tk/nardo-pizza-and-grill",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Nardo Pizza & Grill",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9tk-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9ui",
+"name": "RAS Restaurant Bakklandet",
+"lat": 63.43137,
+"lon": 10.40678,
+"address": "Nedre Bakklandet 56C",
+"rating": 2.7,
+"scale": 5,
+"count": 2032,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9ui/ras-restaurant-bakklandet-n9ui",
+"categories": [
+"Kylling",
+"Pizza",
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Bakklandet Pizza & Grill",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/n9ui-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9vq",
+"name": "Kompis Byåsen",
+"lat": 63.4064755,
+"lon": 10.3584029,
+"address": "Byåsveien 162",
+"rating": 4.3,
+"scale": 5,
+"count": 2017,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9vq/kompis-byasen",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Kompis",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9vq-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "n9zm",
+"name": "Verona Pizzeria Sentrum",
+"lat": 63.35071708,
+"lon": 10.33852895,
+"address": "Kongsvegen 49",
+"rating": 4.4,
+"scale": 5,
+"count": 405,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/n9zm/verona-pizzeria-sentrum",
+"categories": [
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Verona Pizzeria",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/n9zm-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ndk9",
+"name": "Trønderburger - Lager 11",
+"lat": 63.3976866,
+"lon": 10.3956958,
+"address": "Sluppenvegen 11",
+"rating": 4.6,
+"scale": 5,
+"count": 50,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ndk9/tronderburger-lager-11-ndk9",
+"categories": [
+"Drikker",
+"Milkshake",
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Trønderburger",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/ndk9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ndwr",
+"name": "Vyda Restaurant",
+"lat": 63.4215353,
+"lon": 10.4471614,
+"address": "Magnus Berrføtts veg 4A",
+"rating": 4.5,
+"scale": 5,
+"count": 930,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ndwr/vyda-restaurant",
+"categories": [
+"Asiatisk",
+"Vietnamesisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ndwr-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "nwh8",
+"name": "Peking House",
+"lat": 63.43435429,
+"lon": 10.39611058,
+"address": "Fjordgata 35",
+"rating": 4.4,
+"scale": 5,
+"count": 4105,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/nwh8/peking-house-nwh8",
+"categories": [
+"Vegetar",
+"Kinesisk",
+"Asiatisk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/nwh8-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "o4qg",
+"name": "Bella Rosa Høvdingen",
+"lat": 63.2852856,
+"lon": 10.2781547,
+"address": "Melhusvegen 473",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/o4qg/bella-rosa-hovdingen-o4qg",
+"categories": [
+"Pasta",
+"Pizza",
+"Dessert",
+"Burger"
+],
+"price": 0,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/o4qg-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "o5jf",
+"name": "KOH I NOR",
+"lat": 63.4296874,
+"lon": 10.3984223,
+"address": "Vår Frue Strete 3",
+"rating": 4.4,
+"scale": 5,
+"count": 1006,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/o5jf/koh-i-nor-o5jf",
+"categories": [
+"Kylling",
+"Vegetar",
+"Dessert"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/o5jf-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "oaje",
+"name": "Sushime Tiller",
+"lat": 63.3589244,
+"lon": 10.3772861,
+"address": "ivar lykkes vei 2",
+"rating": 4.7,
+"scale": 5,
+"count": 171,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/oaje/sushime-tiller",
+"categories": [
+"Kylling",
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sushime",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/oaje-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "oz5a",
+"name": "PHD Eat Restaurant & Bar",
+"lat": 63.43338709,
+"lon": 10.39454746,
+"address": "Olav Tryggvasons gt. 34",
+"rating": 4.1,
+"scale": 5,
+"count": 369,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/oz5a/phd-eat-restaurant-and-bar",
+"categories": [
+"Indisk",
+"Kylling",
+"Asiatisk",
+"Ris"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/oz5a-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "p0gk",
+"name": "Sabi Sushi Byåsen",
+"lat": 63.3957582,
+"lon": 10.3389683,
+"address": "Anders Wigens vei 2",
+"rating": 4.4,
+"scale": 5,
+"count": 143,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/p0gk/sabi-sushi-byasen",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabi Sushi",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/p0gk-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "pmr7",
+"name": "Jennees Thaimat Takeaway",
+"lat": 63.3514786,
+"lon": 10.3524806,
+"address": "Ringvålvegen 14",
+"rating": 4.3,
+"scale": 5,
+"count": 596,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/pmr7/jennees-thaimat-takeaway",
+"categories": [
+"Vegetar",
+"Kinesisk",
+"Asiatisk",
+"Thai"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/pmr7-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "pyz7",
+"name": "Backstube Trondheim",
+"lat": 63.4325336,
+"lon": 10.3961653,
+"address": "Jomfrugata 5",
+"rating": 4.2,
+"scale": 5,
+"count": 31,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/pyz7/backstube-trondheim-pyz7",
+"categories": [
+"Sandwich",
+"Dessert",
+"Donut",
+"Internasjonal"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Backstube Group",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/pyz7-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "q7jz",
+"name": "Big Bite Tillertorget",
+"lat": 63.3580433,
+"lon": 10.3738496,
+"address": "Ivar Lykkes Vei 3",
+"rating": 4.3,
+"scale": 5,
+"count": 480,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/q7jz/big-bite-tillertorget",
+"categories": [
+"Kylling",
+"Meksikansk",
+"Tacos",
+"Bowls"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/q7jz-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "qkgp",
+"name": "Ruccola Burgers",
+"lat": 63.4130939,
+"lon": 10.3766779,
+"address": "Gamle Aasvei 64",
+"rating": null,
+"scale": 5,
+"count": 0,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/qkgp/ruccola-burgers",
+"categories": [
+"Kylling",
+"Drikker",
+"Burger",
+"Internasjonal"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/qkgp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "qmba",
+"name": "Super Hero Burger Torget",
+"lat": 63.4292827,
+"lon": 10.392846,
+"address": "Prinsens gate 9",
+"rating": 4.4,
+"scale": 5,
+"count": 1314,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/qmba/super-hero-burger-torget",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Super Hero Burger",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/qmba-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "qv0k",
+"name": "Godt Brød - Solsiden",
+"lat": 63.43474863,
+"lon": 10.41299288,
+"address": "Beddingen 10",
+"rating": 4.4,
+"scale": 5,
+"count": 222,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/qv0k/godt-brod-solsiden",
+"categories": [
+"Sandwich",
+"Bakeri"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Godt Brød",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/qv0k-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "r00g",
+"name": "PEARL OF INDIA",
+"lat": 63.35783892,
+"lon": 10.37730953,
+"address": "Ivar Lykkes veg 4",
+"rating": 4.6,
+"scale": 5,
+"count": 118,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/r00g/pearl-of-india",
+"categories": [
+"Indisk",
+"Kylling",
+"Dessert",
+"Asiatisk",
+"Ris"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/r00g-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "rijc",
+"name": "Fresh Fastfood Solsiden",
+"lat": 63.43428918,
+"lon": 10.41333877,
+"address": "Tmv-Kaia 1",
+"rating": 3.9,
+"scale": 5,
+"count": 304,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/rijc/fresh-fastfood-solsiden",
+"categories": [
+"Burger",
+"Amerikansk"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Fresh Fastfood Solsiden",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/rijc-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "rot1",
+"name": "Pasta Lab - Olavstorget",
+"lat": 63.4338031,
+"lon": 10.4038506,
+"address": "Kjøpmannsgata 48",
+"rating": 4.1,
+"scale": 5,
+"count": 198,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/rot1/pasta-lab-olavstorget",
+"categories": [
+"Italiensk",
+"Pasta",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/rot1-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ru14",
+"name": "S&S Kiosk & Mat",
+"lat": 63.43593147,
+"lon": 10.42004797,
+"address": "Kirkegata 69",
+"rating": 3.8,
+"scale": 5,
+"count": 124,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ru14/sands-kiosk-and-mat",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ru14-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "sc0z",
+"name": "Fly Chicken Trondheim",
+"lat": 63.4330597,
+"lon": 10.3965499,
+"address": "Olav Tryggvasons gate 31",
+"rating": 4.0,
+"scale": 5,
+"count": 2513,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/sc0z/fly-chicken-trondheim",
+"categories": [
+"Burger"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Fly Chicken",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/sc0z-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "spst",
+"name": "Big Bite Trondheim Torg",
+"lat": 63.43026374,
+"lon": 10.39350679,
+"address": "Kongens gate 11",
+"rating": 4.1,
+"scale": 5,
+"count": 373,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/spst/big-bite-trondheim-torg-spst",
+"categories": [
+"Sandwich"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/spst-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "sqsi",
+"name": "Gurman Grill & Gryte",
+"lat": 63.4310816,
+"lon": 10.387291,
+"address": "Dronningens gate 37",
+"rating": 4.9,
+"scale": 5,
+"count": 205,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/sqsi/gurman-grill-and-gryte-sqsi",
+"categories": [
+"Dessert",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/sqsi-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "t4i9",
+"name": "Pizzabakeren Tiller",
+"lat": 63.3501514,
+"lon": 10.3745785,
+"address": "Østre Rosten 90",
+"rating": 4.3,
+"scale": 5,
+"count": 203,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/t4i9/pizzabakeren-tiller",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/t4i9-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "t8r7",
+"name": "Digg Pizza Sirkus",
+"lat": 63.4363221,
+"lon": 10.4553742,
+"address": "Falkenborgvegen 5",
+"rating": 4.1,
+"scale": 5,
+"count": 202,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/t8r7/digg-pizza-sirkus",
+"categories": [
+"Sandwich",
+"Pizza",
+"Dessert"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Digg",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/t8r7-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "tfcj",
+"name": "Potetguttene",
+"lat": 63.4130884,
+"lon": 10.3767353,
+"address": "64 Gamle Åsvei",
+"rating": 4.3,
+"scale": 5,
+"count": 164,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/tfcj/potetguttene-tfcj",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/tfcj-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ttbd",
+"name": "YX Skovgård",
+"lat": 63.4281374,
+"lon": 10.4969602,
+"address": "2 Jakobslivegen",
+"rating": 4.5,
+"scale": 5,
+"count": 135,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ttbd/yx-skovgard",
+"categories": [
+"Kylling",
+"Drikker",
+"Burger",
+"Fritert Kylling"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "YX Skovgård",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ttbd-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "tuzt",
+"name": "Big Bite Solsiden",
+"lat": 63.4348203,
+"lon": 10.4117302,
+"address": "Beddingen 10",
+"rating": 4.5,
+"scale": 5,
+"count": 22,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/tuzt/big-bite-solsiden",
+"categories": [
+"Kylling",
+"Sandwich",
+"Bowls"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Big Bite",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/tuzt-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "tw2x",
+"name": "Pizzabakeren Nedre Singsaker",
+"lat": 63.4221358,
+"lon": 10.3995802,
+"address": "Singsakerbakken 2D",
+"rating": 3.9,
+"scale": 5,
+"count": 129,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/tw2x/pizzabakeren-nedre-singsaker",
+"categories": [
+"Italiensk",
+"Pizza",
+"Dessert"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Pizzabakeren",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/tw2x-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "u30l",
+"name": "Olio Food Truck",
+"lat": 63.43043878,
+"lon": 10.39682379,
+"address": "Kongens gate",
+"rating": 5.0,
+"scale": 5,
+"count": 249,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/u30l/olio-food-truck",
+"categories": [
+"Italiensk",
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/u30l-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "uc3u",
+"name": "Kilimanjaro Restaurant & Bar",
+"lat": 63.4335048,
+"lon": 10.3925022,
+"address": "Munkegata 64 B",
+"rating": 4.3,
+"scale": 5,
+"count": 49,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/uc3u/kilimanjaro-restaurant-and-bar",
+"categories": [
+"Kylling",
+"Supper",
+"Internasjonal"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/uc3u-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "v1jv",
+"name": "Baan Thai Take-Away",
+"lat": 63.4411587,
+"lon": 10.4659694,
+"address": "Lade Alle 84",
+"rating": 4.3,
+"scale": 5,
+"count": 293,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/v1jv/baan-thai-take-away",
+"categories": [
+"Asiatisk",
+"Vegansk",
+"Thai"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Baan Progressive Thai Cuisine",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/v1jv-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "vb9i",
+"name": "Bubbly Tea Trondheim",
+"lat": 63.3608444,
+"lon": 10.3788739,
+"address": "34 Østre Rosten",
+"rating": 4.8,
+"scale": 5,
+"count": 76,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/vb9i/bubbly-tea-trondheim",
+"categories": [
+"Drikker",
+"Boble Te",
+"Asiatisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Bubbly Tea Trondheim",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/vb9i-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "vjt2",
+"name": "Sabi Sushi Valentinlyst",
+"lat": 63.4243087,
+"lon": 10.4424264,
+"address": "Anders Estenstads veg 2",
+"rating": 4.2,
+"scale": 5,
+"count": 358,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/vjt2/sabi-sushi-valentinlyst",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabi Sushi",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/vjt2-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "w8iv",
+"name": "Golden Kebab",
+"lat": 63.43402,
+"lon": 10.39895,
+"address": "Carl Johans Gate 4",
+"rating": 4.5,
+"scale": 5,
+"count": 1234,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/w8iv/golden-kebab",
+"categories": [
+"Midtøsten",
+"Kebab",
+"Tyrkisk"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Golden Kebab",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/w8iv-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "wn7f",
+"name": "Himalayan Oven",
+"lat": 63.43347018,
+"lon": 10.39845134,
+"address": "Olav Tryggvasons gt. 20, 7011 Trondheim, Norway",
+"rating": 4.3,
+"scale": 5,
+"count": 58,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/wn7f/himalayan-oven",
+"categories": [
+"Indisk",
+"Asiatisk"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/wn7f-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "wqvi",
+"name": "Vikhammer Pizza & Grill",
+"lat": 63.440292,
+"lon": 10.6385912,
+"address": "Vikhammerløkka 1",
+"rating": 4.9,
+"scale": 5,
+"count": 23,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/wqvi/vikhammer-pizza-and-grill-wqvi",
+"categories": [
+"Midtøsten",
+"Pizza",
+"Burger",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/wqvi-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "wud0",
+"name": "Sultan Grill Heimdal",
+"lat": 63.35147,
+"lon": 10.35397,
+"address": "Ringvålvegen 8",
+"rating": 4.5,
+"scale": 5,
+"count": 131,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/wud0/sultan-grill-heimdal",
+"categories": [
+"Midtøsten",
+"Dessert",
+"Tyrkisk",
+"Kebab"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/wud0-listing.png",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "wyf2",
+"name": "Jordbærpikene Trondheim Torg",
+"lat": 63.42914232,
+"lon": 10.39286069,
+"address": "Erling Skakkesgate 22",
+"rating": 3.6,
+"scale": 5,
+"count": 33,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/wyf2/jordbaerpikene-trondheim-torg",
+"categories": [
+"Sandwich",
+"Burger",
+"Salat"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Jordbærpikene",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/wyf2-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "x3lp",
+"name": "Espresso House Nordre Gate Trondheim",
+"lat": 63.43107,
+"lon": 10.3979,
+"address": "Nordre gate 1-3",
+"rating": 4.3,
+"scale": 5,
+"count": 269,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/x3lp/espresso-house-nordre-gate-trondheim",
+"categories": [
+"Drikker",
+"Sandwich",
+"Kaffe"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Espresso House",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/x3lp-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "x7t4",
+"name": "Romolslia Pizza & Grill Sentrum",
+"lat": 63.3782017,
+"lon": 10.3645735,
+"address": "Innbrektsflata 1",
+"rating": 4.4,
+"scale": 5,
+"count": 831,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/x7t4/romolslia-pizza-and-grill-sentrum",
+"categories": [
+"Pizza"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Romolslia Pizza & Grill",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/x7t4-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "x91c",
+"name": "Juicy Burger Midtbyen",
+"lat": 63.4330383,
+"lon": 10.3970494,
+"address": "20, Nordre gate, Nordre gate 20, 7011 Trondheim",
+"rating": 4.3,
+"scale": 5,
+"count": 423,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/x91c/juicy-burger-midtbyen",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Juicy Burger Midtbyen",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/x91c-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "y0my",
+"name": "Espresso House City Lade",
+"lat": 63.44361,
+"lon": 10.4479293,
+"address": "Haakon VIIs gate 9",
+"rating": 3.8,
+"scale": 5,
+"count": 148,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/y0my/espresso-house-city-lade",
+"categories": [
+"Drikker",
+"Sandwich",
+"Kaffe"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Espresso House",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/y0my-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ybeu",
+"name": "Starbucks Kongens Gate",
+"lat": 63.4306974,
+"lon": 10.3963557,
+"address": "14B Kongens gate",
+"rating": 4.0,
+"scale": 5,
+"count": 1118,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ybeu/starbucks-kongens-gate",
+"categories": [
+"Drikker",
+"Dessert",
+"Kaffe"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Starbucks",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ybeu-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "yff6",
+"name": "Sushi Bar Ravnkloa",
+"lat": 63.4337826,
+"lon": 10.3937985,
+"address": "Munkegata 41",
+"rating": 4.4,
+"scale": 5,
+"count": 176,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/yff6/sushi-bar-ravnkloa",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Robata ",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/yff6-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "yh6m",
+"name": "Wood Pizza",
+"lat": 63.3619273,
+"lon": 10.377581,
+"address": "Østre Rosten 28",
+"rating": 3.9,
+"scale": 5,
+"count": 169,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/yh6m/wood-pizza",
+"categories": [
+"Pizza",
+"Salat"
+],
+"price": 1,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Wood Pizza",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/yh6m-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "ypyr",
+"name": "Sabi Sushi Moholt",
+"lat": 63.4097227,
+"lon": 10.443781,
+"address": "8 Vegamot",
+"rating": 4.3,
+"scale": 5,
+"count": 354,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/ypyr/sabi-sushi-moholt",
+"categories": [
+"Asiatisk",
+"Sushi"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Sabi Sushi",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/ypyr-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zb69",
+"name": "Baan Progressive Thai Cuisine",
+"lat": 63.37205,
+"lon": 10.342367,
+"address": "Øvre flatåsvei 4 d",
+"rating": 4.3,
+"scale": 5,
+"count": 901,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zb69/baan-progressive-thai-cuisine",
+"categories": [
+"Vegetar",
+"Kinesisk",
+"Asiatisk",
+"Thai"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Baan Progressive Thai Cuisine",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/zb69-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zdih",
+"name": "Una Pizzeria E Bar",
+"lat": 63.4352967,
+"lon": 10.410317,
+"address": "Beddingen 14",
+"rating": 4.1,
+"scale": 5,
+"count": 342,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zdih/una-pizzeria-e-bar",
+"categories": [
+"Pasta",
+"Pizza"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/zdih-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zj7k",
+"name": "Tandoori Flame",
+"lat": 63.4337877,
+"lon": 10.3996767,
+"address": "Søndre gate 22A",
+"rating": 4.1,
+"scale": 5,
+"count": 34,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zj7k/tandoori-flame-zj7k",
+"categories": [
+"Indisk",
+"Kylling",
+"Pad Thai",
+"Asiatisk",
+"Vegansk",
+"Thai"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/zj7k-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zotq",
+"name": "ROBATA ASIAN FUSION",
+"lat": 63.4337826,
+"lon": 10.3937985,
+"address": "Munkegata 41",
+"rating": 4.4,
+"scale": 5,
+"count": 123,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zotq/robata-asian-fusion-zotq",
+"categories": [
+"Kylling",
+"Japansk",
+"Asiatisk",
+"Sushi",
+"Ris"
+],
+"price": 3,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Robata ",
+"image": "https://foodora.dhmedia.io/image/fd-no/LH/zotq-listing.jpg",
+"with_comment": 0
+}
+},
+{
+"source": "foodora",
+"source_id": "zuvr",
+"name": "Super Hero Burger",
+"lat": 63.43310467,
+"lon": 10.40306864,
+"address": "Olav Tryggvassons gt 1",
+"rating": 4.3,
+"scale": 5,
+"count": 2100,
+"hist": null,
+"url": "https://www.foodora.no/restaurant/zuvr/super-hero-burger",
+"categories": [
+"Burger"
+],
+"price": 2,
+"closed": false,
+"aspects": {},
+"extra": {
+"chain": "Super Hero Burger",
+"image": "https://images.deliveryhero.io/image/fd-no/LH/zuvr-listing.jpg",
+"with_comment": 0
+}
+}
+]
+}
