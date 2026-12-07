@@ -17,6 +17,7 @@ DEFAULTS = {
     "apify_monthly_budget_usd": 4.0,  # hard stop below Apify's free $5
     "free_refresh_weekday": 0,       # Wolt/Foodora/OSM weekly (0 = Monday)
     "refresh_hour": 4,
+    "use_osm": False,                # Overpass refused this app (Dec 2026); set true to retry
 }
 
 

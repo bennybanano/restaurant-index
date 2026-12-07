@@ -40,7 +40,7 @@ Nothing, if you stay inside Apify's free $5 monthly credit.
 |---|---|---|---|
 | Wolt | public app API | free | weekly |
 | foodora | public listing API | free | weekly |
-| OpenStreetMap | Overpass API | free | weekly (names and locations only) |
+| OpenStreetMap | Overpass API | free | off: Overpass refused the app's requests (Dec 2026); `"use_osm": true` in `settings.json` retries it |
 | Google Maps | Apify `compass/crawler-google-places` | $0.004 per place | monthly |
 | Tripadvisor | Apify `maxcopell/tripadvisor` | $0.005 per place | monthly |
 
@@ -101,6 +101,7 @@ tests/            python -m pytest tests
 
 - Restaurant Guru, Michelin, White Guide and Falstaff block the cloud server this was built
   on; they should be reachable from home and are the next sources to add.
+- OpenStreetMap is off. It would only add opening hours and cuisine labels, not ratings.
 - Trondheim's Google search covered the centre (Ila to Lademoen, Øya to Solsiden). Places
   outside it still appear through Tripadvisor, Wolt and foodora, flagged "No Google rating found".
 - Review text is not read, so the food/service split comes only from Tripadvisor's sub-scores

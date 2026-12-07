@@ -52,6 +52,8 @@ def collect(city_id: str, sources: list[str], log=print, force: bool = False,
     results = {}
     for src in sources:
         kw, note = {}, ""
+        if src == "osm" and not settings.get("use_osm"):
+            continue  # off by default: Overpass refused this app, and it adds no ratings
         if src in PAID:
             if not settings.get("apify_token"):
                 log(f"{src}: skipped, no Apify token in settings")
