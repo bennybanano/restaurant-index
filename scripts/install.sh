@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
 # Install or update Restaurant Index on Unraid (or any Linux host with Docker).
-#   curl -fsSL https://raw.githubusercontent.com/bennybanano/restaurant-index/main/scripts/install.sh | bash
-# Code goes to /mnt/user/appdata/restaurant-index-src, data to /mnt/user/appdata/restaurant-index.
+#   Public repo:   curl -fsSL https://raw.githubusercontent.com/bennybanano/restaurant-index/main/scripts/install.sh | bash
+#   Private repo:  read -rsp "GitHub token: " GH_TOKEN; echo; export GH_TOKEN
+#                  curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://raw.githubusercontent.com/bennybanano/restaurant-index/main/scripts/install.sh | bash
+# The token (read-only, this repo only) is remembered in /mnt/user/appdata/.restaurant-index-token
+# so later updates need only the first line plus that header. Code goes to
+# /mnt/user/appdata/restaurant-index-src, data to /mnt/user/appdata/restaurant-index.
 # Running it again updates the code and restarts the container; data and settings are kept.
 set -euo pipefail
 
@@ -16,11 +20,26 @@ IMAGE="restaurant-index:latest"
 say() { printf '\033[1m%s\033[0m\n' "$*"; }
 command -v docker >/dev/null || { echo "Docker is not available on this machine."; exit 1; }
 
+# A private repo needs a token; keep it beside (not inside) the data folder, readable by root only.
+TOKEN_FILE="$BASE/.restaurant-index-token"
+mkdir -p "$BASE"
+if [ -n "${GH_TOKEN:-}" ]; then (umask 077; printf '%s' "$GH_TOKEN" > "$TOKEN_FILE"); fi
+if [ -s "$TOKEN_FILE" ]; then
+  URL="https://api.github.com/repos/$OWNER_REPO/tarball/$BRANCH"
+  AUTH=(-H "Authorization: Bearer $(cat "$TOKEN_FILE")")
+else
+  URL="https://codeload.github.com/$OWNER_REPO/tar.gz/refs/heads/$BRANCH"
+  AUTH=()
+fi
+
 say "Downloading $OWNER_REPO ($BRANCH)"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
-curl -fsSL "https://codeload.github.com/$OWNER_REPO/tar.gz/refs/heads/$BRANCH" | tar -xz -C "$tmp"
-rm -rf "$SRC" && mkdir -p "$(dirname "$SRC")" && mv "$tmp"/*/ "$SRC"
+if ! curl -fsSL ${AUTH[@]+"${AUTH[@]}"} "$URL" | tar -xz -C "$tmp"; then
+  echo "Download failed. For a private repo, run the install with GH_TOKEN set (see the top of this script)."
+  exit 1
+fi
+rm -rf "$SRC" && mv "$tmp"/*/ "$SRC"
 
 mkdir -p "$DATA"
 chown -R 99:100 "$DATA" 2>/dev/null || true

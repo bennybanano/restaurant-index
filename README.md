@@ -11,8 +11,18 @@ Cities included: **Trondheim** and **Ålesund** (snapshot from 7 December 2026).
 
 ## Install on Unraid (over SSH)
 
+Public repo:
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/bennybanano/restaurant-index/main/scripts/install.sh | bash
+```
+
+Private repo (a fine-grained GitHub token with read-only "Contents" access to this repo; it is
+asked for without echoing and remembered for updates):
+
+```bash
+read -rsp "GitHub token: " GH_TOKEN; echo; export GH_TOKEN
+curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://raw.githubusercontent.com/bennybanano/restaurant-index/main/scripts/install.sh | bash
 ```
 
 - Code: `/mnt/user/appdata/restaurant-index-src`, data: `/mnt/user/appdata/restaurant-index`
